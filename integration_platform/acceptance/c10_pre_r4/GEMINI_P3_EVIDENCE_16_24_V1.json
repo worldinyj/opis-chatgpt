@@ -1,0 +1,307 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R4-E",
+  "model": "GEMINI",
+  "scope": "P3_PINNED_REVIEW_CSV_STRUCTURE_ONLY",
+  "source_ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e",
+  "register_blob": "38f59eb3148c00d3ff732b83cf0812760be9d8e3",
+  "worklist_blob": "15993e08b684a74aa10304914f06c211e6abdb6d",
+  "start": 16,
+  "end": 24,
+  "records": [
+    {
+      "queue_id": "ROOT-025",
+      "event_id": "121126U6",
+      "review_pin": {
+        "path": "gemini/cases/2012/121126U6/v1/review.json",
+        "blob": "f64efb1ffc1fdf6f8776d058bdfdce75f4e258e4",
+        "match": true
+      },
+      "csv_pin": {
+        "path": "gemini/cases/2012/121126U6/v1/excel_import.csv",
+        "blob": "b4b801f69083cb50f23df83651717e9d4e56fe77",
+        "match": true
+      },
+      "key_match": true,
+      "hash_match": true,
+      "page_count_match": true,
+      "rows": 40,
+      "attributes": 40,
+      "unique_csv_keys": 40,
+      "unique_json_keys": 40,
+      "facts": 6,
+      "refs": 48,
+      "physical_refs": 48,
+      "issues": {
+        "key": [],
+        "rationale": [],
+        "factIds": [],
+        "missingFacts": [],
+        "role": [],
+        "pageOut": []
+      },
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-026",
+      "event_id": "110621K2",
+      "review_pin": {
+        "path": "gemini/cases/2011/110621K2/v1/review.json",
+        "blob": "cc074b6674f72496c5a9d8ab814496c7072776bb",
+        "match": true
+      },
+      "csv_pin": {
+        "path": "gemini/cases/2011/110621K2/v1/excel_import.csv",
+        "blob": "0e60b593e3709da7974917827ce62471f5e0c75c",
+        "match": true
+      },
+      "key_match": true,
+      "hash_match": true,
+      "page_count_match": true,
+      "rows": 40,
+      "attributes": 40,
+      "unique_csv_keys": 40,
+      "unique_json_keys": 40,
+      "facts": 6,
+      "refs": 42,
+      "physical_refs": 42,
+      "issues": {
+        "key": [],
+        "rationale": [],
+        "factIds": [],
+        "missingFacts": [],
+        "role": [],
+        "pageOut": []
+      },
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-027",
+      "event_id": "110419K34",
+      "review_pin": {
+        "path": "gemini/cases/2011/110419K34/v1/review.json",
+        "blob": "40a3251371503db85f4f29b5b2aca4c31b8e5e3a",
+        "match": true
+      },
+      "csv_pin": {
+        "path": "gemini/cases/2011/110419K34/v1/excel_import.csv",
+        "blob": "301a84854d2461413194c0d91d26d814583a940e",
+        "match": true
+      },
+      "key_match": true,
+      "hash_match": true,
+      "page_count_match": true,
+      "rows": 40,
+      "attributes": 40,
+      "unique_csv_keys": 40,
+      "unique_json_keys": 40,
+      "facts": 7,
+      "refs": 54,
+      "physical_refs": 54,
+      "issues": {
+        "key": [],
+        "rationale": [],
+        "factIds": [],
+        "missingFacts": [],
+        "role": [],
+        "pageOut": []
+      },
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-028",
+      "event_id": "100917SK1",
+      "review_pin": {
+        "path": "gemini/cases/2010/100917SK1/v1/review.json",
+        "blob": "d27f62483388b09da5555bacaf71bdc53cd639f8",
+        "match": true
+      },
+      "csv_pin": {
+        "path": "gemini/cases/2010/100917SK1/v1/excel_import.csv",
+        "blob": "f9c2b0c512fbbcfd4bbb8e83f9c955d14bec8d9a",
+        "match": true
+      },
+      "key_match": true,
+      "hash_match": true,
+      "page_count_match": true,
+      "rows": 40,
+      "attributes": 40,
+      "unique_csv_keys": 40,
+      "unique_json_keys": 40,
+      "facts": 8,
+      "refs": 75,
+      "physical_refs": 75,
+      "issues": {
+        "key": [],
+        "rationale": [],
+        "factIds": [],
+        "missingFacts": [],
+        "role": [],
+        "pageOut": []
+      },
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-029",
+      "event_id": "090903W2",
+      "review_pin": {
+        "path": "gemini/cases/2009/090903W2/v1/review.json",
+        "blob": "68681f03b1843a956124f1f26283e333dcbe65e5",
+        "match": true
+      },
+      "csv_pin": {
+        "path": "gemini/cases/2009/090903W2/v1/excel_import.csv",
+        "blob": "3b265bc25823c8fa1f41506da412b531e79398cc",
+        "match": true
+      },
+      "key_match": true,
+      "hash_match": true,
+      "page_count_match": true,
+      "rows": 40,
+      "attributes": 40,
+      "unique_csv_keys": 40,
+      "unique_json_keys": 40,
+      "facts": 6,
+      "refs": 40,
+      "physical_refs": 40,
+      "issues": {
+        "key": [],
+        "rationale": [],
+        "factIds": [],
+        "missingFacts": [],
+        "role": [],
+        "pageOut": []
+      },
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-030",
+      "event_id": "060507U1",
+      "review_pin": {
+        "path": "gemini/cases/2006/060507U1/v1/review.json",
+        "blob": "ceb6ed246bf22014de0793328c4943a2269cdfd7",
+        "match": true
+      },
+      "csv_pin": {
+        "path": "gemini/cases/2006/060507U1/v1/excel_import.csv",
+        "blob": "7bbbd14b11da9bc3e04a4e1b74c9e928db81494a",
+        "match": true
+      },
+      "key_match": true,
+      "hash_match": true,
+      "page_count_match": true,
+      "rows": 40,
+      "attributes": 40,
+      "unique_csv_keys": 40,
+      "unique_json_keys": 40,
+      "facts": 6,
+      "refs": 38,
+      "physical_refs": 38,
+      "issues": {
+        "key": [],
+        "rationale": [],
+        "factIds": [],
+        "missingFacts": [],
+        "role": [],
+        "pageOut": []
+      },
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-031",
+      "event_id": "051106W1",
+      "review_pin": {
+        "path": "gemini/cases/2005/051106W1/v1/review.json",
+        "blob": "cad8d6a0aa952cbe4c834771248d75111b0bf471",
+        "match": true
+      },
+      "csv_pin": {
+        "path": "gemini/cases/2005/051106W1/v1/excel_import.csv",
+        "blob": "f99048742755e758dda8498ad7e107930ceb8ada",
+        "match": true
+      },
+      "key_match": true,
+      "hash_match": true,
+      "page_count_match": true,
+      "rows": 40,
+      "attributes": 40,
+      "unique_csv_keys": 40,
+      "unique_json_keys": 40,
+      "facts": 6,
+      "refs": 27,
+      "physical_refs": 27,
+      "issues": {
+        "key": [],
+        "rationale": [],
+        "factIds": [],
+        "missingFacts": [],
+        "role": [],
+        "pageOut": []
+      },
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-032",
+      "event_id": "031229Y5",
+      "review_pin": {
+        "path": "gemini/cases/2003/031229Y5/v1/review.json",
+        "blob": "e8095d5ebe23e20217e457661b9c141ed7b11b25",
+        "match": true
+      },
+      "csv_pin": {
+        "path": "gemini/cases/2003/031229Y5/v1/excel_import.csv",
+        "blob": "e76fd5d5de95784d6f2f9087ccc557a425eac9f1",
+        "match": true
+      },
+      "key_match": true,
+      "hash_match": true,
+      "page_count_match": true,
+      "rows": 40,
+      "attributes": 40,
+      "unique_csv_keys": 40,
+      "unique_json_keys": 40,
+      "facts": 6,
+      "refs": 19,
+      "physical_refs": 19,
+      "issues": {
+        "key": [],
+        "rationale": [],
+        "factIds": [],
+        "missingFacts": [],
+        "role": [],
+        "pageOut": []
+      },
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    }
+  ],
+  "limitations": [
+    "No semantic review, no independent QA, no execution-time source attestation."
+  ],
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false
+}
