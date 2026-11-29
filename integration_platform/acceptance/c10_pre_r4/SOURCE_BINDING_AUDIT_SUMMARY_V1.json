@@ -1,0 +1,119 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R4-A",
+  "status": "ALL114_DECLARATION_LINKS_AUDITED_NO_ELIGIBILITY_DECISIONS",
+  "date": "2026-11-29",
+  "scope": "Frozen source declarations only; not reviewer input for blind analysis",
+  "audit_ref": "15e84730e8d0cfd4e0b7dbf5eae19d67f2357bf3",
+  "neutral_census_blob": "90a76383e5270c6ac09e55eadae6a91c964c9267",
+  "shards": [
+    {
+      "model": "CHATGPT",
+      "path": "integration_platform/acceptance/c10_pre_r4/CHATGPT_BINDING_0_15_V1.json",
+      "blob": "6ce79acb342f59f99d86176ce629d1ddb49887ee",
+      "count": 15
+    },
+    {
+      "model": "CHATGPT",
+      "path": "integration_platform/acceptance/c10_pre_r4/CHATGPT_BINDING_15_30_V1.json",
+      "blob": "b6c49a5d36398563dfc20979c435e80ab03f1656",
+      "count": 15
+    },
+    {
+      "model": "CHATGPT",
+      "path": "integration_platform/acceptance/c10_pre_r4/CHATGPT_BINDING_30_38_V1.json",
+      "blob": "585ff35dd846caa7972c20a7d9adf4927e08a8bc",
+      "count": 8
+    },
+    {
+      "model": "GEMINI",
+      "path": "integration_platform/acceptance/c10_pre_r4/GEMINI_BINDING_0_15_V1.json",
+      "blob": "e06d35bb33fa26d2a59c3d71d88c4c1e64d28b50",
+      "count": 15
+    },
+    {
+      "model": "GEMINI",
+      "path": "integration_platform/acceptance/c10_pre_r4/GEMINI_BINDING_15_30_V1.json",
+      "blob": "b1cdfbc0c45c30d30221f63b3968750b01579922",
+      "count": 15
+    },
+    {
+      "model": "GEMINI",
+      "path": "integration_platform/acceptance/c10_pre_r4/GEMINI_BINDING_30_38_V1.json",
+      "blob": "7bdfb736bde08057036091398d0046787ba031f0",
+      "count": 8
+    },
+    {
+      "model": "CLAUDE",
+      "path": "integration_platform/acceptance/c10_pre_r4/CLAUDE_BINDING_0_15_V1.json",
+      "blob": "10269d9c000a4aae3f54c5357b601432d7f6f46b",
+      "count": 15
+    },
+    {
+      "model": "CLAUDE",
+      "path": "integration_platform/acceptance/c10_pre_r4/CLAUDE_BINDING_15_30_V1.json",
+      "blob": "0b914a076a5d250908180677159ab3ce88dbfc83",
+      "count": 15
+    },
+    {
+      "model": "CLAUDE",
+      "path": "integration_platform/acceptance/c10_pre_r4/CLAUDE_BINDING_30_38_V1.json",
+      "blob": "93f08e881536cea2cd0965f152cfc09da3478b71",
+      "count": 8
+    }
+  ],
+  "models": {
+    "CHATGPT": {
+      "count": 38,
+      "counts": {
+        "PINNED_PACKET_HASH_MATCH": 38
+      },
+      "hash_matches": 38,
+      "missing_hash": 0,
+      "declared_pages_match": 0,
+      "missing_declared_pages": 38,
+      "approved": 0
+    },
+    "GEMINI": {
+      "count": 38,
+      "counts": {
+        "DECLARED_HASH_AND_PAGE_MATCH": 37,
+        "HOLD_HASH_UNAVAILABLE": 1
+      },
+      "hash_matches": 37,
+      "missing_hash": 1,
+      "declared_pages_match": 37,
+      "missing_declared_pages": 1,
+      "approved": 0
+    },
+    "CLAUDE": {
+      "count": 38,
+      "counts": {
+        "HOLD_HASH_UNAVAILABLE": 38
+      },
+      "hash_matches": 0,
+      "missing_hash": 38,
+      "declared_pages_match": 0,
+      "missing_declared_pages": 38,
+      "approved": 0
+    }
+  },
+  "total": 114,
+  "unique_keys": 114,
+  "source_hash_match": 75,
+  "missing_hash": 39,
+  "non_null_hash_mismatch": 0,
+  "execution_time_input_proven": 0,
+  "approved": 0,
+  "eligible": 0,
+  "can_ship": false,
+  "actual_data_import": false,
+  "main_merge": false,
+  "limitations": [
+    "Existing 7 Gemini HOLD and 38 Claude HOLD remain unchanged. ROOT-004 original Gemini v1 lacks hash; B05 later evidence does not retroactively prove original run.",
+    "ChatGPT packet has provenance SHA256, no separate declared physical page count checked in this stage.",
+    "No execution-time logs, source semantic inspection, independence adjudication, automated regression suite, or official resolution of report identity exceptions.",
+    "Do not supply cross-model combined materials to independent reviewers."
+  ],
+  "next": "C10_PRE_R4_B_IDENTITY_EXCEPTION_AND_BINDING_DISPOSITION_PROTOCOL"
+}
