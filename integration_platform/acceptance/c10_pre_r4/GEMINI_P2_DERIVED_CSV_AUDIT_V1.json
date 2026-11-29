@@ -1,0 +1,1776 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R4-D",
+  "model": "GEMINI",
+  "scope": "P2_DERIVED_CSV_RAW_AND_ROW_AUDIT",
+  "source_ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e",
+  "remediation_ref": "dafd93aec8949521e8207e311c3e7c57876029b6",
+  "register_blob": "38f59eb3148c00d3ff732b83cf0812760be9d8e3",
+  "worklist_blob": "15993e08b684a74aa10304914f06c211e6abdb6d",
+  "method": "Base64 raw bytes SHA256 with abc known vector self-test, parse CSV quoted fields; original and derived key/vote compare, derived rationale/fact IDs vs pinned review JSON. No semantic proof or independent QA.",
+  "records": [
+    {
+      "queue_id": "ROOT-014",
+      "event_id": "170327K4",
+      "original": {
+        "path": "gemini/cases/2017/170327K4/v1/excel_import.csv",
+        "blob": "520636f2dd6e4b5d33d3ded20f82a2e88a1f5c2c",
+        "sha256": "b3fa6ef9344e16a1f324ac6a7beb868c510663b0483f87868b1e57b97be9300c",
+        "rows": 40
+      },
+      "derived": {
+        "path": "quality_remediation/derived/ROOT-014/v1/excel_import.csv",
+        "blob": "0b2d813c11f704456177245b5494fbea9b907f83",
+        "sha256": "95743db4a5f76d8a3de206eaa4ee34c38b3d0ae6d2f04d80c9ff8469ba7366a2",
+        "expected_sha256": "95743db4a5f76d8a3de206eaa4ee34c38b3d0ae6d2f04d80c9ff8469ba7366a2",
+        "rows": 40
+      },
+      "review_blob": "594e6ec2269aa5232a85568ad70b0bfdab699bf0",
+      "pins_match": true,
+      "hash_match": true,
+      "unique_keys": true,
+      "structural_key_or_vote_mismatches": [],
+      "rationale_mismatches": [],
+      "fact_id_mismatches": [],
+      "changes": [
+        {
+          "key": "ROOT-014-PA1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-PA2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-PA3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-QA1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-QA2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-QA3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-QA4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-CO1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-CO2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-CO3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-CO4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-LA1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-LA2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-LA3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-LA4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-LA5",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-LA6",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-LA7",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-LA8",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-DM1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-DM2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-DM3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-WE1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-WE2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-WE3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-WE4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-CL1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-CL2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-CL3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-CL4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-PI1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-PI2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-PI3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-PI4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-RC1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-RC2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-WP1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-WP2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-WP3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-014-WP4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        }
+      ],
+      "format_check": "PASS",
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "candidate_activation": false,
+      "decision": null,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-015",
+      "event_id": "161220HU5",
+      "original": {
+        "path": "gemini/cases/2016/161220HU5/v1/excel_import.csv",
+        "blob": "a469528e535c5e2d8fda2ad8710eb08801987d2b",
+        "sha256": "4d6366a2b20e694621fb3ce587ce785fee1af6f6ea98da25f87c1196a25dad52",
+        "rows": 40
+      },
+      "derived": {
+        "path": "quality_remediation/derived/ROOT-015/v1/excel_import.csv",
+        "blob": "d69d52e8bfe8962602314d5c806a2664f95685dd",
+        "sha256": "9d65d033ecf1b6c81bc71942770771f38e9a863a25b32719f41ae37627a74067",
+        "expected_sha256": "9d65d033ecf1b6c81bc71942770771f38e9a863a25b32719f41ae37627a74067",
+        "rows": 40
+      },
+      "review_blob": "7022c20f0d1b7c2a9e4cff38b8521cf0d8db57c8",
+      "pins_match": true,
+      "hash_match": true,
+      "unique_keys": true,
+      "structural_key_or_vote_mismatches": [],
+      "rationale_mismatches": [],
+      "fact_id_mismatches": [],
+      "changes": [
+        {
+          "key": "ROOT-015-PA1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-PA2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-PA3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-QA1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-QA2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-QA3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-QA4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-CO1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-CO2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-CO3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-CO4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-LA1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-LA2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-LA3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-LA4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-LA5",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-LA6",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-LA7",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-LA8",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-DM1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-DM2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-DM3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-WE1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-WE2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-WE3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-WE4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-CL1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-CL2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-CL3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-CL4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-PI1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-PI2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-PI3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-PI4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-RC1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-RC2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-WP1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-WP2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-WP3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-015-WP4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        }
+      ],
+      "format_check": "PASS",
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "candidate_activation": false,
+      "decision": null,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-018",
+      "event_id": "141017Y3",
+      "original": {
+        "path": "gemini/cases/2014/141017Y3/v1/excel_import.csv",
+        "blob": "b19e35050b74f2dc619e466744298db4678b1282",
+        "sha256": "3697282d8b04933d66f21f533dd371514d8a2d089f98fd06f3592facae3d0eab",
+        "rows": 40
+      },
+      "derived": {
+        "path": "quality_remediation/derived/ROOT-018/v1/excel_import.csv",
+        "blob": "1107da68cff3aed82a0d4f1889bdadf86dc833fe",
+        "sha256": "c3b082112ce0339e6c8a3102c11b4b8ad7d367c8f64a0f6153872f8ec3a014a4",
+        "expected_sha256": "c3b082112ce0339e6c8a3102c11b4b8ad7d367c8f64a0f6153872f8ec3a014a4",
+        "rows": 40
+      },
+      "review_blob": "1db8de8f2d33cee4023da6d0b080b79af6c0510d",
+      "pins_match": true,
+      "hash_match": true,
+      "unique_keys": true,
+      "structural_key_or_vote_mismatches": [],
+      "rationale_mismatches": [],
+      "fact_id_mismatches": [],
+      "changes": [
+        {
+          "key": "ROOT-018-PA1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-PA2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-PA3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-QA1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-QA2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-QA3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-QA4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-CO1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-CO2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-CO3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-CO4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-LA1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-LA2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-LA3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-LA4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-LA5",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-LA6",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-LA7",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-LA8",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-DM1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-DM2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-DM3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-WE1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-WE2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-WE3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-WE4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-CL1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-CL2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-CL3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-CL4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-PI1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-PI2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-PI3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-PI4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-RC1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-RC2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-WP1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-WP2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-WP3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-018-WP4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        }
+      ],
+      "format_check": "PASS",
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "candidate_activation": false,
+      "decision": null,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-019",
+      "event_id": "141001Y12",
+      "original": {
+        "path": "gemini/cases/2014/141001Y12/v1/excel_import.csv",
+        "blob": "5fc2c9b78a6ae9e7c71b38c6d16b547c83e5e489",
+        "sha256": "52da0a93ff99ac292050f0676ca18984fce2031d872e6c40afa2fb1e34b3e53a",
+        "rows": 40
+      },
+      "derived": {
+        "path": "quality_remediation/derived/ROOT-019/v1/excel_import.csv",
+        "blob": "8f5324ff76a17fa3ca679748c84320d3196c1ba1",
+        "sha256": "037a34770150eb643652b55a486e138de8b001313e9bb3db47ec0bca61350a8e",
+        "expected_sha256": "037a34770150eb643652b55a486e138de8b001313e9bb3db47ec0bca61350a8e",
+        "rows": 40
+      },
+      "review_blob": "646d93b93433f90a0c36ed9dbd119ce77cd982c3",
+      "pins_match": true,
+      "hash_match": true,
+      "unique_keys": true,
+      "structural_key_or_vote_mismatches": [],
+      "rationale_mismatches": [],
+      "fact_id_mismatches": [],
+      "changes": [
+        {
+          "key": "ROOT-019-PA1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-PA2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-PA3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-QA1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-QA2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-QA3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-QA4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-CO1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-CO2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-CO3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-CO4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-LA1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-LA2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-LA3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-LA4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-LA5",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-LA6",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-LA7",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-LA8",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-DM1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-DM2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-DM3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-WE1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-WE2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-WE3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-WE4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-CL1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-CL2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-CL3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-CL4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-PI1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-PI2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-PI3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-PI4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-RC1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-RC2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-WP1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-WP2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-WP3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-019-WP4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        }
+      ],
+      "format_check": "PASS",
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "candidate_activation": false,
+      "decision": null,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-020",
+      "event_id": "140617W4",
+      "original": {
+        "path": "gemini/cases/2014/140617W4/v1/excel_import.csv",
+        "blob": "364ada1dee3b19a863d290bb815f0ec727a1bfcb",
+        "sha256": "fe102cd3e9a1ca746d99c6c4a305c8f826783fa5559513d846d6c5d71573a386",
+        "rows": 40
+      },
+      "derived": {
+        "path": "quality_remediation/derived/ROOT-020/v1/excel_import.csv",
+        "blob": "d78f1d1deef55e2decc60f91e824941903a79907",
+        "sha256": "f7be67b013c2a4e02747a6595ad5e9404d3641fe2835e49c196dd8eeb3a100cc",
+        "expected_sha256": "f7be67b013c2a4e02747a6595ad5e9404d3641fe2835e49c196dd8eeb3a100cc",
+        "rows": 40
+      },
+      "review_blob": "9eb09141006eb8484ba393a83f247da3ac56889d",
+      "pins_match": true,
+      "hash_match": true,
+      "unique_keys": true,
+      "structural_key_or_vote_mismatches": [],
+      "rationale_mismatches": [],
+      "fact_id_mismatches": [],
+      "changes": [
+        {
+          "key": "ROOT-020-PA1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-PA2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-PA3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-QA1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-QA2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-QA3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-QA4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-CO1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-CO2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-CO3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-CO4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-LA1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-LA2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-LA3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-LA4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-LA5",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-LA6",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-LA7",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-LA8",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-DM1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-DM2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-DM3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-WE1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-WE2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-WE3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-WE4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-CL1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-CL2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-CL3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-CL4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-PI1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-PI2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-PI3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-PI4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-RC1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-RC2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-WP1",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-WP2",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-WP3",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        },
+        {
+          "key": "ROOT-020-WP4",
+          "changed_fields": [
+            "rationale",
+            "source"
+          ],
+          "original_rationale_matches_review": true
+        }
+      ],
+      "format_check": "PASS",
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "candidate_activation": false,
+      "decision": null,
+      "eligible": false
+    }
+  ],
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false
+}
