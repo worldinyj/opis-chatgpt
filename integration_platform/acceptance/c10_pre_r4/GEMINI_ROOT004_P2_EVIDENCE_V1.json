@@ -1,0 +1,73 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R4-D",
+  "model": "GEMINI",
+  "queue_id": "ROOT-004",
+  "event_id": "240319W3",
+  "worklist_blob": "15993e08b684a74aa10304914f06c211e6abdb6d",
+  "review_pin": {
+    "path": "gemini/cases/2024/240319W3/v1/review.json",
+    "blob": "e7ae07c610fae3d348fcf4550052f85cb708718f",
+    "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+  },
+  "b05": {
+    "path": "quality_remediation/B05_ROOT004_SOURCE_REINSPECTION.md",
+    "blob": "a295e5b361b2f4865c79903178cb24cbfdf3638a",
+    "ref": "dafd93aec8949521e8207e311c3e7c57876029b6"
+  },
+  "neutral_pdf": {
+    "size_bytes": 11276268,
+    "physical_pages": 88,
+    "sha256": "fdb886161c5c51b07b2ac823068feb5d6b6a4a5216f303aeda7ffc1a14969ccf"
+  },
+  "original_source": {
+    "filename": "2024-03-19_월성 3호기 13.8kV  등급4전원 BUB  모선 화재 및  전원상실에 의한 원자로 정지.pdf",
+    "report_number": "2024-03호(240319W3)",
+    "report_date": "2024-10-14",
+    "sha256": null,
+    "pdf_page_count": null,
+    "reading_scope": "Google Drive 텍스트 추출을 통해 표지, 조사자·검토자·확인자 명단, 사건 요약, 1장 개요~4장 결론(인쇄쪽 1~47쪽), 붙임 1~13(인쇄쪽 48~76쪽) 원문 전체 판독. Drive 다운로드 도구의 10MB 크기 제한(원본 11,276,268 bytes)으로 바이너리 다운로드 및 로컬 SHA-256 해시·총 PDF 페이지 수 직접 검증은 미수행(PDF_READ_HASH_UNAVAILABLE). 붙임 14~16(인쇄쪽 77~88쪽 추정)은 텍스트 추출 출력 길이 제한으로 원문 페이지 미열람이나 핵심 내용은 본문 3.5.1·3.5.2·3.7절에서 확인.",
+    "verification": "PDF_READ_HASH_UNAVAILABLE"
+  },
+  "dm3": {
+    "code": "DM3",
+    "role": "P",
+    "review_result": "미선정",
+    "fact_ids": [
+      "GEMINI-F14"
+    ],
+    "printed_pages": [
+      30,
+      66,
+      68,
+      69
+    ],
+    "linked_fact_pages": [
+      29,
+      30,
+      32,
+      65,
+      66
+    ],
+    "unlinked_pages": [
+      68,
+      69
+    ]
+  },
+  "findings": [
+    "B05 recorded full PDF binary and page map verification; this turn re-read pinned B05 and compared its records to neutral census, not fresh PDF rendering.",
+    "DM3 references pages 68,69 not linked to F14; retain original role P, no automatic change.",
+    "Historical original hash null, original reading scope incomplete; later inspection does not prove original run."
+  ],
+  "required_actions": [
+    "Recover original input provenance or independently rerun under approved protocol",
+    "Review DM3 fact linkage and section evidence with model-isolated reviewer",
+    "Review omitted appendices and original evidence limitations",
+    "Authorized explicit decision"
+  ],
+  "decision": null,
+  "eligible": false,
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false
+}
