@@ -1,0 +1,330 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R4-E",
+  "model": "CHATGPT",
+  "scope": "P3_BASELINE_STRUCTURE_ONLY",
+  "source_ref": "859512721debe4f5441accec97c8aa64f030c1fd",
+  "grid_ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e",
+  "grid_blob": "f5174189f9f76b044b92a1b23318cd8ffac9ef34",
+  "worklist_blob": "6507dd3861ee835e9bdca9effd33b8fd806b2dfe",
+  "start": 8,
+  "end": 16,
+  "records": [
+    {
+      "queue_id": "ROOT-010",
+      "event_id": "200719HU6",
+      "packet": {
+        "path": "cases/2020/200719HU6/review_package/EXPERT_REVIEW_PACKET_V1.json",
+        "blob": "f56819ae76b8323d63e6b46be3d60340b170b67a",
+        "match": true
+      },
+      "normalized": {
+        "path": "cases/2020/200719HU6/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "90d44bddc0e588cca8590652111abedd2d4814bf",
+        "match": true
+      },
+      "key_match": true,
+      "source_hash_match": true,
+      "grid_rows": 40,
+      "normalized_rows": 40,
+      "unique_codes": 40,
+      "role_names": {
+        "ADDITIONAL_REVIEW_PENDING": 21,
+        "INDIRECT_REVIEW_CANDIDATE": 4,
+        "DIRECT_REVIEW_CANDIDATE": 5,
+        "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY": 10
+      },
+      "role_crosswalk": {
+        "ADDITIONAL_REVIEW_PENDING:A": 21,
+        "INDIRECT_REVIEW_CANDIDATE:I": 4,
+        "DIRECT_REVIEW_CANDIDATE:D": 5,
+        "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY:N": 10
+      },
+      "mismatches": [],
+      "refs": 16,
+      "rationale_count": 9,
+      "physical_refs": 16,
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-011",
+      "event_id": "190510HB1",
+      "packet": {
+        "path": "cases/2019/190510HB1/review_package/EXPERT_REVIEW_PACKET_V1.json",
+        "blob": "2d3bde2d491677c69f5414f2b020d794990d6c0a",
+        "match": true
+      },
+      "normalized": {
+        "path": "cases/2019/190510HB1/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "0f597627ee408e2dbe7dd8b26f014035ca68f22f",
+        "match": true
+      },
+      "key_match": true,
+      "source_hash_match": true,
+      "grid_rows": 40,
+      "normalized_rows": 40,
+      "unique_codes": 40,
+      "role_names": {
+        "INDIRECT_REVIEW_CANDIDATE": 6,
+        "ADDITIONAL_REVIEW_PENDING": 14,
+        "DIRECT_REVIEW_CANDIDATE": 11,
+        "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY": 8,
+        "EDUCATION_ONLY": 1
+      },
+      "role_crosswalk": {
+        "INDIRECT_REVIEW_CANDIDATE:I": 6,
+        "ADDITIONAL_REVIEW_PENDING:A": 14,
+        "DIRECT_REVIEW_CANDIDATE:D": 11,
+        "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY:N": 8,
+        "EDUCATION_ONLY:H": 1
+      },
+      "mismatches": [],
+      "refs": 30,
+      "rationale_count": 18,
+      "physical_refs": 30,
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-012",
+      "event_id": "190121W3",
+      "packet": {
+        "path": "cases/2019/190121W3/review_package/EXPERT_REVIEW_PACKET_V1.json",
+        "blob": "29adde9e1e057d518cc093f80d5b76a9100097cb",
+        "match": true
+      },
+      "normalized": {
+        "path": "cases/2019/190121W3/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "0436fbad707ba834d586064e5d3a4bd7f3dfb396",
+        "match": true
+      },
+      "key_match": true,
+      "source_hash_match": true,
+      "grid_rows": 40,
+      "normalized_rows": 40,
+      "unique_codes": 40,
+      "role_names": {
+        "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY": 21,
+        "ADDITIONAL_REVIEW_PENDING": 14,
+        "EDUCATION_ONLY": 1,
+        "INDIRECT_REVIEW_CANDIDATE": 1,
+        "DIRECT_REVIEW_CANDIDATE": 3
+      },
+      "role_crosswalk": {
+        "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY:N": 21,
+        "ADDITIONAL_REVIEW_PENDING:A": 14,
+        "EDUCATION_ONLY:H": 1,
+        "INDIRECT_REVIEW_CANDIDATE:I": 1,
+        "DIRECT_REVIEW_CANDIDATE:D": 3
+      },
+      "mismatches": [],
+      "refs": 8,
+      "rationale_count": 5,
+      "physical_refs": 8,
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-013",
+      "event_id": "180611W3",
+      "packet": {
+        "path": "cases/2018/180611W3/review_package/EXPERT_REVIEW_PACKET_V1.json",
+        "blob": "bfee1d6e259a8af35d216c9a17436fc770f8b6bb",
+        "match": true
+      },
+      "normalized": {
+        "path": "cases/2018/180611W3/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "64044ae8926b9a820f045cd02510b6a3261d6a71",
+        "match": true
+      },
+      "key_match": true,
+      "source_hash_match": true,
+      "grid_rows": 40,
+      "normalized_rows": 40,
+      "unique_codes": 40,
+      "role_names": {
+        "ADDITIONAL_REVIEW_PENDING": 15,
+        "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY": 17,
+        "DIRECT_REVIEW_CANDIDATE": 8
+      },
+      "role_crosswalk": {
+        "ADDITIONAL_REVIEW_PENDING:A": 15,
+        "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY:N": 17,
+        "DIRECT_REVIEW_CANDIDATE:D": 8
+      },
+      "mismatches": [],
+      "refs": 12,
+      "rationale_count": 8,
+      "physical_refs": 12,
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-014",
+      "event_id": "170327K4",
+      "packet": {
+        "path": "cases/2017/170327K4/review_package/EXPERT_REVIEW_PACKET_V1.json",
+        "blob": "4f41c651ae8044589f52d29f7b3808ec67f1e0d4",
+        "match": true
+      },
+      "normalized": {
+        "path": "cases/2017/170327K4/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "340632440df7057872bebadf7a29b96d1179c0a6",
+        "match": true
+      },
+      "key_match": true,
+      "source_hash_match": true,
+      "grid_rows": 40,
+      "normalized_rows": 40,
+      "unique_codes": 40,
+      "role_names": {
+        "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY": 21,
+        "ADDITIONAL_REVIEW_PENDING": 14,
+        "DIRECT_REVIEW_CANDIDATE": 5
+      },
+      "role_crosswalk": {
+        "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY:N": 21,
+        "ADDITIONAL_REVIEW_PENDING:A": 14,
+        "DIRECT_REVIEW_CANDIDATE:D": 5
+      },
+      "mismatches": [],
+      "refs": 6,
+      "rationale_count": 5,
+      "physical_refs": 6,
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-015",
+      "event_id": "161220HU5",
+      "packet": {
+        "path": "cases/2016/161220HU5/review_package/EXPERT_REVIEW_PACKET_V1.json",
+        "blob": "f73ca8d7e784f91b54dc424b9394659d86e4788c",
+        "match": true
+      },
+      "normalized": {
+        "path": "cases/2016/161220HU5/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "6d9aba674a5711ac7e6960b955963b1880b5d9a8",
+        "match": true
+      },
+      "key_match": true,
+      "source_hash_match": true,
+      "grid_rows": 40,
+      "normalized_rows": 40,
+      "unique_codes": 40,
+      "role_names": {
+        "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY": 22,
+        "ADDITIONAL_REVIEW_PENDING": 15,
+        "INDIRECT_REVIEW_CANDIDATE": 1,
+        "DIRECT_REVIEW_CANDIDATE": 2
+      },
+      "role_crosswalk": {
+        "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY:N": 22,
+        "ADDITIONAL_REVIEW_PENDING:A": 15,
+        "INDIRECT_REVIEW_CANDIDATE:I": 1,
+        "DIRECT_REVIEW_CANDIDATE:D": 2
+      },
+      "mismatches": [],
+      "refs": 6,
+      "rationale_count": 3,
+      "physical_refs": 6,
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-016",
+      "event_id": "160227HB1",
+      "packet": {
+        "path": "cases/2016/160227HB1/review_package/EXPERT_REVIEW_PACKET_V1.json",
+        "blob": "ffede0ebe45c3afcd099294fcdab40d5898e04f1",
+        "match": true
+      },
+      "normalized": {
+        "path": "cases/2016/160227HB1/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "5721fa33bc36ad072252c67c75bad539efbc2464",
+        "match": true
+      },
+      "key_match": true,
+      "source_hash_match": true,
+      "grid_rows": 40,
+      "normalized_rows": 40,
+      "unique_codes": 40,
+      "role_names": {
+        "ADDITIONAL_REVIEW_PENDING": 14,
+        "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY": 19,
+        "DIRECT_REVIEW_CANDIDATE": 7
+      },
+      "role_crosswalk": {
+        "ADDITIONAL_REVIEW_PENDING:A": 14,
+        "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY:N": 19,
+        "DIRECT_REVIEW_CANDIDATE:D": 7
+      },
+      "mismatches": [],
+      "refs": 11,
+      "rationale_count": 7,
+      "physical_refs": 11,
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-018",
+      "event_id": "141017Y3",
+      "packet": {
+        "path": "cases/2014/141017Y3/review_package/EXPERT_REVIEW_PACKET_V1.json",
+        "blob": "9ee085e202eae1e8db236ca2fa17221744f267ef",
+        "match": true
+      },
+      "normalized": {
+        "path": "cases/2014/141017Y3/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "5d2c81f5458945b4720d000948e91caa6fd22bfe",
+        "match": true
+      },
+      "key_match": true,
+      "source_hash_match": true,
+      "grid_rows": 40,
+      "normalized_rows": 40,
+      "unique_codes": 40,
+      "role_names": {
+        "ADDITIONAL_REVIEW_PENDING": 18,
+        "DIRECT_REVIEW_CANDIDATE": 4,
+        "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY": 16,
+        "INDIRECT_REVIEW_CANDIDATE": 2
+      },
+      "role_crosswalk": {
+        "ADDITIONAL_REVIEW_PENDING:A": 18,
+        "DIRECT_REVIEW_CANDIDATE:D": 4,
+        "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY:N": 16,
+        "INDIRECT_REVIEW_CANDIDATE:I": 2
+      },
+      "mismatches": [],
+      "refs": 10,
+      "rationale_count": 6,
+      "physical_refs": 10,
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    }
+  ],
+  "limitations": [
+    "Normalized evidence classification and known role names compared to baseline; no semantic verification, raw artifact rehash or independent decision."
+  ],
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false
+}
