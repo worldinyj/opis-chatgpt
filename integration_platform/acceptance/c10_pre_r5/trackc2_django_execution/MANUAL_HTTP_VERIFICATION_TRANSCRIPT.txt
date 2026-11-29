@@ -1,0 +1,62 @@
+C10-PRE-R5 Track C-2: manual curl-based verification of the local Django
+expert review server (local_web.py, port overridden to 127.0.0.1:8899
+because 8000 was already held by an unrelated pre-existing process on
+this machine). Workspace and password are not committed; only the
+observed HTTP behavior is recorded here.
+
+1) GET /accounts/login/ (unauthenticated)
+   -> HTTP 200, real login form rendered (title "OPIS 합성 로그인"),
+      CSRF token present in a hidden field.
+
+2) GET /fixture/core-review/SYNTHETIC-001-PA1/ (unauthenticated, no
+   session cookie)
+   -> HTTP 302 redirect to the login URL (login_required enforced).
+
+3) POST /accounts/login/ with username=fixture:expert, correct password,
+   and the CSRF token from step 1
+   -> HTTP 302 (successful login), sessionid + csrftoken cookies set.
+
+4) GET /fixture/core-review/SYNTHETIC-001-PA1/ (authenticated as
+   fixture:expert)
+   -> HTTP 200. Rendered page showed:
+      - Snapshot 1, fingerprint (sha256) displayed
+      - Status: EXPERT_REVIEW_REQUIRED
+      - 3-model comparison table: CHATGPT ELIGIBLE/N/미선정,
+        GEMINI ELIGIBLE/A/판단보류, CLAUDE ELIGIBLE/N/미선정
+      - Draft-decision form (선정/미선정/판단보류 select + rationale
+        textarea), hidden snapshot/fingerprint/revision=0 fields
+      - Explicit note: "원문 및 사실 대장 상세 조회는 후속 연결
+        대상입니다" (original-text/fact-ledger detail lookup is not yet
+        wired into this screen -- a real, pre-existing, explicitly
+        disclosed gap, not something this session introduced or fixed)
+
+5) GET /fixture/core-review/SYNTHETIC-002-WP1/ (different event +
+   attribute, to confirm the screen is not hardcoded to one key)
+   -> HTTP 200. Status PENDING_INPUT (CLAUDE availability=HOLD, not
+      ELIGIBLE) rendered correctly as "읽기 전용 또는 입력 대기" with no
+      edit form shown -- confirms the undetermined/pending state is
+      visually distinguished from a determinate status, and that the
+      edit form only appears when editable per core_review.py's
+      can_edit logic.
+
+6) POST /fixture/core-review/SYNTHETIC-001-PA1/ with
+   decision=NOT_SELECTED, reason="시험 목적의 합성 판단 근거",
+   snapshot=1, the fingerprint from step 4, revision=0, and a fresh CSRF
+   token
+   -> HTTP 302 redirect back to the same URL (submission accepted).
+
+7) GET /fixture/core-review/SYNTHETIC-001-PA1/ again
+   -> HTTP 200. Page now additionally showed:
+      "현재 판본 최근 초안: NOT_SELECTED — 시험 목적의 합성 판단 근거"
+      "fixture:expert / 2000-01-01"
+      and the form's hidden revision field advanced from 0 to 1.
+      Confirms append-only revision tracking and draft-decision history
+      display work end-to-end against a real (synthetic) database
+      through a real Django view, not just at the unit-test level.
+
+All data in this verification is synthetic (SYNTHETIC-001..003), created
+by local_web.py's own fixture() call -- no real event, attribute, or
+model-analysis data was read, displayed, or written during this
+verification. Server stopped after verification; workspace (containing
+the SQLite DB and secret key) was not committed and lives outside the
+repository under this session's scratch directory.

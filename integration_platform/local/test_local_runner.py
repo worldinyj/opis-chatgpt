@@ -24,4 +24,21 @@ class RunnerTests(unittest.TestCase):
             env=runner.environment(self.repo);self.assertNotIn('OPIS_CONTRACT_FIXTURE',env);self.assertNotIn('DJANGO_SETTINGS_MODULE',env);self.assertNotEqual(env['PYTHONPATH'],'bad')
     def test_preflight_reject(self):
         with self.assertRaises(Exception):runner.preflight(self.repo)
+    def test_c02_count_ignores_data_count_lines(self):
+        """C10-PRE-R5 Track C-2 fix: the C02 regex must sum only the three
+        'PASS N checks/tests; SQLite...' summary lines, not every
+        'PASS N <noun>' fixture-data-count line (e.g. 'PASS 38 events').
+        Before the fix this fixture would have observed 10779, not 61."""
+        (self.repo/'integration_platform'/'fixture.py').write_text(
+            "print('PASS 20 checks; SQLite 3.51.0; synthetic only')\n"
+            "print('PASS 38 events')\n"
+            "print('PASS 1520 review keys')\n"
+            "print('PASS 4560 explicit slots')\n"
+            "print('PASS 19 R1 tests; SQLite 3.51.0')\n"
+            "print('PASS 22 R2 checks; SQLite 3.51.0')\n"
+            "print('PASS 4560 slots')\n",
+            encoding='utf-8')
+        r=runner.run_suite(self.repo,self.out,('C02','fixture.py',(),(),61),runner.environment(self.repo))
+        self.assertEqual(r['observed_tests'],61)
+        self.assertEqual(r['status'],'PASS')
 if __name__=='__main__':unittest.main(verbosity=2)

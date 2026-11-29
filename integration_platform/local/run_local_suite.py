@@ -96,7 +96,7 @@ def run_suite(repo,out,suite,env):
         (out/(name+'.log')).write_bytes(p.stdout)
         log=p.stdout.decode('utf-8',errors='replace')
         counts=re.findall(r'^Ran (\d+) tests? in ',log,re.M)
-        if name=='C02':counts=re.findall(r'^PASS (\d+) ',log,re.M)
+        if name=='C02':counts=re.findall(r'^PASS (\d+) (?:\w+ )?(?:checks|tests?)\b.*SQLite',log,re.M)
         observed=sum(map(int,counts)) if counts else None
         clean=p.returncode==0 and observed==expected and not re.search(r'skipped=|expected failures=|unexpected successes=',log)
         return dict(id=name,status='PASS' if clean else 'FAIL',returncode=p.returncode,seconds=round(time.monotonic()-start,3),expected_tests=expected,observed_tests=observed)

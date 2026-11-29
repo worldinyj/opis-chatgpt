@@ -1,0 +1,248 @@
+=== Command: .venv/bin/python -m pip install -r integration_platform/local/requirements-local.txt ===
+(see conversation; Django 5.2.19, jsonschema 4.26.0, scikit-learn, statsmodels, pandas installed successfully)
+
+=== Command: .venv/bin/python integration_platform/local/test_local_runner.py -v ===
+test_c02_count_ignores_data_count_lines (__main__.RunnerTests.test_c02_count_ignores_data_count_lines)
+C10-PRE-R5 Track C-2 fix: the C02 regex must sum only the three ... ok
+test_failure (__main__.RunnerTests.test_failure) ... ok
+test_missing_dependency (__main__.RunnerTests.test_missing_dependency) ... ok
+test_preflight_reject (__main__.RunnerTests.test_preflight_reject) ... ok
+test_sanitize (__main__.RunnerTests.test_sanitize) ... ok
+test_skip (__main__.RunnerTests.test_skip) ... ok
+test_success (__main__.RunnerTests.test_success) ... ok
+test_wrong_count (__main__.RunnerTests.test_wrong_count) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.087s
+
+OK
+
+=== Command: .venv/bin/python integration_platform/local/run_local_suite.py --report-dir <outside-repo> (final run) ===
+{
+  "synthetic_only": true,
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false,
+  "acceptance_go": false,
+  "base": "6aecf146a077774290e05d07b2a69155bc651dc7",
+  "python": "3.12.10 (main, Nov 21 2025, 17:02:09) [Clang 17.0.0 (clang-1700.4.4.1)]",
+  "results": [
+    {
+      "id": "C02",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.217,
+      "expected_tests": 61,
+      "observed_tests": 61
+    },
+    {
+      "id": "C03",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.079,
+      "expected_tests": 18,
+      "observed_tests": 18
+    },
+    {
+      "id": "C03-R1",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.503,
+      "expected_tests": 16,
+      "observed_tests": 16
+    },
+    {
+      "id": "C04",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.081,
+      "expected_tests": 14,
+      "observed_tests": 14
+    },
+    {
+      "id": "C04-R1",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.121,
+      "expected_tests": 9,
+      "observed_tests": 9
+    },
+    {
+      "id": "C05",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.084,
+      "expected_tests": 9,
+      "observed_tests": 9
+    },
+    {
+      "id": "C05-R1",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 1.438,
+      "expected_tests": 6,
+      "observed_tests": 6
+    },
+    {
+      "id": "C06",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.046,
+      "expected_tests": 10,
+      "observed_tests": 10
+    },
+    {
+      "id": "C07",
+      "status": "BLOCKED_DEPENDENCY",
+      "missing": [
+        "artifact_tool"
+      ],
+      "expected_tests": 7
+    },
+    {
+      "id": "C07-PORTABLE",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.161,
+      "expected_tests": 17,
+      "observed_tests": 17
+    },
+    {
+      "id": "C07-ROUNDTRIP",
+      "status": "BLOCKED_DEPENDENCY",
+      "missing": [
+        "artifact_tool"
+      ],
+      "expected_tests": 2
+    },
+    {
+      "id": "C08",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.173,
+      "expected_tests": 7,
+      "observed_tests": 7
+    },
+    {
+      "id": "C09-AB",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.991,
+      "expected_tests": 9,
+      "observed_tests": 9
+    },
+    {
+      "id": "C09-R1",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.229,
+      "expected_tests": 7,
+      "observed_tests": 7
+    },
+    {
+      "id": "C09-C",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.394,
+      "expected_tests": 7,
+      "observed_tests": 7
+    },
+    {
+      "id": "C09-R2",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.276,
+      "expected_tests": 8,
+      "observed_tests": 8
+    },
+    {
+      "id": "C09-FINAL",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.058,
+      "expected_tests": 2,
+      "observed_tests": 2
+    },
+    {
+      "id": "C09-F1F2",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 1.185,
+      "expected_tests": 10,
+      "observed_tests": 10
+    },
+    {
+      "id": "C09-F3",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.157,
+      "expected_tests": 9,
+      "observed_tests": 9
+    },
+    {
+      "id": "C06-R1",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.041,
+      "expected_tests": 5,
+      "observed_tests": 5
+    },
+    {
+      "id": "C09-F4",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 1.006,
+      "expected_tests": 1,
+      "observed_tests": 1
+    },
+    {
+      "id": "C06-WEB",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 2.529,
+      "expected_tests": 6,
+      "observed_tests": 6
+    }
+  ],
+  "preflight": {
+    "source_files": 37,
+    "contract_blobs": 8,
+    "head": "8ca51f088ffdc0e1d6bf9762736d8b773247e98f"
+  },
+  "status": "INCOMPLETE_OR_FAILED"
+}
+
+=== C06-WEB (Django) suite log ===
+Creating test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+Found 6 test(s).
+Operations to perform:
+  Apply all migrations: auth, contenttypes, sessions
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0001_initial... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying sessions.0001_initial...test_csrf (test_django_core.WebTests.test_csrf) ... ok
+test_disabled (test_django_core.WebTests.test_disabled) ... ok
+test_expert_revision (test_django_core.WebTests.test_expert_revision) ... ok
+test_login_required (test_django_core.WebTests.test_login_required) ... ok
+test_pending (test_django_core.WebTests.test_pending) ... ok
+test_qa_read_only (test_django_core.WebTests.test_qa_read_only) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.136s
+
+OK
+Destroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+ OK
+System check identified no issues (0 silenced).

@@ -1,0 +1,193 @@
+{
+  "synthetic_only": true,
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false,
+  "acceptance_go": false,
+  "base": "6aecf146a077774290e05d07b2a69155bc651dc7",
+  "python": "3.12.10 (main, Nov 21 2025, 17:02:09) [Clang 17.0.0 (clang-1700.4.4.1)]",
+  "results": [
+    {
+      "id": "C02",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.217,
+      "expected_tests": 61,
+      "observed_tests": 61
+    },
+    {
+      "id": "C03",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.079,
+      "expected_tests": 18,
+      "observed_tests": 18
+    },
+    {
+      "id": "C03-R1",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.503,
+      "expected_tests": 16,
+      "observed_tests": 16
+    },
+    {
+      "id": "C04",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.081,
+      "expected_tests": 14,
+      "observed_tests": 14
+    },
+    {
+      "id": "C04-R1",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.121,
+      "expected_tests": 9,
+      "observed_tests": 9
+    },
+    {
+      "id": "C05",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.084,
+      "expected_tests": 9,
+      "observed_tests": 9
+    },
+    {
+      "id": "C05-R1",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 1.438,
+      "expected_tests": 6,
+      "observed_tests": 6
+    },
+    {
+      "id": "C06",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.046,
+      "expected_tests": 10,
+      "observed_tests": 10
+    },
+    {
+      "id": "C07",
+      "status": "BLOCKED_DEPENDENCY",
+      "missing": [
+        "artifact_tool"
+      ],
+      "expected_tests": 7
+    },
+    {
+      "id": "C07-PORTABLE",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.161,
+      "expected_tests": 17,
+      "observed_tests": 17
+    },
+    {
+      "id": "C07-ROUNDTRIP",
+      "status": "BLOCKED_DEPENDENCY",
+      "missing": [
+        "artifact_tool"
+      ],
+      "expected_tests": 2
+    },
+    {
+      "id": "C08",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.173,
+      "expected_tests": 7,
+      "observed_tests": 7
+    },
+    {
+      "id": "C09-AB",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.991,
+      "expected_tests": 9,
+      "observed_tests": 9
+    },
+    {
+      "id": "C09-R1",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.229,
+      "expected_tests": 7,
+      "observed_tests": 7
+    },
+    {
+      "id": "C09-C",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.394,
+      "expected_tests": 7,
+      "observed_tests": 7
+    },
+    {
+      "id": "C09-R2",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.276,
+      "expected_tests": 8,
+      "observed_tests": 8
+    },
+    {
+      "id": "C09-FINAL",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.058,
+      "expected_tests": 2,
+      "observed_tests": 2
+    },
+    {
+      "id": "C09-F1F2",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 1.185,
+      "expected_tests": 10,
+      "observed_tests": 10
+    },
+    {
+      "id": "C09-F3",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.157,
+      "expected_tests": 9,
+      "observed_tests": 9
+    },
+    {
+      "id": "C06-R1",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.041,
+      "expected_tests": 5,
+      "observed_tests": 5
+    },
+    {
+      "id": "C09-F4",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 1.006,
+      "expected_tests": 1,
+      "observed_tests": 1
+    },
+    {
+      "id": "C06-WEB",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 2.529,
+      "expected_tests": 6,
+      "observed_tests": 6
+    }
+  ],
+  "preflight": {
+    "source_files": 37,
+    "contract_blobs": 8,
+    "head": "8ca51f088ffdc0e1d6bf9762736d8b773247e98f"
+  },
+  "status": "INCOMPLETE_OR_FAILED"
+}

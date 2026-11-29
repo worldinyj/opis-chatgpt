@@ -2,8 +2,8 @@
   "track": "C",
   "branch": "develop/integration-platform",
   "source_ref": "fa145c17aff92e3ccf21ded05d0e85f545b0ab22",
-  "phase": "C10-PRE-R5-E2F_TRACKC1_CHATGPT_MAPPING_REVIEW_COMPLETE",
-  "status": "CONDITIONAL_MAPPING_PROPOSED_SENSITIVITY_ANALYZED_NOT_ADOPTED_NO_GO",
+  "phase": "C10-PRE-R5-E2G_TRACKC2_DJANGO_REAL_EXECUTION_COMPLETE",
+  "status": "TRACKC1_MAPPING_REVIEW_AND_TRACKC2_DJANGO_EXECUTION_BOTH_COMPLETE_NO_GO",
   "execution_status_history": {
     "note": "E2A and E2B describe two different things and must not be conflated: E2A is a RUNNER-READINESS record from a prior session that could not actually execute; E2B is THIS session's actual execution. Do not read e2a_raw_actual_cases_executed as having been true when e2a was written -- it was corrected in-place during E2B only because it is a count-of-fact field, not a historical narrative field; the narrative distinction lives here.",
     "C10_PRE_R5_E2A": {
@@ -75,9 +75,10 @@
     "C10_PRE_R5_E2D_PDF_PAGES_SELF_CONSISTENCY_DUAL_VERIFICATION_LAYER",
     "C10_PRE_R5_E2D_R1_MATCH_QUALITY_INDICATORS",
     "C10_PRE_R5_E2E_PHASE2_DATA_STRUCTURE_GAP_ANALYSIS_AND_VOTE_VOCABULARY_CHECK",
-    "C10_PRE_R5_E2F_TRACKC1_CHATGPT_MAPPING_STANDARDIZATION_REVIEW"
+    "C10_PRE_R5_E2F_TRACKC1_CHATGPT_MAPPING_STANDARDIZATION_REVIEW",
+    "C10_PRE_R5_E2G_TRACKC2_DJANGO_REAL_LOCAL_EXECUTION"
   ],
-  "next": "C10_PRE_R5_E2F_PHASE3_EXPERT_REVIEW_OF_VOTE_VOCABULARY_MAPPING_THEN_PHASE4_5_GAP_ANALYSIS",
+  "next": "AWAITING_EXPERT_DECISION_ON_CHATGPT_VOTE_MAPPING_AND_SCOPE_FOR_UNCONNECTED_DJANGO_SCREENS",
   "actual_data_import": false,
   "tests_executed": true,
   "approved": false,
@@ -626,5 +627,52 @@
   "c10_pre_r5_e2f_trackc1_approved": false,
   "c10_pre_r5_e2f_trackc1_can_ship": false,
   "c10_pre_r5_e2f_trackc1_actual_data_import": false,
-  "c10_pre_r5_e2f_trackc1_main_merge": false
+  "c10_pre_r5_e2f_trackc1_main_merge": false,
+  "c10_pre_r5_e2g_trackc2_title": "Django real local execution environment",
+  "c10_pre_r5_e2g_trackc2_reused_existing_infra": true,
+  "c10_pre_r5_e2g_trackc2_no_new_django_project_created": true,
+  "c10_pre_r5_e2g_trackc2_existing_infra_files": ["integration_platform/local/local_settings.py", "integration_platform/local/local_urls.py", "integration_platform/local/local_web.py", "integration_platform/local/requirements-local.txt", "integration_platform/local/run_local_suite.py", "integration_platform/local/test_local_runner.py", "integration_platform/local/test_django_core.py"],
+  "c10_pre_r5_e2g_trackc2_venv_path": ".venv (repo root, gitignored, not committed)",
+  "c10_pre_r5_e2g_trackc2_django_version_installed": "5.2.19",
+  "c10_pre_r5_e2g_trackc2_django_check_passed": true,
+  "c10_pre_r5_e2g_trackc2_migrations_applied": 14,
+  "c10_pre_r5_e2g_trackc2_local_suite_pass_count": 20,
+  "c10_pre_r5_e2g_trackc2_local_suite_blocked_dependency_count": 2,
+  "c10_pre_r5_e2g_trackc2_local_suite_blocked_dependency_reason": "artifact_tool package not installed (pre-existing known environment limitation, not new)",
+  "c10_pre_r5_e2g_trackc2_local_suite_fail_count": 0,
+  "c10_pre_r5_e2g_trackc2_local_suite_total_individual_tests_passed": 231,
+  "c10_pre_r5_e2g_trackc2_c06_web_django_tests_passed": 6,
+  "c10_pre_r5_e2g_trackc2_c06_web_django_tests_list": ["test_csrf", "test_disabled", "test_expert_revision", "test_login_required", "test_pending", "test_qa_read_only"],
+  "c10_pre_r5_e2g_trackc2_bug_found_and_fixed": "run_local_suite.py C02 test-count regex summed fixture-data-count lines (e.g. 'PASS 38 events') alongside genuine summary lines, inflating observed_tests from 61 to 10779 and reporting a false FAIL. Fixed regex now matches only 'PASS N (word)? checks|tests ... SQLite' summary lines; added test_c02_count_ignores_data_count_lines regression test.",
+  "c10_pre_r5_e2g_trackc2_bug_fix_file": "integration_platform/local/run_local_suite.py",
+  "c10_pre_r5_e2g_trackc2_dev_server_started": true,
+  "c10_pre_r5_e2g_trackc2_dev_server_port_note": "Port 8000 was held by an unrelated pre-existing process on this machine; verified on an alternate port (8899) using the same existing settings/wiring, not a new server implementation.",
+  "c10_pre_r5_e2g_trackc2_screens_verified_via_real_http": [
+    "login (GET/POST /accounts/login/)",
+    "unauthenticated redirect (login_required)",
+    "3-model comparison table (사건별 3개 AI 비교)",
+    "availability/state display (ELIGIBLE/HOLD -> 검증 계층별 상태 표시)",
+    "pending vs determinate status distinction (PENDING_INPUT read-only vs editable)",
+    "expert draft decision submission + history display + revision increment (0->1)"
+  ],
+  "c10_pre_r5_e2g_trackc2_screens_not_yet_connected": [
+    "원본 PDF/사실 대장 근거 상세 조회 (template itself discloses this as a future connection target; pre-existing gap, not newly introduced)",
+    "single-screen comparison across all 40 attributes at once (only per-attribute URLs exist)"
+  ],
+  "c10_pre_r5_e2g_trackc2_excel_csv_verification": "Verified via existing test suite (C07-PORTABLE: 17 tests PASS) rather than redeveloping a web export screen; C07/C07-ROUNDTRIP blocked by missing artifact_tool dependency (pre-existing).",
+  "c10_pre_r5_e2g_trackc2_dashboard_verification": "integration_platform/dashboard/c08_dashboard.py run directly, produced a real 17KB synthetic dashboard HTML file (not committed; reproducible from code per existing convention).",
+  "c10_pre_r5_e2g_trackc2_screenshots": "Not possible in this CLI-only environment (no GUI browser). Full HTTP request/response transcript (including rendered HTML) saved instead for text-based reproducibility.",
+  "c10_pre_r5_e2g_trackc2_workspace_db_secrets_committed": false,
+  "c10_pre_r5_e2g_trackc2_access_instructions": "integration_platform/docs/C10_PRE_R5_E2G_TRACK_C2_DJANGO_EXECUTION_REPORT.md section 10",
+  "c10_pre_r5_e2g_trackc2_execution_evidence_dir": "integration_platform/acceptance/c10_pre_r5/trackc2_django_execution/",
+  "c10_pre_r5_e2g_trackc2_report": "integration_platform/docs/C10_PRE_R5_E2G_TRACK_C2_DJANGO_EXECUTION_REPORT.md",
+  "c10_pre_r5_e2g_trackc2_new_unit_tests_passed": 1,
+  "c10_pre_r5_e2g_trackc2_approved": false,
+  "c10_pre_r5_e2g_trackc2_can_ship": false,
+  "c10_pre_r5_e2g_trackc2_actual_data_import": false,
+  "c10_pre_r5_e2g_trackc2_main_merge": false,
+  "c10_pre_r5_e2g_trackc2_requires_expert_review": [
+    "Decide whether to build the single-screen 40-attribute comparison view and the PDF/fact-ledger evidence viewer the current screen discloses as unconnected.",
+    "Decide whether the Excel/CSV export and dashboard should be wired into the Django screen itself, or remain separate CLI tools as they are today."
+  ]
 }
