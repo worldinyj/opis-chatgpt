@@ -1,0 +1,1576 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R5-E2",
+  "source_ref": "fff67302c47ab2c92ca7f3d65cee104c4edc9f96",
+  "scope": "PINNED_INPUT_REPLAY_MANIFEST_AND_FOCUSED_LOCATOR_OBSERVATIONS",
+  "pins": {
+    "base": {
+      "path": "integration_platform/acceptance/c10_pre_r5/NEUTRAL_PAGE_LABEL_CENSUS_V1.json",
+      "blob": "b34857e9406baa468f0945433cf20ab5b8b213da",
+      "ref": "fff67302c47ab2c92ca7f3d65cee104c4edc9f96"
+    },
+    "supplement": {
+      "path": "integration_platform/acceptance/c10_pre_r5/NEUTRAL_PAGE_LABEL_VISUAL_SUPPLEMENT_V1.json",
+      "blob": "8d8682007e795898c90cb0762b67412738fb022c",
+      "ref": "fff67302c47ab2c92ca7f3d65cee104c4edc9f96"
+    },
+    "claude_locator": {
+      "path": "integration_platform/acceptance/c10_pre_r5/CLAUDE_REFERENCE_EXCEPTION_LOCATORS_V1.json",
+      "blob": "3690cff8b83f76e54586dd36ea480f9cf895c858",
+      "ref": "fff67302c47ab2c92ca7f3d65cee104c4edc9f96"
+    }
+  },
+  "inputs": [
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-001",
+      "event_id": "250112W2",
+      "source": {
+        "path": "cases/2025/250112W2/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "1623653672d14cc5d3202ea0116a330d77ca3d98",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 13,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-002",
+      "event_id": "240908HB6",
+      "source": {
+        "path": "cases/2024/240908HB6/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "3ae9f8b522e4650d4ab99758c16583bf83fbe53c",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 14,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-003",
+      "event_id": "240513W4",
+      "source": {
+        "path": "cases/2024/240513W4/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "b81bbdab7780c302cbb260d6699d6ea913dfb7b1",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 17,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-004",
+      "event_id": "240319W3",
+      "source": {
+        "path": "cases/2024/240319W3/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "256845032e67f7f5a64512209a927cca1cd99f7c",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 16,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-005",
+      "event_id": "250314SH2",
+      "source": {
+        "path": "cases/2025/250314SH2/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "acbd5b988e5ef8e86bb7898fb454c631b4d0b9b5",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 14,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-006",
+      "event_id": "230405W2",
+      "source": {
+        "path": "cases/2023/230405W2/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "a8b5402fa9ef6dc70e2d9573d15463d4e2cab1b3",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 17,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-007",
+      "event_id": "221222K3",
+      "source": {
+        "path": "cases/2022/221222K3/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "0b60bb34cb4ae2cff4d949adbc2682a4941862d6",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 10,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-008",
+      "event_id": "220908SW2",
+      "source": {
+        "path": "cases/2022/220908SW2/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "85a844f863267f025d860f86c54d24c738a81751",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 13,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-009",
+      "event_id": "210712K3",
+      "source": {
+        "path": "cases/2021/210712K3/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "05d97c79a0d66cd0d3bb84c472240a1ed079bbde",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 9,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-010",
+      "event_id": "200719HU6",
+      "source": {
+        "path": "cases/2020/200719HU6/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "90d44bddc0e588cca8590652111abedd2d4814bf",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 16,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-011",
+      "event_id": "190510HB1",
+      "source": {
+        "path": "cases/2019/190510HB1/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "0f597627ee408e2dbe7dd8b26f014035ca68f22f",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 30,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-012",
+      "event_id": "190121W3",
+      "source": {
+        "path": "cases/2019/190121W3/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "0436fbad707ba834d586064e5d3a4bd7f3dfb396",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 8,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-013",
+      "event_id": "180611W3",
+      "source": {
+        "path": "cases/2018/180611W3/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "64044ae8926b9a820f045cd02510b6a3261d6a71",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 12,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-014",
+      "event_id": "170327K4",
+      "source": {
+        "path": "cases/2017/170327K4/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "340632440df7057872bebadf7a29b96d1179c0a6",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 6,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-015",
+      "event_id": "161220HU5",
+      "source": {
+        "path": "cases/2016/161220HU5/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "6d9aba674a5711ac7e6960b955963b1880b5d9a8",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 6,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-016",
+      "event_id": "160227HB1",
+      "source": {
+        "path": "cases/2016/160227HB1/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "5721fa33bc36ad072252c67c75bad539efbc2464",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 11,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-017",
+      "event_id": "150903K4",
+      "source": {
+        "path": "cases/2015/150903K4/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "c63ea1c53ca99609c48fad7edf64862af298b608",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 8,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-018",
+      "event_id": "141017Y3",
+      "source": {
+        "path": "cases/2014/141017Y3/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "5d2c81f5458945b4720d000948e91caa6fd22bfe",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 10,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-019",
+      "event_id": "141001Y12",
+      "source": {
+        "path": "cases/2014/141001Y12/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "4e2e19abcb936514760f76d877609dc458472a57",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 10,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-020",
+      "event_id": "140617W4",
+      "source": {
+        "path": "cases/2014/140617W4/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "1d7435b3121fdb693ec4d383652827c7558f653a",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 7,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-021",
+      "event_id": "140228Y2",
+      "source": {
+        "path": "cases/2014/140228Y2/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "ab2962cd1c2865946a5cb3cee95835d73d62c52a",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 8,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-022",
+      "event_id": "130414KR4",
+      "source": {
+        "path": "cases/2013/130414KR4/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "3e7970ea2b9930452e5043e7b24d12e885921896",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 12,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-023",
+      "event_id": "130117U1",
+      "source": {
+        "path": "cases/2013/130117U1/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "3d86e153fd771be5c94e8718d8d4552fc096ab04",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 11,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-024",
+      "event_id": "061011U2",
+      "source": {
+        "path": "cases/2006/061011U2/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "cafcf775e8e3e5ef4e13b721bb41f0c55d69196b",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 19,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-025",
+      "event_id": "121126U6",
+      "source": {
+        "path": "cases/2012/121126U6/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "40a11bb7fdf49c397fb367b9d854c9312067bce0",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 15,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-026",
+      "event_id": "110621K2",
+      "source": {
+        "path": "cases/2011/110621K2/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "9caf26689608d6efc306a8a01552ed1820612997",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 11,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-027",
+      "event_id": "110419K34",
+      "source": {
+        "path": "cases/2011/110419K34/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "ab16c7e9a8011371cf8113539ae5c4fe0eb364c4",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 19,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-028",
+      "event_id": "100917SK1",
+      "source": {
+        "path": "cases/2010/100917SK1/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "9610a880ed86804675fa470e6c24d6f5546d499f",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 17,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-029",
+      "event_id": "090903W2",
+      "source": {
+        "path": "cases/2009/090903W2/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "526d5d1bc034d53380b2ca305b48cd09b062ecf5",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 20,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-030",
+      "event_id": "060507U1",
+      "source": {
+        "path": "cases/2006/060507U1/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "a46bb0f849e5b4d4719340f4d6d3694239ba938f",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 21,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-031",
+      "event_id": "051106W1",
+      "source": {
+        "path": "cases/2005/051106W1/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "f6ac67b5a7b69f919d0a633f559eccbba6979d25",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 25,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-032",
+      "event_id": "031229Y5",
+      "source": {
+        "path": "cases/2003/031229Y5/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "8b26a1892ccb01c5b9a5c25b4a0ee8bb506924b2",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 22,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-033",
+      "event_id": "020405U4",
+      "source": {
+        "path": "cases/2002/020405U4/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "d7082c7b385ac841c86508a31b8dcf852f09e3e9",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 13,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-034",
+      "event_id": "001117K1",
+      "source": {
+        "path": "cases/2000/001117K1/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "98b9eb6f82d5e7b96533fcde83278b007641e632",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 15,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-035",
+      "event_id": "990323Y2",
+      "source": {
+        "path": "cases/1999/990323Y2/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "f358dd01a9a1435510e5b01734bbce97314deaff",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 9,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-036",
+      "event_id": "970117-1502",
+      "source": {
+        "path": "cases/1997/970117-1502/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "68d771b7679d945222df27bc10bc56bda195e6ed",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 13,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-037",
+      "event_id": "941020-1301",
+      "source": {
+        "path": "cases/1994/941020-1301/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "fcbfd1e502511062361ce8c3a1760bd3c5426118",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 8,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-038",
+      "event_id": "250919W2",
+      "source": {
+        "path": "cases/2025/250919W2/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "c6aecfc7d238c2504a2e62f8d9ada4dfcf4ada90",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "expected_ref_count": 20,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-001",
+      "event_id": "250112W2",
+      "source": {
+        "path": "gemini/cases/2025/250112W2/v1/review.json",
+        "blob": "719d57faef39293c3489f6fd9af81f30cd7913e3",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 75,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-002",
+      "event_id": "240908HB6",
+      "source": {
+        "path": "gemini/cases/2024/240908HB6/v1/review.json",
+        "blob": "67b062e3c2ba4902f80ccb8c6a895e1385dce0f6",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 72,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-003",
+      "event_id": "240513W4",
+      "source": {
+        "path": "gemini/cases/2024/240513W4/v1/review.json",
+        "blob": "d9694c0ee7771e0d6f32358c9004c0b4b3cbffa5",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 83,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-004",
+      "event_id": "240319W3",
+      "source": {
+        "path": "gemini/cases/2024/240319W3/v1/review.json",
+        "blob": "e7ae07c610fae3d348fcf4550052f85cb708718f",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 49,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-005",
+      "event_id": "250314SH2",
+      "source": {
+        "path": "gemini/cases/2025/250314SH2/v1/review.json",
+        "blob": "faf9ba3270997526de003efe8bdcc7914c024d3c",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 62,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-006",
+      "event_id": "230405W2",
+      "source": {
+        "path": "gemini/cases/2023/230405W2/v1/review.json",
+        "blob": "85a589061dd46a2b67c4457daace0ef80c2282ab",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 41,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-007",
+      "event_id": "221222K3",
+      "source": {
+        "path": "gemini/cases/2022/221222K3/v1/review.json",
+        "blob": "64753dbbd546af8e047d5be67b54b60499bd1b5c",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 36,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-008",
+      "event_id": "220908SW2",
+      "source": {
+        "path": "gemini/cases/2022/220908SW2/v1/review.json",
+        "blob": "5600953fa00afa4f0ac79c863537eef3a4aad759",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 32,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-009",
+      "event_id": "210712K3",
+      "source": {
+        "path": "gemini/cases/2021/210712K3/v1/review.json",
+        "blob": "8927a4eef99562fd43c917152310840a10758242",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 32,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-010",
+      "event_id": "200719HU6",
+      "source": {
+        "path": "gemini/cases/2020/200719HU6/v1/review.json",
+        "blob": "02a4697f6e651edcb57a67a6242237a4656608d9",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 39,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-011",
+      "event_id": "190510HB1",
+      "source": {
+        "path": "gemini/cases/2019/190510HB1/v1/review.json",
+        "blob": "1f39415fbc3e865bb48801517be9467dac4aec2c",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 53,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-012",
+      "event_id": "190121W3",
+      "source": {
+        "path": "gemini/cases/2019/190121W3/v1/review.json",
+        "blob": "7e6f5e2201e21e4f5cc350cc3d976efd745d693a",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 81,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-013",
+      "event_id": "180611W3",
+      "source": {
+        "path": "gemini/cases/2018/180611W3/v1/review.json",
+        "blob": "bc37a0312ff8cc66a2eabdac26e2742d56746c33",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 81,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-014",
+      "event_id": "170327K4",
+      "source": {
+        "path": "gemini/cases/2017/170327K4/v1/review.json",
+        "blob": "594e6ec2269aa5232a85568ad70b0bfdab699bf0",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 57,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-015",
+      "event_id": "161220HU5",
+      "source": {
+        "path": "gemini/cases/2016/161220HU5/v1/review.json",
+        "blob": "7022c20f0d1b7c2a9e4cff38b8521cf0d8db57c8",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 42,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-016",
+      "event_id": "160227HB1",
+      "source": {
+        "path": "gemini/cases/2016/160227HB1/v2/review.json",
+        "blob": "3a342feffc4d0b97dce07290983079d5e5b0500c",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 59,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-017",
+      "event_id": "150903K4",
+      "source": {
+        "path": "gemini/cases/2015/150903K4/v1/review.json",
+        "blob": "141e11dd0c20fbe31dc6e41b093e9388a26671af",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 41,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-018",
+      "event_id": "141017Y3",
+      "source": {
+        "path": "gemini/cases/2014/141017Y3/v1/review.json",
+        "blob": "1db8de8f2d33cee4023da6d0b080b79af6c0510d",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 63,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-019",
+      "event_id": "141001Y12",
+      "source": {
+        "path": "gemini/cases/2014/141001Y12/v1/review.json",
+        "blob": "646d93b93433f90a0c36ed9dbd119ce77cd982c3",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 54,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-020",
+      "event_id": "140617W4",
+      "source": {
+        "path": "gemini/cases/2014/140617W4/v1/review.json",
+        "blob": "9eb09141006eb8484ba393a83f247da3ac56889d",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 49,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-021",
+      "event_id": "140228Y2",
+      "source": {
+        "path": "gemini/cases/2014/140228Y2/v2/review.json",
+        "blob": "a344d1e5940a40558a71d2244429b4a3be3dc1dc",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 58,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-022",
+      "event_id": "130414KR4",
+      "source": {
+        "path": "gemini/cases/2013/130414KR4/v1/review.json",
+        "blob": "790ad6dfa4ad16722a010297bc6de34272b634b8",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 57,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-023",
+      "event_id": "130117U1",
+      "source": {
+        "path": "gemini/cases/2013/130117U1/v1/review.json",
+        "blob": "1fc81b422cc4a04bff71a5f4d050d24d596e267c",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 47,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-024",
+      "event_id": "061011U2",
+      "source": {
+        "path": "gemini/cases/2006/061011U2/v1/review.json",
+        "blob": "9bf9cb4328cc861f27ba5a1f7feae18e948a1b02",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 48,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-025",
+      "event_id": "121126U6",
+      "source": {
+        "path": "gemini/cases/2012/121126U6/v1/review.json",
+        "blob": "f64efb1ffc1fdf6f8776d058bdfdce75f4e258e4",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 48,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-026",
+      "event_id": "110621K2",
+      "source": {
+        "path": "gemini/cases/2011/110621K2/v1/review.json",
+        "blob": "cc074b6674f72496c5a9d8ab814496c7072776bb",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 42,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-027",
+      "event_id": "110419K34",
+      "source": {
+        "path": "gemini/cases/2011/110419K34/v1/review.json",
+        "blob": "40a3251371503db85f4f29b5b2aca4c31b8e5e3a",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 54,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-028",
+      "event_id": "100917SK1",
+      "source": {
+        "path": "gemini/cases/2010/100917SK1/v1/review.json",
+        "blob": "d27f62483388b09da5555bacaf71bdc53cd639f8",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 75,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-029",
+      "event_id": "090903W2",
+      "source": {
+        "path": "gemini/cases/2009/090903W2/v1/review.json",
+        "blob": "68681f03b1843a956124f1f26283e333dcbe65e5",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 40,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-030",
+      "event_id": "060507U1",
+      "source": {
+        "path": "gemini/cases/2006/060507U1/v1/review.json",
+        "blob": "ceb6ed246bf22014de0793328c4943a2269cdfd7",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 38,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-031",
+      "event_id": "051106W1",
+      "source": {
+        "path": "gemini/cases/2005/051106W1/v1/review.json",
+        "blob": "cad8d6a0aa952cbe4c834771248d75111b0bf471",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 27,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-032",
+      "event_id": "031229Y5",
+      "source": {
+        "path": "gemini/cases/2003/031229Y5/v1/review.json",
+        "blob": "e8095d5ebe23e20217e457661b9c141ed7b11b25",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 19,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-033",
+      "event_id": "020405U4",
+      "source": {
+        "path": "gemini/cases/2002/020405U4/v1/review.json",
+        "blob": "03f68b72dd0c4b87e95dca864a6934f61b6dc972",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 14,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-034",
+      "event_id": "001117K1",
+      "source": {
+        "path": "gemini/cases/2000/001117K1/v1/review.json",
+        "blob": "cec925b181fb3ab490f40d41735444f4200014ed",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 26,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-035",
+      "event_id": "990323Y2",
+      "source": {
+        "path": "gemini/cases/1999/990323Y2/v1/review.json",
+        "blob": "0c8c284d9808aa5b334abbdcabe979ad200a9e26",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 19,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-036",
+      "event_id": "970117-1502",
+      "source": {
+        "path": "gemini/cases/1997/970117-1502/v1/review.json",
+        "blob": "c759b84bd7b770f3c088c3ea61789b6373c5813e",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 24,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-037",
+      "event_id": "941020-1301",
+      "source": {
+        "path": "gemini/cases/1994/941020-1301/v1/review.json",
+        "blob": "5f183a5d60a9578d1fee8325fb1dc1e49d684cd5",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 15,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-038",
+      "event_id": "250919W2",
+      "source": {
+        "path": "gemini/cases/2025/250919W2/v1/review.json",
+        "blob": "9994d9f981954131000bb48fcc39a0161fdbc4ae",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 101,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-001",
+      "event_id": "250112W2",
+      "source": {
+        "path": "claude/cases/2025/250112W2/v1/review.json",
+        "blob": "f6d61c8e1353874626066497116cd143c16b5608",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 93,
+      "expected_overlay_count": 2
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-002",
+      "event_id": "240908HB6",
+      "source": {
+        "path": "claude/cases/2024/240908HB6/v1/review.json",
+        "blob": "4df44761424dd773226b49dbae4249a7e2733119",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 103,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-003",
+      "event_id": "240513W4",
+      "source": {
+        "path": "claude/cases/2024/240513W4/v1/review.json",
+        "blob": "ad864654c593d084adae70a6c35e83b501c30c09",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 171,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-004",
+      "event_id": "240319W3",
+      "source": {
+        "path": "claude/cases/2024/240319W3/v1/review.json",
+        "blob": "9dc6f73a7e2cdb4ddfac1a155042cc4af30ef755",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 100,
+      "expected_overlay_count": 1
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-005",
+      "event_id": "250314SH2",
+      "source": {
+        "path": "claude/cases/2025/250314SH2/v1/review.json",
+        "blob": "ccf23073506d23efaa13af55045a589aa1eece9b",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 94,
+      "expected_overlay_count": 5
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-006",
+      "event_id": "230405W2",
+      "source": {
+        "path": "claude/cases/2023/230405W2/v1/review.json",
+        "blob": "d86cd659eb5fc8b45f890f3bc5becc61b543f0b1",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 65,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-007",
+      "event_id": "221222K3",
+      "source": {
+        "path": "claude/cases/2022/221222K3/v1/review.json",
+        "blob": "c992b5ee2a89f10603433378952da08e31f8d9f6",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 68,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-008",
+      "event_id": "220908SW2",
+      "source": {
+        "path": "claude/cases/2022/220908SW2/v1/review.json",
+        "blob": "aab0017460eb3b4cd0ee3050cf6f70b425d4fb92",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 66,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-009",
+      "event_id": "210712K3",
+      "source": {
+        "path": "claude/cases/2021/210712K3/v1/review.json",
+        "blob": "177621666c2e234d6be208e3d308f71af2be4744",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 64,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-010",
+      "event_id": "200719HU6",
+      "source": {
+        "path": "claude/cases/2020/200719HU6/v1/review.json",
+        "blob": "251ce6d48c85cf23aa678733886406c301da1a04",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 102,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-011",
+      "event_id": "190510HB1",
+      "source": {
+        "path": "claude/cases/2019/190510HB1/v1/review.json",
+        "blob": "065483ffecbbaa87381046661ca6102e8f54344f",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 151,
+      "expected_overlay_count": 2
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-012",
+      "event_id": "190121W3",
+      "source": {
+        "path": "claude/cases/2019/190121W3/v1/review.json",
+        "blob": "e59a5520183ce742ae19020d7974a7ac92c607c7",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 71,
+      "expected_overlay_count": 2
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-013",
+      "event_id": "180611W3",
+      "source": {
+        "path": "claude/cases/2018/180611W3/v1/review.json",
+        "blob": "2f50b938e571898c2215843b58c15229ec8f5c88",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 71,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-014",
+      "event_id": "170327K4",
+      "source": {
+        "path": "claude/cases/2017/170327K4/v1/review.json",
+        "blob": "1d304a049943c7c317da028b11e7e71ad6311716",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 38,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-015",
+      "event_id": "161220HU5",
+      "source": {
+        "path": "claude/cases/2016/161220HU5/v1/review.json",
+        "blob": "4daadd719e2487a0986570c513b1ab2a545a357f",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 25,
+      "expected_overlay_count": 1
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-016",
+      "event_id": "160227HB1",
+      "source": {
+        "path": "claude/cases/2016/160227HB1/v1/review.json",
+        "blob": "71e1537624ec9df71cc22af99346fec7f65ee442",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 29,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-017",
+      "event_id": "150903K4",
+      "source": {
+        "path": "claude/cases/2015/150903K4/v1/review.json",
+        "blob": "8bf07838b851791f6384fbfcd8591b9e7df66d36",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 27,
+      "expected_overlay_count": 1
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-018",
+      "event_id": "141017Y3",
+      "source": {
+        "path": "claude/cases/2014/141017Y3/v1/review.json",
+        "blob": "6ab6721ea932f4d02c43f7593734992072abbcce",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 33,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-019",
+      "event_id": "141001Y12",
+      "source": {
+        "path": "claude/cases/2014/141001Y12/v1/review.json",
+        "blob": "f06a49a7ee7ad43bfaf1d34bb543e140eb196382",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 27,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-020",
+      "event_id": "140617W4",
+      "source": {
+        "path": "claude/cases/2014/140617W4/v1/review.json",
+        "blob": "4a4038146e5aa5ba5e1b5c531c6210fda4d8fef6",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 27,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-021",
+      "event_id": "140228Y2",
+      "source": {
+        "path": "claude/cases/2014/140228Y2/v1/review.json",
+        "blob": "7d5abccd5c7e2bf4662d48fccad5986bbc5463d8",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 24,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-022",
+      "event_id": "130414KR4",
+      "source": {
+        "path": "claude/cases/2013/130414KR4/v1/review.json",
+        "blob": "ec5971f1827d86c09057f5dc06d6af4589c15f7d",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 39,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-023",
+      "event_id": "130117U1",
+      "source": {
+        "path": "claude/cases/2013/130117U1/v1/review.json",
+        "blob": "4ff9e0e1135ddfd617906a1457941cfcc7d2da91",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 33,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-024",
+      "event_id": "061011U2",
+      "source": {
+        "path": "claude/cases/2006/061011U2/v1/review.json",
+        "blob": "809039fdf436c52652baad530f13f659d9be9159",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 92,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-025",
+      "event_id": "121126U6",
+      "source": {
+        "path": "claude/cases/2012/121126U6/v1/review.json",
+        "blob": "545cef0bd9aaca6b4135bb081c33c605657c1689",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 46,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-026",
+      "event_id": "110621K2",
+      "source": {
+        "path": "claude/cases/2011/110621K2/v1/review.json",
+        "blob": "a644f2076d08fef7d79b73b9c9c77e1981ba6210",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 34,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-027",
+      "event_id": "110419K34",
+      "source": {
+        "path": "claude/cases/2011/110419K34/v1/review.json",
+        "blob": "0dca170178027a2f265bde533e49c0d14030eb5d",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 38,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-028",
+      "event_id": "100917SK1",
+      "source": {
+        "path": "claude/cases/2010/100917SK1/v1/review.json",
+        "blob": "e8d3f77ebab08df9cd97dc70b93b9a32b6a35853",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 98,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-029",
+      "event_id": "090903W2",
+      "source": {
+        "path": "claude/cases/2009/090903W2/v1/review.json",
+        "blob": "23709611cb4b2dccf34ee98aa19a6fc65efe2998",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 36,
+      "expected_overlay_count": 1
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-030",
+      "event_id": "060507U1",
+      "source": {
+        "path": "claude/cases/2006/060507U1/v1/review.json",
+        "blob": "f3ec2a4d94c97e9b4dc92d52c5d0653276819784",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 53,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-031",
+      "event_id": "051106W1",
+      "source": {
+        "path": "claude/cases/2005/051106W1/v1/review.json",
+        "blob": "b13e3d47c06abb020240ca28db97e5b8e10c8002",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 40,
+      "expected_overlay_count": 0
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-032",
+      "event_id": "031229Y5",
+      "source": {
+        "path": "claude/cases/2003/031229Y5/v1/review.json",
+        "blob": "94043b64f41db3874021dfe9627033eaf2bd4b71",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 29,
+      "expected_overlay_count": 29
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-033",
+      "event_id": "020405U4",
+      "source": {
+        "path": "claude/cases/2002/020405U4/v1/review.json",
+        "blob": "657ae0d2206eb0d3a60b3262ac04498186d0f312",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 16,
+      "expected_overlay_count": 16
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-034",
+      "event_id": "001117K1",
+      "source": {
+        "path": "claude/cases/2000/001117K1/v1/review.json",
+        "blob": "93d2e90ef7eec61c5fe5e32251bdd781fe87df92",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 22,
+      "expected_overlay_count": 22
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-035",
+      "event_id": "990323Y2",
+      "source": {
+        "path": "claude/cases/1999/990323Y2/v1/review.json",
+        "blob": "c2c4a1e7024511860086d714af68638f00feff11",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 12,
+      "expected_overlay_count": 12
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-036",
+      "event_id": "970117-1502",
+      "source": {
+        "path": "claude/cases/1997/970117-1502/v1/review.json",
+        "blob": "dc896fd79310a56abb8988d1cf84796371033cc2",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 17,
+      "expected_overlay_count": 17
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-037",
+      "event_id": "941020-1301",
+      "source": {
+        "path": "claude/cases/1994/941020-1301/v1/review.json",
+        "blob": "90a3e984623a9e247a36a4788435acecc2c40a57",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 7,
+      "expected_overlay_count": 7
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-038",
+      "event_id": "250919W2",
+      "source": {
+        "path": "claude/cases/2025/250919W2/v1/review.json",
+        "blob": "5d2f064cb562d915f418c2b4a21a8e290c31c241",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "expected_ref_count": 196,
+      "expected_overlay_count": 6
+    }
+  ],
+  "focus": [
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-034",
+      "owner_kind": "ATTRIBUTE",
+      "owner_id": "PI2",
+      "ref_index": 3,
+      "source": {
+        "path": "cases/2000/001117K1/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "98b9eb6f82d5e7b96533fcde83278b007641e632",
+        "ref": "859512721debe4f5441accec97c8aa64f030c1fd"
+      },
+      "source_sha256": "cf7f06887e0bcd6ec8fba8b3f7c3502513db866bff518a05bb16de330e1016a0",
+      "original_section": "표지; 공문; 붙임",
+      "original_printed_pages": [
+        1
+      ],
+      "original_pdf_pages": [
+        1,
+        2,
+        6,
+        7,
+        8
+      ],
+      "observed_physical_page_sections": [
+        {
+          "physical_page": 1,
+          "section": "제출 공문"
+        },
+        {
+          "physical_page": 2,
+          "section": "보고서 표지, 양식 (1/5)"
+        },
+        {
+          "physical_page": 6,
+          "section": "붙임 목록, 양식 (5/5)"
+        },
+        {
+          "physical_page": 7,
+          "section": "붙임 1 Event Log"
+        },
+        {
+          "physical_page": 8,
+          "section": "붙임 2 원자로 보호계통 논리도"
+        }
+      ],
+      "route": "MIXED_FORM_AND_UNNUMBERED_ATTACHMENT_LOCATOR",
+      "assessment": "Declared physical locator structurally explained; no correction, semantic review pending.",
+      "decision": null,
+      "eligible": false,
+      "semantic_verified": false
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-012",
+      "owner_kind": "FACT",
+      "owner_id": "GEMINI-F01",
+      "ref_index": 0,
+      "source": {
+        "path": "gemini/cases/2019/190121W3/v1/review.json",
+        "blob": "7e6f5e2201e21e4f5cc350cc3d976efd745d693a",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "source_sha256": "5f44465de1f6b7de4f5e26303e0d1fa3bec9bcb0d31f774ef82095d7ef8c79ee",
+      "original_section": "사건 요약, 1. 개요, 2.2절, 3.2.1~3.2.2절, 3.4절",
+      "original_printed_pages": [
+        1,
+        3,
+        4,
+        16
+      ],
+      "original_pdf_pages": [
+        2,
+        4,
+        6,
+        7,
+        19
+      ],
+      "observed_physical_page_sections": [
+        {
+          "physical_page": 2,
+          "section": "보고서 표제·사건 요약, 번호 미관찰"
+        }
+      ],
+      "route": "EXTRA_UNNUMBERED_EVENT_SUMMARY_LOCATOR",
+      "assessment": "Declared physical locator structurally explained; no correction, semantic review pending.",
+      "decision": null,
+      "eligible": false,
+      "semantic_verified": false
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-012",
+      "owner_kind": "FACT",
+      "owner_id": "GEMINI-F10",
+      "ref_index": 0,
+      "source": {
+        "path": "gemini/cases/2019/190121W3/v1/review.json",
+        "blob": "7e6f5e2201e21e4f5cc350cc3d976efd745d693a",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "source_sha256": "5f44465de1f6b7de4f5e26303e0d1fa3bec9bcb0d31f774ef82095d7ef8c79ee",
+      "original_section": "사건 요약, 2.2절, 3.4절, 5. 결론",
+      "original_printed_pages": [
+        1,
+        2,
+        16,
+        17,
+        20
+      ],
+      "original_pdf_pages": [
+        2,
+        4,
+        5,
+        19,
+        20,
+        23
+      ],
+      "observed_physical_page_sections": [
+        {
+          "physical_page": 2,
+          "section": "보고서 표제·사건 요약, 번호 미관찰"
+        }
+      ],
+      "route": "EXTRA_UNNUMBERED_EVENT_SUMMARY_LOCATOR",
+      "assessment": "Declared physical locator structurally explained; no correction, semantic review pending.",
+      "decision": null,
+      "eligible": false,
+      "semantic_verified": false
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-012",
+      "owner_kind": "ATTRIBUTE",
+      "owner_id": "WP4",
+      "ref_index": 2,
+      "source": {
+        "path": "gemini/cases/2019/190121W3/v1/review.json",
+        "blob": "7e6f5e2201e21e4f5cc350cc3d976efd745d693a",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "source_sha256": "5f44465de1f6b7de4f5e26303e0d1fa3bec9bcb0d31f774ef82095d7ef8c79ee",
+      "original_section": "사건 요약, 2.2절, 3.4절, 5. 결론",
+      "original_printed_pages": [
+        1,
+        2,
+        16,
+        17,
+        20
+      ],
+      "original_pdf_pages": [
+        2,
+        4,
+        5,
+        19,
+        20,
+        23
+      ],
+      "observed_physical_page_sections": [
+        {
+          "physical_page": 2,
+          "section": "보고서 표제·사건 요약, 번호 미관찰"
+        }
+      ],
+      "route": "EXTRA_UNNUMBERED_EVENT_SUMMARY_LOCATOR",
+      "assessment": "Declared physical locator structurally explained; no correction, semantic review pending.",
+      "decision": null,
+      "eligible": false,
+      "semantic_verified": false
+    }
+  ],
+  "counts": {
+    "cases": 114,
+    "refs": 4635,
+    "claude_overlays": 124,
+    "focus": 4
+  },
+  "limitations": [
+    "Focus checked by PDF rendering; only document location, not every assertion. Replay manifest is not test execution. All original values preserved."
+  ],
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false
+}
