@@ -1,0 +1,150 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R4-E",
+  "status": "ALL114_REVIEW_PREPARATION_COMPLETE_NO_GO",
+  "date": "2026-11-29",
+  "scope": "ADMINISTRATIVE_SUMMARY_NOT_BLIND_REVIEW_INPUT",
+  "source_ref": "931ba285483eb518e5fa3ac879c6aa57a1c64467",
+  "p1": {
+    "path": "integration_platform/acceptance/c10_pre_r4/P1_REVIEW_READINESS_SUMMARY_V1.json",
+    "blob": "22d610695808ca0bcbb18128ee126827df73d463",
+    "count": 16
+  },
+  "p2": {
+    "path": "integration_platform/acceptance/c10_pre_r4/P2_REVIEW_READINESS_SUMMARY_V1.json",
+    "blob": "14b67bea9a29f6a7129c2b692c87afc06290e98e",
+    "count": 38
+  },
+  "p3_shards": [
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/CHATGPT_P3_EVIDENCE_0_8_V1.json",
+      "blob": "09dcd6e4dd2bada8fb6163ddc22ffb1ecfe0eb64",
+      "count": 8
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/CHATGPT_P3_EVIDENCE_8_16_V1.json",
+      "blob": "47877f3200d0660c0a674434d00f2b33959f1c2f",
+      "count": 8
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/CHATGPT_P3_EVIDENCE_16_24_V1.json",
+      "blob": "552672ab6578613ac6fa9998447fe9171b40158b",
+      "count": 8
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/CHATGPT_P3_EVIDENCE_24_32_V1.json",
+      "blob": "2797bc94d5335926ff8f720f1cf9138235c2fecb",
+      "count": 8
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/CHATGPT_P3_EVIDENCE_32_33_V1.json",
+      "blob": "4e2470f739c6d45e9c8f69245c810109fac14af8",
+      "count": 1
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/GEMINI_P3_EVIDENCE_0_8_V1.json",
+      "blob": "354260a106f7bf6cb83228d306580a3be738eb1e",
+      "count": 8
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/GEMINI_P3_EVIDENCE_8_16_V1.json",
+      "blob": "fb4359ca6cc70cff5a6ac960ef6837e474c6f6ae",
+      "count": 8
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/GEMINI_P3_EVIDENCE_16_24_V1.json",
+      "blob": "efafd585027f855a3c6853cd8b0f2d951c3f6d5a",
+      "count": 8
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/GEMINI_P3_EVIDENCE_24_27_V1.json",
+      "blob": "d793bfea06a854cf1854d57ef2e74daf9a01364c",
+      "count": 3
+    }
+  ],
+  "diagnostic": {
+    "path": "integration_platform/acceptance/c10_pre_r4/GEMINI_P3_RATIONALE_DIFFERENCE_V1.json",
+    "blob": "98a22bd506d43df6c011cf109907fa56f0239798"
+  },
+  "counts": {
+    "p3": 60,
+    "chatgpt": 33,
+    "gemini": 27,
+    "chatgpt_attributes": 1320,
+    "gemini_attributes": 1080,
+    "rationale_exact_diff": 80,
+    "rationale_prefix_only": 80,
+    "rationale_unresolved": 0,
+    "prepared_total": 114,
+    "authorized_decisions": 0,
+    "eligible": 0
+  },
+  "totals": {
+    "chatgpt_rationale_present": 265,
+    "chatgpt_source_refs": 473,
+    "chatgpt_physical_refs": 473,
+    "gemini_facts": 262,
+    "gemini_refs": 1378,
+    "gemini_physical_refs": 1378
+  },
+  "checks": [
+    {
+      "name": "P3 ChatGPT exact coverage",
+      "pass": true
+    },
+    {
+      "name": "P3 Gemini exact coverage",
+      "pass": true
+    },
+    {
+      "name": "ChatGPT pins and identity",
+      "pass": true
+    },
+    {
+      "name": "ChatGPT 1320 grid rows",
+      "pass": true
+    },
+    {
+      "name": "ChatGPT compared values no mismatch",
+      "pass": true
+    },
+    {
+      "name": "Gemini pins and identity",
+      "pass": true
+    },
+    {
+      "name": "Gemini 1080 rows",
+      "pass": true
+    },
+    {
+      "name": "Gemini keys roles fact IDs page bounds",
+      "pass": true
+    },
+    {
+      "name": "Gemini 80 exact rationale differences",
+      "pass": true
+    },
+    {
+      "name": "all 80 differences explained by role prefix",
+      "pass": true
+    },
+    {
+      "name": "No decisions",
+      "pass": true
+    },
+    {
+      "name": "P1 + P2 + P3 114",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "ChatGPT first shard checked available evidence classification and recognized role names; not all noncandidate role names were explicitly mapped in first shard; remaining shard crosswalk records support further review. No claim of full raw baseline byte rehash.",
+    "Gemini exact rationale text differs for 80 rows of ROOT-012/013; all differences are role prefix only. Keep original values; request authorized format-only disposition, no status mutation.",
+    "Structural checks only; no semantic PDF review, historical input proof, independent adjudication, runtime regression, or actual import."
+  ],
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false,
+  "main_merge": false,
+  "next": "C10_PRE_R5_NEUTRAL_PAGE_MAPPING_AND_EXCEPTION_RESOLUTION_PILOT"
+}
