@@ -1,0 +1,427 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R5-D",
+  "status": "ALL76_PAGE_CROSSCHECKS_AND_CLAUDE_NUMBER_PATTERN_REPLAY_COMPLETE_NO_GO",
+  "date": "2026-11-29",
+  "scope": "ADMINISTRATIVE_SUMMARY_NOT_BLIND_REVIEW_INPUT",
+  "source_ref": "c4296c99a5bba94efdf257efa93ebab74968f1fe",
+  "neutral_pins": [
+    {
+      "path": "integration_platform/acceptance/c10_pre_r5/NEUTRAL_PAGE_LABEL_CENSUS_V1.json",
+      "blob": "b34857e9406baa468f0945433cf20ab5b8b213da"
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r5/NEUTRAL_PAGE_LABEL_VISUAL_SUPPLEMENT_V1.json",
+      "blob": "8d8682007e795898c90cb0762b67412738fb022c"
+    }
+  ],
+  "register_pins": [
+    {
+      "path": "integration_platform/acceptance/c10_pre_r2/CHATGPT_REVIEW_REGISTER_V1.json",
+      "blob": "0f4a8efde24f303d2561155662d3017523479812"
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r2/GEMINI_REVIEW_REGISTER_V1.json",
+      "blob": "38f59eb3148c00d3ff732b83cf0812760be9d8e3"
+    }
+  ],
+  "shards": [
+    {
+      "path": "integration_platform/acceptance/c10_pre_r5/CHATGPT_PAGE_CROSSCHECK_0_15_V1.json",
+      "blob": "45ab8c271b4889eb1498ae163acf02f8fb6bf247",
+      "count": 15
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r5/CHATGPT_PAGE_CROSSCHECK_15_30_V1.json",
+      "blob": "0218157f83238b0b7a72a1bdc2eaeacc327889b4",
+      "count": 15
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r5/CHATGPT_PAGE_CROSSCHECK_30_38_V1.json",
+      "blob": "852683011c339dd95cae2f0ea291877773f39f9a",
+      "count": 8
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r5/GEMINI_PAGE_CROSSCHECK_0_15_V1.json",
+      "blob": "d0757ecaa957433120bef0c9a06cd30d9d9485fa",
+      "count": 15
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r5/GEMINI_PAGE_CROSSCHECK_15_30_V1.json",
+      "blob": "ebba1363d43e0f8c14a19dc3daaa5bee1d1c96e1",
+      "count": 15
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r5/GEMINI_PAGE_CROSSCHECK_30_38_V1.json",
+      "blob": "6cfe1a0589c6dfbea97b9d5a4643e0686ca16357",
+      "count": 8
+    }
+  ],
+  "counts": {
+    "crosschecked_cases": 76,
+    "total_refs": 2378,
+    "total_exceptions": 431,
+    "semantic_verified": 0,
+    "eligible": 0
+  },
+  "models": {
+    "CHATGPT": {
+      "cases": 38,
+      "refs": 525,
+      "by_kind": {
+        "ATTRIBUTE": 525
+      },
+      "counts": {
+        "MATCH_UNIQUE_LABELS": 445,
+        "UNOBSERVED_OR_FORM_LABEL": 80
+      },
+      "exceptions": 80,
+      "all_unique_cases": 32,
+      "exception_cases": 6
+    },
+    "GEMINI": {
+      "cases": 38,
+      "refs": 1853,
+      "by_kind": {
+        "FACT": 345,
+        "ATTRIBUTE": 1508
+      },
+      "counts": {
+        "NUMERIC_CANDIDATE_CONFLICT": 81,
+        "MATCH_UNIQUE_LABELS": 1502,
+        "PHYSICAL_PAGE_NOT_DECLARED": 49,
+        "MATCH_AMBIGUOUS_LABEL": 50,
+        "UNOBSERVED_OR_FORM_LABEL": 171
+      },
+      "exceptions": 351,
+      "all_unique_cases": 20,
+      "exception_cases": 18
+    }
+  },
+  "exception_queues": [
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-032",
+      "refs": 22,
+      "exceptions": 22,
+      "counts": {
+        "UNOBSERVED_OR_FORM_LABEL": 22
+      }
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-033",
+      "refs": 13,
+      "exceptions": 13,
+      "counts": {
+        "UNOBSERVED_OR_FORM_LABEL": 13
+      }
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-034",
+      "refs": 15,
+      "exceptions": 15,
+      "counts": {
+        "UNOBSERVED_OR_FORM_LABEL": 15
+      }
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-035",
+      "refs": 9,
+      "exceptions": 9,
+      "counts": {
+        "UNOBSERVED_OR_FORM_LABEL": 9
+      }
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-036",
+      "refs": 13,
+      "exceptions": 13,
+      "counts": {
+        "UNOBSERVED_OR_FORM_LABEL": 13
+      }
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-037",
+      "refs": 8,
+      "exceptions": 8,
+      "counts": {
+        "UNOBSERVED_OR_FORM_LABEL": 8
+      }
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-001",
+      "refs": 75,
+      "exceptions": 21,
+      "counts": {
+        "NUMERIC_CANDIDATE_CONFLICT": 21,
+        "MATCH_UNIQUE_LABELS": 54
+      }
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-004",
+      "refs": 49,
+      "exceptions": 49,
+      "counts": {
+        "PHYSICAL_PAGE_NOT_DECLARED": 49
+      }
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-005",
+      "refs": 62,
+      "exceptions": 30,
+      "counts": {
+        "NUMERIC_CANDIDATE_CONFLICT": 10,
+        "MATCH_UNIQUE_LABELS": 32,
+        "MATCH_AMBIGUOUS_LABEL": 20
+      }
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-011",
+      "refs": 53,
+      "exceptions": 1,
+      "counts": {
+        "NUMERIC_CANDIDATE_CONFLICT": 1,
+        "MATCH_UNIQUE_LABELS": 52
+      }
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-012",
+      "refs": 81,
+      "exceptions": 23,
+      "counts": {
+        "NUMERIC_CANDIDATE_CONFLICT": 3,
+        "MATCH_UNIQUE_LABELS": 58,
+        "MATCH_AMBIGUOUS_LABEL": 20
+      }
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-015",
+      "refs": 42,
+      "exceptions": 27,
+      "counts": {
+        "UNOBSERVED_OR_FORM_LABEL": 27,
+        "MATCH_UNIQUE_LABELS": 15
+      }
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-017",
+      "refs": 41,
+      "exceptions": 27,
+      "counts": {
+        "UNOBSERVED_OR_FORM_LABEL": 27,
+        "MATCH_UNIQUE_LABELS": 14
+      }
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-021",
+      "refs": 58,
+      "exceptions": 22,
+      "counts": {
+        "NUMERIC_CANDIDATE_CONFLICT": 22,
+        "MATCH_UNIQUE_LABELS": 36
+      }
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-022",
+      "refs": 57,
+      "exceptions": 10,
+      "counts": {
+        "NUMERIC_CANDIDATE_CONFLICT": 10,
+        "MATCH_UNIQUE_LABELS": 47
+      }
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-025",
+      "refs": 48,
+      "exceptions": 14,
+      "counts": {
+        "NUMERIC_CANDIDATE_CONFLICT": 14,
+        "MATCH_UNIQUE_LABELS": 34
+      }
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-029",
+      "refs": 40,
+      "exceptions": 5,
+      "counts": {
+        "MATCH_AMBIGUOUS_LABEL": 5,
+        "MATCH_UNIQUE_LABELS": 35
+      }
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-032",
+      "refs": 19,
+      "exceptions": 19,
+      "counts": {
+        "UNOBSERVED_OR_FORM_LABEL": 19
+      }
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-033",
+      "refs": 14,
+      "exceptions": 14,
+      "counts": {
+        "UNOBSERVED_OR_FORM_LABEL": 14
+      }
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-034",
+      "refs": 26,
+      "exceptions": 26,
+      "counts": {
+        "UNOBSERVED_OR_FORM_LABEL": 26
+      }
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-035",
+      "refs": 19,
+      "exceptions": 19,
+      "counts": {
+        "UNOBSERVED_OR_FORM_LABEL": 19
+      }
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-036",
+      "refs": 24,
+      "exceptions": 24,
+      "counts": {
+        "UNOBSERVED_OR_FORM_LABEL": 24
+      }
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-037",
+      "refs": 15,
+      "exceptions": 15,
+      "counts": {
+        "UNOBSERVED_OR_FORM_LABEL": 15
+      }
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-038",
+      "refs": 101,
+      "exceptions": 5,
+      "counts": {
+        "MATCH_AMBIGUOUS_LABEL": 5,
+        "MATCH_UNIQUE_LABELS": 96
+      }
+    }
+  ],
+  "replay": {
+    "path": "integration_platform/acceptance/c10_pre_r5/CLAUDE_PYTHON_NUMBER_PATTERN_REPLAY_V1.json",
+    "blob": "5db5094705dac42214504144ffe886a7c0df2770",
+    "module_blob": "45cb0e487bb197853c165271b2d596e03c9b5653",
+    "cases": 38,
+    "patterns": 610,
+    "weighted_references": 2257,
+    "physical_pages": 1041,
+    "projection_fnv": "e6d5fe21",
+    "outcomes_fnv": "3a73c75e",
+    "projection_sha256": "0be3575369ce9cc7b6590a1ff9a1a5f7492b93924996223c573ce9c8e9cb945b",
+    "outcomes_sha256": "59be66179c41e33a9ce0d4b2117e759ddee01200fd899e78ea414e5df8fb7f0a",
+    "reference_counts": {
+      "ALL_UNIQUE_CANDIDATES": 2133,
+      "MANUAL_REVIEW_REQUIRED": 120,
+      "NO_PRINTED_PAGE_DECLARED": 4
+    },
+    "label_counts": {
+      "UNIQUE_NUMERIC_CANDIDATE": 3805,
+      "AMBIGUOUS_NUMERIC_LABEL": 13,
+      "NUMERIC_LABEL_NOT_OBSERVED": 6,
+      "NO_NUMERIC_LABELS_IN_REPORT": 92,
+      "FORM_SCOPE_REQUIRED": 22
+    },
+    "full_raw_review_replay": false
+  },
+  "checks": [
+    {
+      "name": "CHATGPT exact 38-case coverage",
+      "pass": true
+    },
+    {
+      "name": "CHATGPT neutral and register pins",
+      "pass": true
+    },
+    {
+      "name": "CHATGPT source keys and packet/review pins",
+      "pass": true
+    },
+    {
+      "name": "CHATGPT reference count reconciliation",
+      "pass": true
+    },
+    {
+      "name": "CHATGPT no duplicate exception locators",
+      "pass": true
+    },
+    {
+      "name": "CHATGPT no approval",
+      "pass": true
+    },
+    {
+      "name": "GEMINI exact 38-case coverage",
+      "pass": true
+    },
+    {
+      "name": "GEMINI neutral and register pins",
+      "pass": true
+    },
+    {
+      "name": "GEMINI source keys and packet/review pins",
+      "pass": true
+    },
+    {
+      "name": "GEMINI reference count reconciliation",
+      "pass": true
+    },
+    {
+      "name": "GEMINI no duplicate exception locators",
+      "pass": true
+    },
+    {
+      "name": "GEMINI no approval",
+      "pass": true
+    },
+    {
+      "name": "Claude replay 38 cases, 610 patterns, 2257 weighted references",
+      "pass": true
+    },
+    {
+      "name": "local replay projection and outcomes fingerprints",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "ChatGPT scope is source_refs in normalized ATTRIBUTE_ROLES entries, not all original fact/learning ledger citations. Gemini scope is facts and attributes source_refs. Counts have different scopes; do not compare model quality by reference counts.",
+    "Numeric candidate conflict is not proof of incorrect citation; includes summary/unnumbered/alternate page schemes. Ambiguous labels require section review. No original reference modified.",
+    "Python replay of actual Claude printed-number patterns weighted to 2257 references, projected neutral maps; matching local and pinned source fingerprints; not full raw review.json pipeline replay, semantic section verification, or manual supplement application. No fresh PDF rendering.",
+    "No independent QA, execution-time PDF binding, integration runtime regression, actual import or approvals."
+  ],
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false,
+  "main_merge": false,
+  "next": "C10_PRE_R5_E_CROSS_MODEL_PAGE_EXCEPTION_DISPOSITION_AND_ADAPTERS"
+}
