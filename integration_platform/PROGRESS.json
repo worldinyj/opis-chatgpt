@@ -2,8 +2,8 @@
   "track": "C",
   "branch": "develop/integration-platform",
   "source_ref": "fa145c17aff92e3ccf21ded05d0e85f545b0ab22",
-  "phase": "C10-PRE-R5-E2C_GEMINI_EXCEPTION_DELTA_RECONCILED",
-  "status": "GEMINI_351_TO_227_FULLY_RECONCILED_AT_REFERENCE_LEVEL_SEMANTIC_REVIEW_PENDING_NO_GO",
+  "phase": "C10-PRE-R5-E2D_PDF_SELF_CONSISTENCY_LAYER_BUILT",
+  "status": "DUAL_VERIFICATION_LAYER_BUILT_ZERO_MISMATCH_FOUND_SEMANTIC_REVIEW_STILL_PENDING_NO_GO",
   "execution_status_history": {
     "note": "E2A and E2B describe two different things and must not be conflated: E2A is a RUNNER-READINESS record from a prior session that could not actually execute; E2B is THIS session's actual execution. Do not read e2a_raw_actual_cases_executed as having been true when e2a was written -- it was corrected in-place during E2B only because it is a count-of-fact field, not a historical narrative field; the narrative distinction lives here.",
     "C10_PRE_R5_E2A": {
@@ -71,9 +71,10 @@
     "C10_PRE_R5_E1_ALL431_EXCEPTION_ROUTES_AND_ADAPTER_UNIT_TESTS",
     "C10_PRE_R5_E2A_RAW_REPLAY_RUNNER_AND_FOCUSED_LOCATORS",
     "C10_PRE_R5_E2B_ACTUAL_FULL_CORPUS_RAW_REPLAY_AND_EXCEPTION_RECONCILIATION",
-    "C10_PRE_R5_E2C_GEMINI_EXCEPTION_REFERENCE_LEVEL_RECONCILIATION_AND_8_QUEUE_OVERLAY"
+    "C10_PRE_R5_E2C_GEMINI_EXCEPTION_REFERENCE_LEVEL_RECONCILIATION_AND_8_QUEUE_OVERLAY",
+    "C10_PRE_R5_E2D_PDF_PAGES_SELF_CONSISTENCY_DUAL_VERIFICATION_LAYER"
   ],
-  "next": "C10_PRE_R5_E2D_EXPERT_SEMANTIC_REVIEW_OF_RECONCILED_GEMINI_EXCEPTIONS",
+  "next": "C10_PRE_R5_E2E_INTEGRATION_DATA_STRUCTURE_VALIDATION",
   "actual_data_import": false,
   "tests_executed": true,
   "approved": false,
@@ -472,5 +473,48 @@
   "c10_pre_r5_e2c_approved": false,
   "c10_pre_r5_e2c_can_ship": false,
   "c10_pre_r5_e2c_actual_data_import": false,
-  "c10_pre_r5_e2c_main_merge": false
+  "c10_pre_r5_e2c_main_merge": false,
+  "c10_pre_r5_e2d_module": "integration_platform/tools/r5_pdf_consistency.py",
+  "c10_pre_r5_e2d_corpus_run_tool": "integration_platform/tools/r5_pdf_consistency_corpus_run.py",
+  "c10_pre_r5_e2d_crosscheck_tool": "integration_platform/tools/r5_e2d_gemini_crosscheck.py",
+  "c10_pre_r5_e2d_statuses": ["MATCH", "MISMATCH", "AMBIGUOUS", "NOT_DECLARED", "NOT_APPLICABLE", "UNVERIFIABLE"],
+  "c10_pre_r5_e2d_scope_kept_independent_from_printed_page_resolution": true,
+  "c10_pre_r5_e2d_total_refs_checked": 4635,
+  "c10_pre_r5_e2d_counts_overall": {"MATCH": 2025, "NOT_DECLARED": 2179, "UNVERIFIABLE": 431, "MISMATCH": 0, "AMBIGUOUS": 0, "NOT_APPLICABLE": 0},
+  "c10_pre_r5_e2d_counts_by_model": {
+    "CHATGPT": {"MATCH": 445, "UNVERIFIABLE": 80},
+    "GEMINI": {"MATCH": 1580, "NOT_DECLARED": 46, "UNVERIFIABLE": 227},
+    "CLAUDE": {"NOT_DECLARED": 2133, "UNVERIFIABLE": 124}
+  },
+  "c10_pre_r5_e2d_zero_mismatch_or_ambiguous_corpus_wide": true,
+  "c10_pre_r5_e2d_pdf_pages_field_present_in_all_3_schemas": true,
+  "c10_pre_r5_e2d_not_applicable_observed_count": 0,
+  "c10_pre_r5_e2d_forced_identical_result_across_models": false,
+  "c10_pre_r5_e2d_gemini_124_partition": {"MATCH": 78, "NOT_DECLARED": 46},
+  "c10_pre_r5_e2d_gemini_227_partition": {"UNVERIFIABLE": 227},
+  "c10_pre_r5_e2d_gemini_351_partition_total": 351,
+  "c10_pre_r5_e2d_gemini_no_double_counting": true,
+  "c10_pre_r5_e2d_gemini_no_unclassified_reference": true,
+  "c10_pre_r5_e2d_124_still_semantic_verified": 0,
+  "c10_pre_r5_e2d_124_still_eligible": 0,
+  "c10_pre_r5_e2d_124_structural_resolution_not_treated_as_complete_verification": true,
+  "c10_pre_r5_e2d_new_unit_tests_passed": 23,
+  "c10_pre_r5_e2d_total_unit_tests_passed": 74,
+  "c10_pre_r5_e2d_total_unit_tests_failed": 0,
+  "c10_pre_r5_e2d_regression_command": "cd integration_platform/tools && python3 -m pytest test_r5_raw_replay.py test_r5_raw_replay_exception_audit.py test_r5_reference_adapter.py test_r5_page_resolver.py test_r5_gemini_exception_delta_audit.py test_r5_gemini_review_package_v2.py test_r5_pdf_consistency.py test_r5_pdf_consistency_corpus_run.py test_r5_e2d_gemini_crosscheck.py -v",
+  "c10_pre_r5_e2d_corpus_run_artifact": "integration_platform/acceptance/c10_pre_r5/PDF_PAGES_SELF_CONSISTENCY_CORPUS_RUN_V1.json",
+  "c10_pre_r5_e2d_crosscheck_artifact": "integration_platform/acceptance/c10_pre_r5/GEMINI_PDF_CONSISTENCY_CROSSCHECK_V1.json",
+  "c10_pre_r5_e2d_change_table_csv": "integration_platform/acceptance/c10_pre_r5/GEMINI_351_PDF_CONSISTENCY_PARTITION.csv",
+  "c10_pre_r5_e2d_change_table_md": "integration_platform/acceptance/c10_pre_r5/GEMINI_351_PDF_CONSISTENCY_PARTITION.md",
+  "c10_pre_r5_e2d_execution_log": "integration_platform/acceptance/c10_pre_r5/C10_PRE_R5_E2D_EXECUTION_LOG.txt",
+  "c10_pre_r5_e2d_report": "integration_platform/docs/C10_PRE_R5_E2D_PDF_SELF_CONSISTENCY_REPORT.md",
+  "c10_pre_r5_e2d_requires_expert_review": [
+    "Confirm the MATCH definition (expected physical pages as subset of declared pdf_pages, extra declared pages always allowed) is not too permissive for review-routing purposes.",
+    "Semantically review the 78 MATCH + 46 NOT_DECLARED (124 total) references -- structural self-consistency is not semantic correctness.",
+    "Decide whether zero MISMATCH/AMBIGUOUS corpus-wide changes any prior risk assessment of the GEMINI 227 structural exception baseline."
+  ],
+  "c10_pre_r5_e2d_approved": false,
+  "c10_pre_r5_e2d_can_ship": false,
+  "c10_pre_r5_e2d_actual_data_import": false,
+  "c10_pre_r5_e2d_main_merge": false
 }
