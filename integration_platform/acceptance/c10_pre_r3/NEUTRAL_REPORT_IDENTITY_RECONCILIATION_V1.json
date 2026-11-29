@@ -1,0 +1,829 @@
+{
+  "version": "1.0",
+  "date": "2026-11-29",
+  "scope": "NEUTRAL_REPORT_IDENTITY_RECONCILIATION",
+  "worklist_blob": "66144ca2ce52b9849c9833d13cc3f23b217e5995",
+  "prior_binary_census_blob": "90a76383e5270c6ac09e55eadae6a91c964c9267",
+  "method": "Local raw PDF SHA-256/size/page count recheck against worklist; physical page text review or rendered scan inspection; source identifiers and date roles preserved.",
+  "records": [
+    {
+      "queue_id": "ROOT-001",
+      "baseline": {
+        "report_number": "2025-01",
+        "event_id": "250112W2",
+        "sha256": "9a8fa2e68c80b7e7d6faa86e9988e2121fe2b673e7a24398bedbc0523fb007f4"
+      },
+      "observed": {
+        "report_number": "2025-01",
+        "event_id": "250112W2",
+        "date": "2025-01-12",
+        "plant": "월성",
+        "unit": "2",
+        "physical_page": 3
+      },
+      "status": "DISCOVERY_DATE_AS_PRINTED",
+      "note": null,
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-002",
+      "baseline": {
+        "report_number": "2024-13",
+        "event_id": "240908HB6",
+        "sha256": "62a1417f0743f9fd1d81ef4c93a83b81f77daf27547ff58922cc0bac2fdba7b3"
+      },
+      "observed": {
+        "report_number": "2024-13",
+        "event_id": "240908HB6",
+        "date": "2024-09-08",
+        "plant": "한빛",
+        "unit": "6",
+        "physical_page": 3
+      },
+      "status": "DATE_ROLES",
+      "note": "표지 발견일 2024-12-27; 본문 2024-09-08 발생, 12-24 확인, 12-27 보고.",
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-003",
+      "baseline": {
+        "report_number": "2024-7",
+        "event_id": "240513W4",
+        "sha256": "697459378f08da7fde030ed8521f9e95e31698704b12ce39b2e593cf6591b7a0"
+      },
+      "observed": {
+        "report_number": "2024-7",
+        "event_id": "240513W4",
+        "date": "2024-05-13",
+        "plant": "월성",
+        "unit": "4",
+        "physical_page": 3
+      },
+      "status": "DATE_ROLES",
+      "note": "표지 및 본문 발견일 2024-06-01; 사건요약 발생일 2024-05-13.",
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-004",
+      "baseline": {
+        "report_number": "2024-03",
+        "event_id": "240319W3",
+        "sha256": "fdb886161c5c51b07b2ac823068feb5d6b6a4a5216f303aeda7ffc1a14969ccf"
+      },
+      "observed": {
+        "report_number": "2024-03",
+        "event_id": "240319W3",
+        "date": "2024-03-19",
+        "plant": "월성",
+        "unit": "3",
+        "physical_page": 3
+      },
+      "status": "MATCH",
+      "note": null,
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-005",
+      "baseline": {
+        "report_number": "2025-03",
+        "event_id": "250314SH2",
+        "sha256": "c79f5dab8a197d8b17e0addb985cf4a43640f610a74e0d5b188576dfc2589d4f"
+      },
+      "observed": {
+        "report_number": "2025-03",
+        "event_id": "250314SH2",
+        "date": "2025-03-14",
+        "plant": "신한울",
+        "unit": "2",
+        "physical_page": 3
+      },
+      "status": "SOURCE_CONFLICT",
+      "note": "표지 2024.03.14, 본문 발견일 2025-03-14 및 사건번호 일치. 표지 오기 의심; 원문 보존.",
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-006",
+      "baseline": {
+        "report_number": "2023-3",
+        "event_id": "230405W2",
+        "sha256": "5d5db17b70d50fea89bebc950f05b767d75a5560f1c46471f5746065ad4d9e91"
+      },
+      "observed": {
+        "report_number": "2023-3",
+        "event_id": "230405W2",
+        "date": "2023-04-05",
+        "plant": "월성",
+        "unit": "2",
+        "physical_page": 3
+      },
+      "status": "MATCH",
+      "note": null,
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-007",
+      "baseline": {
+        "report_number": "2022-12",
+        "event_id": "221222K3",
+        "sha256": "f3826f42d33c26606b000ff208cf319cd6e8bd99a2b6b502d6930ebf8ffda2de"
+      },
+      "observed": {
+        "report_number": "2022-12",
+        "event_id": "221222K3",
+        "date": "2022-12-22",
+        "plant": "고리",
+        "unit": "3",
+        "physical_page": 3
+      },
+      "status": "MATCH",
+      "note": null,
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-008",
+      "baseline": {
+        "report_number": "2022-09",
+        "event_id": "220908SW2",
+        "sha256": "827d36bc3a702a9e171ec267d2dea16c881a6a4023818a96bcfdca5ca345a1c7"
+      },
+      "observed": {
+        "report_number": "2022-09",
+        "event_id": "220908SW2",
+        "date": "2022-09-08",
+        "plant": "신월성",
+        "unit": "2",
+        "physical_page": 3
+      },
+      "status": "MATCH",
+      "note": null,
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-009",
+      "baseline": {
+        "report_number": "2021-10",
+        "event_id": "210712K3",
+        "sha256": "b675b726c7d6fd8136aff5757beae3148d00aedd59a49416156a0e6fe7360b7b"
+      },
+      "observed": {
+        "report_number": "2021-10",
+        "event_id": "210712K3",
+        "date": "2021-07-12",
+        "plant": "고리",
+        "unit": "3",
+        "physical_page": 3
+      },
+      "status": "MATCH",
+      "note": null,
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-010",
+      "baseline": {
+        "report_number": "2020-02",
+        "event_id": "200719HU6",
+        "sha256": "ea3b42066aaf35d3e9d9fc8ebb61aad118afb20954f2dab8d3901e045237cabc"
+      },
+      "observed": {
+        "report_number": "2020-02",
+        "event_id": "200719HU6",
+        "date": "2020-07-19",
+        "plant": "한울",
+        "unit": "6",
+        "physical_page": 2
+      },
+      "status": "MATCH",
+      "note": null,
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-011",
+      "baseline": {
+        "report_number": "2019-07",
+        "event_id": "190510HB1",
+        "sha256": "cc223c44b90fcc24a627cc267604575c5c852762cad40b40c507fc80666e9195"
+      },
+      "observed": {
+        "report_number": "2019-07",
+        "event_id": "190510HB1",
+        "date": "2019-05-10",
+        "plant": "한빛",
+        "unit": "1",
+        "physical_page": 2
+      },
+      "status": "MATCH",
+      "note": null,
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-012",
+      "baseline": {
+        "report_number": "2019-02",
+        "event_id": "190121W3",
+        "sha256": "5f44465de1f6b7de4f5e26303e0d1fa3bec9bcb0d31f774ef82095d7ef8c79ee"
+      },
+      "observed": {
+        "report_number": "2019-02",
+        "event_id": "190121W3",
+        "date": "2019-01-21",
+        "plant": "월성",
+        "unit": "3",
+        "physical_page": 2
+      },
+      "status": "ID_SHORTENED",
+      "note": "표지 190121W3; 본문 190121. 시각 판독.",
+      "evidence_method": "VISUAL_RENDER",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-013",
+      "baseline": {
+        "report_number": "2018-6",
+        "event_id": "180611W3",
+        "sha256": "f2186ad481a70b208c90b6538a61fdb92b131069729910149ddb3d3ba32c35fb"
+      },
+      "observed": {
+        "report_number": "2018-6",
+        "event_id": "180611W3",
+        "date": "2018-06-11",
+        "plant": "월성",
+        "unit": "3",
+        "physical_page": 2
+      },
+      "status": "ID_SHORTENED",
+      "note": "표지 180611W3; 본문 180611.",
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-014",
+      "baseline": {
+        "report_number": "2017-2",
+        "event_id": "170327K4",
+        "sha256": "28bf6cf2a650b8281d56edc2a49c968e36fa8a3887d7077042c1f37806eb23c2"
+      },
+      "observed": {
+        "report_number": "2017-2",
+        "event_id": "170327K4",
+        "date": "2017-03-28",
+        "plant": "고리",
+        "unit": "4",
+        "physical_page": 2
+      },
+      "status": "DATE_ROLES",
+      "note": "표지 170327K4; 본문 170328. 누설 확인 3/27, 수동정지 3/28. 날짜 유형 분리.",
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-015",
+      "baseline": {
+        "report_number": "2016-23",
+        "event_id": "161220HU5",
+        "sha256": "34e2ac6c379e64c4e05a23a68ea85382c809cbbe2b75db2d519968a6cc37eb4c"
+      },
+      "observed": {
+        "report_number": "2016-23",
+        "event_id": "161220HU5",
+        "date": "2016-12-20",
+        "plant": "한울",
+        "unit": "5",
+        "physical_page": 2
+      },
+      "status": "MATCH",
+      "note": "누설 확인 12/19, 수동정지 12/20.",
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-016",
+      "baseline": {
+        "report_number": "2016-04",
+        "event_id": "160227HB1",
+        "sha256": "fea42f164f8751a6a640ec8b1027f5ea3d64b02a316e924f9154b1f98d684f18"
+      },
+      "observed": {
+        "report_number": "2016-04",
+        "event_id": "160227HB1",
+        "date": "2016-02-27",
+        "plant": "한빛",
+        "unit": "1",
+        "physical_page": 2
+      },
+      "status": "MATCH",
+      "note": null,
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-017",
+      "baseline": {
+        "report_number": "2015-05",
+        "event_id": "150903K4",
+        "sha256": "e84f694b3a279a4bbd801bc85a227fad9aa3f38d7021b9477bf13038e37e0901"
+      },
+      "observed": {
+        "report_number": "2015-4",
+        "event_id": "150903K4",
+        "date": "2015-09-03",
+        "plant": "고리",
+        "unit": "4",
+        "physical_page": 2
+      },
+      "status": "SOURCE_CONFLICT",
+      "note": "표지 2015-05; 본문 보고서 번호 2015-4. 사건번호 동일. 정본 번호 승인 필요.",
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-018",
+      "baseline": {
+        "report_number": "2014-16",
+        "event_id": "141017Y3",
+        "sha256": "97685ba3c52fa3cbc1335b5b2c1a79248c63a291c0433808bdf50a143ec9e050"
+      },
+      "observed": {
+        "report_number": "2014-16",
+        "event_id": "141017Y3",
+        "date": "2014-10-17",
+        "plant": "한빛",
+        "unit": "3",
+        "physical_page": 2
+      },
+      "status": "MATCH",
+      "note": "시각 판독; 발견일 표기.",
+      "evidence_method": "VISUAL_RENDER",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-019",
+      "baseline": {
+        "report_number": "2014-14",
+        "event_id": "141001Y12",
+        "sha256": "3845ad254c76c6b2d6d83ea4bf3731af175c8b177f40b3b903468b2ba59277c3"
+      },
+      "observed": {
+        "report_number": "2014-14",
+        "event_id": "141001Y12",
+        "date": "2014-10-01",
+        "plant": "한빛",
+        "unit": "1,2",
+        "physical_page": 2
+      },
+      "status": "MATCH",
+      "note": null,
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-020",
+      "baseline": {
+        "report_number": "2014-8",
+        "event_id": "140617W4",
+        "sha256": "f578b6d2433e71b59b1fc03ad0abb4548737ee1a050c3496f1d1a351f5f7777f"
+      },
+      "observed": {
+        "report_number": "2014-8",
+        "event_id": "140617W4",
+        "date": "2014-06-17",
+        "plant": "월성",
+        "unit": "4",
+        "physical_page": 2
+      },
+      "status": "DISCOVERY_DATE_AS_PRINTED",
+      "note": null,
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-021",
+      "baseline": {
+        "report_number": "2014-3",
+        "event_id": "140228Y2",
+        "sha256": "4eb7c17d9d60fb5c15f3a986d30c543d4d34e0262cefdc49c3bebdf58fc1f9e7"
+      },
+      "observed": {
+        "report_number": "2014-3",
+        "event_id": "140228Y2",
+        "date": "2014-02-28",
+        "plant": "한빛",
+        "unit": "2",
+        "physical_page": 2
+      },
+      "status": "FORMAT_ALIAS",
+      "note": "표지 2014-03, 본문 2014-3.",
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-022",
+      "baseline": {
+        "report_number": "2013-03/04",
+        "event_id": "130414KR4",
+        "sha256": "c5a6c0d26079b71cc81f850eba75c884d00fc601b7cf245d7ff0ddb125af4f77"
+      },
+      "observed": {
+        "report_number": "2013-03/04",
+        "event_id": "130414KR4",
+        "date": "2013-04-14",
+        "plant": "고리",
+        "unit": "4",
+        "physical_page": 2
+      },
+      "status": "MATCH",
+      "note": "두 보고번호 결합 유지.",
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-023",
+      "baseline": {
+        "report_number": "2013-1",
+        "event_id": "130117U1",
+        "sha256": "b7d1693b6d9e22b589f2f5efcd0389ce09901b8a4278c9e5a789f07e9882b20d"
+      },
+      "observed": {
+        "report_number": "2013-1",
+        "event_id": "130117U1",
+        "date": "2013-01-17",
+        "plant": "울진",
+        "unit": "1",
+        "physical_page": 2
+      },
+      "status": "FORMAT_ALIAS",
+      "note": "표지 2013-01, 본문 2013-1.",
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-024",
+      "baseline": {
+        "report_number": "2006-16",
+        "event_id": "061011U2",
+        "sha256": "e5e57384290be5122ad9d9fde395ac38c57061deeaacc941ca274f07caef917c"
+      },
+      "observed": {
+        "report_number": "2006-16",
+        "event_id": "061011U2",
+        "date": "2006-10-11",
+        "plant": "울진",
+        "unit": "2",
+        "physical_page": 3
+      },
+      "status": "FILENAME_MISLABEL",
+      "note": "파일명 2012-11-26 울진6호기; 표지와 본문은 2006-16호(061011U2), 울진2호기. 원본 파일명 변경 금지; ROOT-025와 구분.",
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-025",
+      "baseline": {
+        "report_number": "2012-17",
+        "event_id": "121126U6",
+        "sha256": "25c453c50ef696f2e0a0500376c6de63080d7d21c320ee945576dafc2bffab27"
+      },
+      "observed": {
+        "report_number": "2012-17",
+        "event_id": "121126U6",
+        "date": "2012-11-26",
+        "plant": "울진",
+        "unit": "6",
+        "physical_page": 2
+      },
+      "status": "MATCH",
+      "note": null,
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-026",
+      "baseline": {
+        "report_number": "2011-08",
+        "event_id": "110621K2",
+        "sha256": "e8bedf1d68e47eed941e90e950f30e971de1a1014664d3096801337f4d1d7355"
+      },
+      "observed": {
+        "report_number": "2011-08",
+        "event_id": "110621K2",
+        "date": "2011-06-21",
+        "plant": "고리",
+        "unit": "2",
+        "physical_page": 3
+      },
+      "status": "MATCH",
+      "note": null,
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-027",
+      "baseline": {
+        "report_number": "2011-07",
+        "event_id": "110419K34",
+        "sha256": "4086f8961a4e8cf00819db5df9d69d4cb6283d46452d4f5d099719a605018fa3"
+      },
+      "observed": {
+        "report_number": "2011-07",
+        "event_id": "110419K3,4",
+        "date": "2011-04-19",
+        "plant": "고리",
+        "unit": "3,4",
+        "physical_page": 3
+      },
+      "status": "FORMAT_ALIAS",
+      "note": "쉼표 포함 원문 ID 110419K3,4; 기준 110419K34.",
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-028",
+      "baseline": {
+        "report_number": "2010-11",
+        "event_id": "100917SK1",
+        "sha256": "f80140a0395ac3332c13a9b6a5de254f97475cfd1de124b9cbf8a4b74afe73e4"
+      },
+      "observed": {
+        "report_number": "2010-11",
+        "event_id": "100917SK1",
+        "date": "2010-09-17",
+        "plant": "신고리",
+        "unit": "1",
+        "physical_page": 3
+      },
+      "status": "MATCH",
+      "note": null,
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-029",
+      "baseline": {
+        "report_number": "2009-9",
+        "event_id": "090903W2",
+        "sha256": "67e06071f2af223e884c59f1671e0724c893413bdd1319844706b73ad8a95cd8"
+      },
+      "observed": {
+        "report_number": "2009-9",
+        "event_id": "090903W2",
+        "date": "2009-09-03",
+        "plant": "월성",
+        "unit": "2",
+        "physical_page": 3
+      },
+      "status": "MATCH",
+      "note": null,
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-030",
+      "baseline": {
+        "report_number": "2006-8",
+        "event_id": "060507U1",
+        "sha256": "b4a68f422f2e90d7c84e8d9cd6d8255c353bbd83a84c6e7459ec8d52fe0d0e2e"
+      },
+      "observed": {
+        "report_number": "2006-8",
+        "event_id": "060507U1",
+        "date": "2006-05-07",
+        "plant": "울진",
+        "unit": "1",
+        "physical_page": 3
+      },
+      "status": "MATCH",
+      "note": null,
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-031",
+      "baseline": {
+        "report_number": "2005-14",
+        "event_id": "051106W1",
+        "sha256": "32cd0b8a3ba57f7c9ee4c73c4bd7a71d2b61240dbca3eb5ab173dcab033440cb"
+      },
+      "observed": {
+        "report_number": "2005-14",
+        "event_id": "051106W1",
+        "date": "2005-11-06",
+        "plant": "월성",
+        "unit": "1",
+        "physical_page": 3
+      },
+      "status": "MATCH",
+      "note": null,
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-032",
+      "baseline": {
+        "report_number": "2003-21",
+        "event_id": "031229Y5",
+        "sha256": "52201ea999e1c9f61b2b3130056ded81162abb492f839b00227024d689035a0c"
+      },
+      "observed": {
+        "report_number": "2003-21",
+        "event_id": "031229Y5",
+        "date": "2003-12-29",
+        "plant": "영광",
+        "unit": "5",
+        "physical_page": 3
+      },
+      "status": "MATCH",
+      "note": "표지 1차 보고서; 최종판으로 간주 금지.",
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-033",
+      "baseline": {
+        "report_number": "2002-02",
+        "event_id": "020405U4",
+        "sha256": "a3dff667158b6c61f576f87221b4e458afd25e66ba3d31c712f3ea5aa4fc13cf"
+      },
+      "observed": {
+        "report_number": "2002-02",
+        "event_id": "020405U4",
+        "date": "2002-04-05",
+        "plant": "울진",
+        "unit": "4",
+        "physical_page": 2
+      },
+      "status": "MATCH",
+      "note": "스캔 시각 판독.",
+      "evidence_method": "VISUAL_RENDER",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-034",
+      "baseline": {
+        "report_number": "00-001-00",
+        "event_id": "001117K1",
+        "sha256": "cf7f06887e0bcd6ec8fba8b3f7c3502513db866bff518a05bb16de330e1016a0"
+      },
+      "observed": {
+        "report_number": "00-001-00",
+        "event_id": null,
+        "date": "2000-11-17",
+        "plant": "고리",
+        "unit": "1",
+        "physical_page": 2
+      },
+      "status": "LEGACY_COMPOSITE_ID",
+      "note": "원문 별도 EVENT_ID 미확인; 날짜·호기·보고번호 일치; 시각 판독.",
+      "evidence_method": "VISUAL_RENDER",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-035",
+      "baseline": {
+        "report_number": "1402-99-02",
+        "event_id": "990323Y2",
+        "sha256": "13d80baa4e31bb0bea57852824c684ae244783e43b5176dac64feba698f95407"
+      },
+      "observed": {
+        "report_number": "1402-99-02",
+        "event_id": null,
+        "date": "1999-03-23",
+        "plant": "영광",
+        "unit": "2",
+        "physical_page": 1
+      },
+      "status": "LEGACY_ANNOTATION",
+      "note": "영광2호기 수기 주석. 별도 EVENT_ID 미확인; 정식 호기 확인 필요.",
+      "evidence_method": "VISUAL_RENDER",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-036",
+      "baseline": {
+        "report_number": "1502-97-02",
+        "event_id": "970117-1502",
+        "sha256": "77c64ecd353163f6ae8b8ee108588eb850dd1ac38a9aff0bd913b2b53788ecee"
+      },
+      "observed": {
+        "report_number": "1502-97-02",
+        "event_id": null,
+        "date": "1997-01-17",
+        "plant": null,
+        "unit": null,
+        "physical_page": 1
+      },
+      "status": "LEGACY_PARTIAL",
+      "note": "관리번호 및 날짜 일치. 발전소/호기 본문 미표기; 시각 판독.",
+      "evidence_method": "VISUAL_RENDER",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-037",
+      "baseline": {
+        "report_number": "1301-1994-02",
+        "event_id": "941020-1301",
+        "sha256": "6a20318b90cbc8e50836467dd741a9f8d56ad710fb8f1bf301e8d4af5922b23f"
+      },
+      "observed": {
+        "report_number": "1301-1994-02",
+        "event_id": null,
+        "date": "1994-10-20",
+        "plant": null,
+        "unit": null,
+        "physical_page": 1
+      },
+      "status": "LEGACY_PARTIAL",
+      "note": "보고번호 및 날짜 일치. 발전소/호기 본문 미표기; 시각 판독.",
+      "evidence_method": "VISUAL_RENDER",
+      "binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-038",
+      "baseline": {
+        "report_number": "2025-07",
+        "event_id": "250919W2",
+        "sha256": "fb3348d2725396a03689556b717876d8d65c72a79dce6716ae1d8471fe6cec83"
+      },
+      "observed": {
+        "report_number": "2025-07",
+        "event_id": "250919W2",
+        "date": "2025-09-19",
+        "plant": "월성",
+        "unit": "2",
+        "physical_page": 3
+      },
+      "status": "MATCH",
+      "note": null,
+      "evidence_method": "PDF_TEXT",
+      "binding_verified": false,
+      "eligible": false
+    }
+  ],
+  "counts": {
+    "DISCOVERY_DATE_AS_PRINTED": 2,
+    "DATE_ROLES": 3,
+    "MATCH": 21,
+    "SOURCE_CONFLICT": 2,
+    "ID_SHORTENED": 2,
+    "FORMAT_ALIAS": 3,
+    "FILENAME_MISLABEL": 1,
+    "LEGACY_COMPOSITE_ID": 1,
+    "LEGACY_ANNOTATION": 1,
+    "LEGACY_PARTIAL": 2
+  },
+  "reviewed": 38,
+  "limitations": [
+    "No source correction or independent official confirmation of conflicting metadata; legacy ROOT-035/036/037 unresolved; no model submission binding or final approval; no automated regression tests."
+  ],
+  "actual_data_import": false,
+  "approved": false,
+  "can_ship": false,
+  "main_merge": false,
+  "next": "Resolve or explicitly quarantine identity exceptions; C10-PRE-R4 model submission binding review"
+}
