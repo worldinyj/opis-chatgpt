@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>OPIS 40속성 통합 검토</title></head><body>
+<main><h1>{{ meta.title }}</h1>
+<p>열람 전용 · 전문가 최종 승인 아님 · approved=false</p>
+<p>{{ meta.queue_id }} · {{ meta.event_date|default:"—" }} · {{ meta.plant_site|default:"—" }} {{ meta.plant_unit|default:"" }}
+ · <a href="{% url 'review_ui_pdf' meta.queue_id %}">원본 PDF</a>
+ · <a href="{% url 'review_ui_export_csv' meta.queue_id %}">CSV 내보내기</a>
+ · <a href="{% url 'review_ui_event_list' %}">목록으로</a></p>
+{% if draft_disabled %}<p role="alert">OPIS_REVIEW_DRAFT_DB_PATH 미설정 — 검토 초안 저장 비활성화(열람만 가능).</p>{% endif %}
+
+{% for r in rows %}
+<section>
+<h2>{{ r.code }} — {{ r.name }} ({{ r.principle_code }})</h2>
+<p>{{ r.definition }}</p>
+<p>일치 여부: <strong>
+{% if r.agreement == "AGREEMENT" %}일치
+{% elif r.agreement == "DISAGREEMENT" %}불일치
+{% else %}입력 미완료(ChatGPT 미확정){% endif %}</strong></p>
+
+<table><thead><tr><th>모델</th><th>원 판정</th><th>표준화 판정</th><th>결과</th><th>판단 사유</th><th>근거 위치</th></tr></thead><tbody>
+<tr><td>ChatGPT</td><td>{{ r.chatgpt.raw_role }}</td>
+<td>{% if r.chatgpt.standardized_letter %}{{ r.chatgpt.standardized_letter }}{% else %}<em>UNDETERMINED(미확정)</em>{% endif %}</td>
+<td>{{ r.chatgpt.result|default:"—" }}</td><td>{{ r.chatgpt.rationale|default:"—" }}</td>
+<td>{% for sr in r.chatgpt.source_refs %}<a href="{% url 'review_ui_pdf' meta.queue_id %}#page={{ sr.physical_pages|first }}">{{ sr.section }}(인쇄 {{ sr.printed_pages }})</a>{% if sr.locator_status != "ALL_UNIQUE_CANDIDATES" %}<span role="alert"> ⚠검증필요({{ sr.locator_status }})</span>{% endif %}<br>{% empty %}근거 없음{% endfor %}</td></tr>
+<tr><td>Gemini</td><td colspan="2">{{ r.gemini.role }}</td><td>{{ r.gemini.result }}</td><td>{{ r.gemini.rationale|default:"—" }}</td>
+<td>{% for sr in r.gemini.source_refs %}<a href="{% url 'review_ui_pdf' meta.queue_id %}#page={{ sr.physical_pages|first }}">{{ sr.section }}(인쇄 {{ sr.printed_pages }})</a>{% if sr.locator_status != "ALL_UNIQUE_CANDIDATES" %}<span role="alert"> ⚠검증필요({{ sr.locator_status }})</span>{% endif %}<br>{% empty %}근거 없음{% endfor %}</td></tr>
+<tr><td>Claude</td><td colspan="2">{{ r.claude.role }}</td><td>{{ r.claude.result }}</td><td>{{ r.claude.rationale|default:"—" }}</td>
+<td>{% for sr in r.claude.source_refs %}<a href="{% url 'review_ui_pdf' meta.queue_id %}#page={{ sr.physical_pages|first }}">{{ sr.section }}(인쇄 {{ sr.printed_pages }})</a>{% if sr.locator_status != "ALL_UNIQUE_CANDIDATES" %}<span role="alert"> ⚠검증필요({{ sr.locator_status }})</span>{% endif %}<br>{% empty %}근거 없음{% endfor %}</td></tr>
+</tbody></table>
+
+{% if r.draft %}<p>현재 초안: {{ r.draft.decision }} — {{ r.draft.reason }} ({{ r.draft.actor }} / {{ r.draft.at }}, rev {{ r.draft.revision }})</p>{% endif %}
+{% if can_edit and not draft_disabled %}<form method="post">{% csrf_token %}
+<input type="hidden" name="code" value="{{ r.code }}">
+<label>전문가 초안 판정</label><select name="decision" required><option value="">선택</option><option value="SELECTED">선정</option><option value="NOT_SELECTED">미선정</option><option value="DEFERRED">판단보류</option></select>
+<label>판단 근거</label><textarea name="reason" required maxlength="4000"></textarea>
+<button type="submit">이 속성 초안 저장</button></form>{% endif %}
+</section>
+{% endfor %}
+</main></body></html>

@@ -2,8 +2,8 @@
   "track": "C",
   "branch": "develop/integration-platform",
   "source_ref": "fa145c17aff92e3ccf21ded05d0e85f545b0ab22",
-  "phase": "C10-PRE-R5-E2G_TRACKC2_DJANGO_REAL_EXECUTION_COMPLETE",
-  "status": "TRACKC1_MAPPING_REVIEW_AND_TRACKC2_DJANGO_EXECUTION_BOTH_COMPLETE_NO_GO",
+  "phase": "C10-PRE-R5-E2H_TRACKC_REVIEW_UI_FEATURES_COMPLETE",
+  "status": "TRACKC_USER_FEATURES_BUILT_AND_TESTED_TRACKD_TOOLING_NEXT_NO_GO",
   "execution_status_history": {
     "note": "E2A and E2B describe two different things and must not be conflated: E2A is a RUNNER-READINESS record from a prior session that could not actually execute; E2B is THIS session's actual execution. Do not read e2a_raw_actual_cases_executed as having been true when e2a was written -- it was corrected in-place during E2B only because it is a count-of-fact field, not a historical narrative field; the narrative distinction lives here.",
     "C10_PRE_R5_E2A": {
@@ -76,9 +76,10 @@
     "C10_PRE_R5_E2D_R1_MATCH_QUALITY_INDICATORS",
     "C10_PRE_R5_E2E_PHASE2_DATA_STRUCTURE_GAP_ANALYSIS_AND_VOTE_VOCABULARY_CHECK",
     "C10_PRE_R5_E2F_TRACKC1_CHATGPT_MAPPING_STANDARDIZATION_REVIEW",
-    "C10_PRE_R5_E2G_TRACKC2_DJANGO_REAL_LOCAL_EXECUTION"
+    "C10_PRE_R5_E2G_TRACKC2_DJANGO_REAL_LOCAL_EXECUTION",
+    "C10_PRE_R5_E2H_TRACKC_REVIEW_UI_C1_C2_C3_C4_FEATURES"
   ],
-  "next": "AWAITING_EXPERT_DECISION_ON_CHATGPT_VOTE_MAPPING_AND_SCOPE_FOR_UNCONNECTED_DJANGO_SCREENS",
+  "next": "C10_PRE_R5_TRACKD_INDEPENDENT_ANALYSIS_SUPPORT_TOOLING",
   "actual_data_import": false,
   "tests_executed": true,
   "approved": false,
@@ -674,5 +675,37 @@
   "c10_pre_r5_e2g_trackc2_requires_expert_review": [
     "Decide whether to build the single-screen 40-attribute comparison view and the PDF/fact-ledger evidence viewer the current screen discloses as unconnected.",
     "Decide whether the Excel/CSV export and dashboard should be wired into the Django screen itself, or remain separate CLI tools as they are today."
-  ]
+  ],
+  "c10_pre_r5_e2h_trackc_title": "User-facing review UI: event list, 40-attribute grid, PDF viewer, draft/export",
+  "c10_pre_r5_e2h_trackc_chatgpt_mapping_policy": "PROVISIONAL_TECHNICAL_BASELINE_ADOPTED_2026_11_30_NOT_EXPERT_FINAL",
+  "c10_pre_r5_e2h_trackc_legacy_1223_never_forced_to_a_or_n": true,
+  "c10_pre_r5_e2h_trackc_new_module": "integration_platform/review_ui/",
+  "c10_pre_r5_e2h_trackc_reused_without_reimplementation": ["c04_consensus.py", "c02_sqlite.py (untouched, no real data ever enters it)", "expert_review.django_views.fixture_role", "r5_page_resolver.py", "r5_chatgpt_vote_translation_draft.py", "c07_excel.py/c07_portable.py", "c08_dashboard.py"],
+  "c10_pre_r5_e2h_c1_event_list_url": "/review/events/",
+  "c10_pre_r5_e2h_c1_events_shown": 38,
+  "c10_pre_r5_e2h_c1_filters": ["plant", "year", "chatgpt_review_status"],
+  "c10_pre_r5_e2h_c2_attribute_grid_url": "/review/events/<queue_id>/",
+  "c10_pre_r5_e2h_c2_attributes_per_event": 40,
+  "c10_pre_r5_e2h_c2_agreement_states": ["AGREEMENT", "DISAGREEMENT", "INPUT_INCOMPLETE"],
+  "c10_pre_r5_e2h_c3_pdf_viewer_url": "/review/events/<queue_id>/pdf/",
+  "c10_pre_r5_e2h_c3_path_traversal_protection": "queue_id whitelisted server-side against the 38 known events before any filesystem path is built; resolved path re-validated via relative_to(base) and symlink rejection",
+  "c10_pre_r5_e2h_c3_hash_mismatch_behavior": "warns (HTTP 409) and requires explicit ?ack=1 before serving; never silently substitutes or serves an unverified file",
+  "c10_pre_r5_e2h_c3_real_pdfs_available_in_this_environment": false,
+  "c10_pre_r5_e2h_c3_tested_with": "synthetically-generated fixture PDF bytes only, never a real report",
+  "c10_pre_r5_e2h_c4_draft_store": "integration_platform/review_ui/draft_store.py (separate SQLite file from c02_sqlite.py; approved column has CHECK(approved=0), insertion of an approved row is impossible by constraint, not just convention)",
+  "c10_pre_r5_e2h_c4_csv_export_url": "/review/events/<queue_id>/export.csv",
+  "c10_pre_r5_e2h_c4_csv_export_is_new_stdlib_only": true,
+  "c10_pre_r5_e2h_settings_added": ["OPIS_PDF_SOURCE_DIR (env var, default disabled)", "OPIS_REVIEW_DRAFT_DB_PATH (env var or workspace-derived default, default disabled)"],
+  "c10_pre_r5_e2h_new_dependency": "PyYAML>=6.0,<7 (added to requirements-local.txt for metadata.yaml parsing)",
+  "c10_pre_r5_e2h_test_counts": {"test_pdf_security.py": 9, "test_draft_store.py": 9, "test_review_ui.py": 19, "total": 37},
+  "c10_pre_r5_e2h_test_counts_all_passed_precommit": true,
+  "c10_pre_r5_e2h_suites_added_to_run_local_suite": ["REVIEW-UI-PDF-SEC", "REVIEW-UI-DRAFT", "REVIEW-UI-WEB"],
+  "c10_pre_r5_e2h_official_full_suite_run_pending_until_committed": true,
+  "c10_pre_r5_e2h_manual_http_verification_done": true,
+  "c10_pre_r5_e2h_report": "integration_platform/docs/C10_PRE_R5_E2H_TRACKC_REVIEW_UI_REPORT.md",
+  "c10_pre_r5_e2h_test_logs": "integration_platform/acceptance/c10_pre_r5/trackc_review_ui/PRECOMMIT_TEST_LOGS.txt",
+  "c10_pre_r5_e2h_approved": false,
+  "c10_pre_r5_e2h_can_ship": false,
+  "c10_pre_r5_e2h_actual_data_import": false,
+  "c10_pre_r5_e2h_main_merge": false
 }

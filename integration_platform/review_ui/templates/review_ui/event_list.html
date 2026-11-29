@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>OPIS 사건 목록</title></head><body>
+<main><h1>OPIS 안전문화 사건 목록</h1><p>열람 전용 · 전문가 최종 승인 아님 · approved=false</p>
+<p>전체 {{ total }}건 중 {{ shown }}건 표시 (로그인: {{ role }})</p>
+<section><h2>전체 현황 대시보드</h2>
+<p>사건 {{ summary.events }}건 · PDF 확보 {{ summary.pdf_available }}/{{ summary.events }}
+· ChatGPT 개별검토 {{ summary.chatgpt_reviewed_total }}/{{ summary.chatgpt_slots_total }}
+(잔여 미확정 {{ summary.chatgpt_legacy_pending_total }}) · Gemini·Claude 각 {{ summary.events }}x40 전수 응답
+· 전문가 검토 초안 {{ summary.expert_review_progress_total }}/{{ summary.chatgpt_slots_total }}</p></section>
+<form method="get">
+<label for="plant">발전소</label><select id="plant" name="plant"><option value="">전체</option>{% for p in plants %}<option value="{{ p }}" {% if p == q_plant %}selected{% endif %}>{{ p }}</option>{% endfor %}</select>
+<label for="year">연도</label><select id="year" name="year"><option value="">전체</option>{% for y in years %}<option value="{{ y }}" {% if y == q_year %}selected{% endif %}>{{ y }}</option>{% endfor %}</select>
+<label for="status">ChatGPT 검토 상태</label><select id="status" name="status">
+<option value="" {% if q_status == "" %}selected{% endif %}>전체</option>
+<option value="complete" {% if q_status == "complete" %}selected{% endif %}>개별검토 완료(잔여 0)</option>
+<option value="legacy_pending" {% if q_status == "legacy_pending" %}selected{% endif %}>잔여 속성 있음</option>
+</select>
+<button type="submit">검색</button>
+</form>
+<table><thead><tr><th>사건</th><th>사건명</th><th>발생일</th><th>발전소/호기</th><th>PDF 확보</th>
+<th>ChatGPT 개별검토</th><th>ChatGPT 잔여(미확정)</th><th>Gemini</th><th>Claude</th><th>전문가 검토 진행</th></tr></thead><tbody>
+{% for e in events %}<tr>
+<td><a href="{% url 'review_ui_event_detail' e.queue_id %}">{{ e.queue_id }}</a></td>
+<td>{{ e.title }}</td>
+<td>{{ e.event_date|default:"—" }}</td>
+<td>{{ e.plant_site|default:"—" }} {{ e.plant_unit|default:"" }}</td>
+<td>{% if e.pdf_available %}확보{% else %}미확보{% endif %}</td>
+<td>{{ e.chatgpt_reviewed }}/{{ e.chatgpt_total }}</td>
+<td>{% if e.chatgpt_legacy_pending > 0 %}<strong>{{ e.chatgpt_legacy_pending }}</strong> (UNDETERMINED){% else %}0{% endif %}</td>
+<td>{{ e.gemini_reviewed }}/40</td>
+<td>{{ e.claude_reviewed }}/40</td>
+<td>{{ e.expert_review_progress }}/40</td>
+</tr>{% endfor %}
+</tbody></table>
+<p>ChatGPT 잔여(UNDETERMINED) 속성은 "미선정"이 아니라 아직 개별 재검토되지 않은 상태이며, 자동으로 A/N 등으로 간주하지 않습니다.</p>
+</main></body></html>

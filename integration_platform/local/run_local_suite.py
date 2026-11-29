@@ -36,6 +36,9 @@ SUITES = (
     ('C06-R1','tests/test_core_review.py',(),(),5),
     ('C09-F4','local/test_full_restore.py',(),('jsonschema',),1),
     ('C06-WEB','local/test_django_core.py',(),('django',),6),
+    ('REVIEW-UI-PDF-SEC','review_ui/test_pdf_security.py',(),(),9),
+    ('REVIEW-UI-DRAFT','review_ui/test_draft_store.py',(),(),9),
+    ('REVIEW-UI-WEB','review_ui/test_review_ui.py',(),('django','yaml'),19),
 )
 
 
