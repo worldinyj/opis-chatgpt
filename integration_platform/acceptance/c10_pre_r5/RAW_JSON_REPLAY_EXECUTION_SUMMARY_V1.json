@@ -1,0 +1,93 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R5-E2B",
+  "status": "RAW_REPLAY_ACTUALLY_EXECUTED_COUNTS_MATCH_GEMINI_EXCEPTION_COUNT_REVISION_FLAGGED_NO_GO",
+  "date": "2026-11-29",
+  "scope": "ACTUAL_EXECUTION_OF_PINNED_RAW_JSON_REPLAY_PLUS_EXCEPTION_COUNT_RECONCILIATION",
+  "prior_blocker_status": {
+    "recorded_in": "integration_platform/acceptance/c10_pre_r5/RAW_JSON_REPLAY_READINESS_SUMMARY_V1.json",
+    "recorded_blocker": "Local execution environment cannot resolve github.com (git ls-remote failed).",
+    "finding_this_session": "Not reproduced. git cat-file/rev-parse resolve all pinned refs and blobs locally (they are commits already in this repository's own history, not an external remote), and outbound HTTPS to github.com/api.github.com returned 200. The blocker was environment-specific to the prior session, not a property of the manifest or runner.",
+    "resolution": "Executed the full 114-case raw replay for real in this session."
+  },
+  "pins": [
+    {"path": "integration_platform/acceptance/c10_pre_r5/RAW_JSON_REPLAY_MANIFEST_V1.json", "blob": "971bf5229f775d73b02d62a8f568b1830b8f1f70"},
+    {"path": "integration_platform/tools/r5_raw_replay.py", "blob": "12e6eb65c74a8b088be0a92dee97348a63b1a188"},
+    {"path": "integration_platform/tools/r5_raw_replay_exception_audit.py", "blob": "eda5a03d5d50eb0dc3f0abbdc54fe0a19cae8aa7"},
+    {"path": "integration_platform/tools/test_r5_raw_replay.py", "blob": "a4a9732289df2d5c1c2f3af3a132e62fa283b586"},
+    {"path": "integration_platform/tools/test_r5_raw_replay_exception_audit.py", "blob": "48eacae02196d8eb1f35f8861186beea0cded8a0"}
+  ],
+  "command_used": "python3 integration_platform/tools/r5_raw_replay.py . integration_platform/acceptance/c10_pre_r5/RAW_JSON_REPLAY_MANIFEST_V1.json",
+  "execution_result": {
+    "full_record_path": "integration_platform/acceptance/c10_pre_r5/RAW_JSON_REPLAY_EXECUTION_RECORDS_V1.json",
+    "status": "REPLAY_EXECUTED_COUNTS_MATCH",
+    "cases_executed": 114,
+    "cases_by_model": {"CHATGPT": 38, "GEMINI": 38, "CLAUDE": 38},
+    "total_references": 4635,
+    "total_claude_locator_overlays": 124,
+    "matches_manifest_expected_counts": true,
+    "approved": false,
+    "eligible": false,
+    "can_ship": false,
+    "actual_data_import": false
+  },
+  "test_results": {
+    "command": "cd integration_platform/tools && python3 -m pytest test_r5_raw_replay.py test_r5_raw_replay_exception_audit.py test_r5_reference_adapter.py test_r5_page_resolver.py -v",
+    "new_raw_replay_tests_passed": 9,
+    "new_reconciliation_tests_passed": 5,
+    "preexisting_adapter_resolver_tests_passed": 28,
+    "total_passed": 42,
+    "failed": 0,
+    "full_corpus_execution_covered_by_automated_test": true,
+    "execution_log": "integration_platform/acceptance/c10_pre_r5/C10_PRE_R5_E2B_EXECUTION_LOG.txt"
+  },
+  "exception_count_reconciliation": {
+    "method": "Recomputed per-model, per-queue reference status (ALL_UNIQUE_CANDIDATES vs MANUAL_REVIEW_REQUIRED vs NO_PRINTED_PAGE_DECLARED) by running r5_page_resolver/r5_reference_adapter against the actual pinned raw JSON (not synthetic fixtures), then compared against C10-PRE-R5-D's CROSS_MODEL_PAGE_CONSISTENCY_SUMMARY_V1.json exception_queues, which were produced by a separate, non-reexecutable hand/LLM-authored crosscheck process (CHATGPT_PAGE_CROSSCHECK_*/GEMINI_PAGE_CROSSCHECK_* shards), not by running the resolver module.",
+    "tool": "integration_platform/tools/r5_raw_replay_exception_audit.py",
+    "chatgpt": {"prior_r5d_exceptions": 80, "actual_exceptions": 80, "match": true},
+    "gemini": {"prior_r5d_exceptions": 351, "actual_exceptions": 227, "match": false, "delta": -124},
+    "claude": {"prior_r5d_scope": "not covered by R5-D (R5-D crosschecked only 76 CHATGPT+GEMINI cases, excluding CLAUDE)", "actual_exceptions": 124, "note": "Exactly equal to expected_claude_overlays (124); this equality is structural (every CLAUDE non-unique reference already has a locator overlay by construction from phase C2), not a resolution of the GEMINI discrepancy."},
+    "total_coincidence": "80 + 227 + 124 = 431, numerically identical to R5-D's original 431 total, but with a materially different composition (227 GEMINI instead of 351). Treat this equality as coincidental, not as evidence the original 431 breakdown was correct.",
+    "mismatched_gemini_queues": 8,
+    "mismatched_queue_ids": ["ROOT-001", "ROOT-004", "ROOT-005", "ROOT-011", "ROOT-012", "ROOT-021", "ROOT-022", "ROOT-025"],
+    "spot_check_evidence": [
+      {
+        "queue_id": "ROOT-001",
+        "model": "GEMINI",
+        "r5d_claim": "21 of 75 refs flagged NUMERIC_CANDIDATE_CONFLICT",
+        "actual_finding": "0 of 75 refs require manual review; build_index() for this event's pinned neutral census (base+supplement) has zero printed-page labels mapped to more than one physical page, so no structural basis for any numeric-candidate conflict exists in the final pinned index.",
+        "verification": "Hand-inspected r5_page_resolver.build_index output directly, independent of resolve_reference, to rule out an adapter bug."
+      },
+      {
+        "queue_id": "ROOT-004",
+        "model": "GEMINI",
+        "r5d_claim": "all 49 of 49 refs flagged PHYSICAL_PAGE_NOT_DECLARED",
+        "actual_finding": "0 of 49 refs have a null/empty printed_pages value in the actual pinned review JSON; 46 resolve to ALL_UNIQUE_CANDIDATES and only 3 require manual review.",
+        "verification": "Read the raw Gemini review.json for ROOT-004 directly and confirmed every source_ref carries a non-empty printed_pages list."
+      }
+    ],
+    "consistency_with_prior_phase": "C10-PRE-R5-E1's own CROSS_MODEL_EXCEPTION_TRIAGE_AND_ADAPTER_SUMMARY_V1.json had already structurally flagged this gap before this session: it recorded 'EXTRA_SUMMARY_PAGE_EXPLAINS_NUMERIC_DIFFERENCE': 78 (explaining 78 of the 81 raw numeric conflicts as a census artifact) and routed all 49 PHYSICAL_PAGE_NOT_DECLARED refs to 'GENERATE_NUMERIC_CANDIDATES_AND_SECTION_REVIEW' rather than treating them as dead ends. This session's actual code execution empirically confirms that explanation: 124 of the 351 originally-flagged GEMINI exceptions (78 numeric-conflict + 46 of the 49 not-declared) resolve cleanly under the final pinned census, leaving 227 genuine structural exceptions plus the known 4 residual manual routes already on record.",
+    "conclusion": "This is not evidence that C10-PRE-R5-D or R5-E1 fabricated data; R5-E1 had already predicted most of this reduction via route classification. What this session adds is the first deterministic, unit-tested, Git-blob-hash-verified execution against the actual raw JSON that empirically reproduces that prediction. The GEMINI exception count of 351 should be treated as superseded by 227 for any downstream work, pending expert confirmation."
+  },
+  "scope_boundaries": {
+    "structural_vs_semantic": "Everything in this summary is a STRUCTURAL check: Git object identity, JSON shape (40-attribute set, 38-event coverage), and page-label resolvability against the neutral census. No claim is made about whether any citation is semantically correct (i.e., whether the cited page actually supports the fact/attribute). Semantic adjudication remains entirely for expert review.",
+    "no_originals_modified": "No file under chatgpt/, gemini/, claude/, or cases/ was modified. All reads were via 'git cat-file blob' with byte-level SHA verification against the pins; nothing was rewritten.",
+    "no_prior_summary_overwritten": "CROSS_MODEL_PAGE_CONSISTENCY_SUMMARY_V1.json and CROSS_MODEL_EXCEPTION_TRIAGE_AND_ADAPTER_SUMMARY_V1.json are unchanged. This phase adds new, separately-named artifacts; it does not retroactively edit the historical record.",
+    "no_approval_change": "approved/eligible/can_ship/actual_data_import remain false throughout. No main-branch merge. No DB write.",
+    "track_isolation": "Only integration_platform/ and this branch were touched; Track A and Track B work areas were not read or modified."
+  },
+  "limitations": [
+    "Runner verifies Git object bytes, 40-attribute/38-event coverage, and resolver status/overlay counts; it does not perform fresh PDF rendering or bind results to analysis-time PDF pagination.",
+    "The GEMINI reconciliation finding is structural (resolver-vs-neutral-census), not a semantic adjudication of which of the 227 (or 351) is the 'correct' exception count for review routing purposes -- that determination belongs to the domain experts who will consume the C10-PRE-R4 P1/P2/P3 review packets.",
+    "No independent QA, no actual database import, no main merge, no change to HOLD/approval status."
+  ],
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false,
+  "main_merge": false,
+  "requires_expert_review": [
+    "Confirm whether the GEMINI exception count should be revised from 351 to 227 in downstream review-routing artifacts (C10-PRE-R4 P2/P3 packets, C10-PRE-R5-E1 route tables) before those are used for human review scheduling.",
+    "Decide whether the 8 GEMINI queues identified above (ROOT-001/004/005/011/012/021/022/025) need their review packets regenerated with the revised structural status."
+  ],
+  "next": "C10_PRE_R5_E2C_EXPERT_REVIEW_OF_REVISED_GEMINI_EXCEPTION_COUNT"
+}

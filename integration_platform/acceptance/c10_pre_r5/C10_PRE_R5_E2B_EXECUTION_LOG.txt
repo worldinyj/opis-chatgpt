@@ -1,0 +1,152 @@
+=== Command: cd integration_platform/tools && python3 -m pytest test_r5_raw_replay.py test_r5_raw_replay_exception_audit.py test_r5_reference_adapter.py test_r5_page_resolver.py -v ===
+============================= test session starts ==============================
+platform darwin -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- /Users/kevin/.pyenv/versions/3.12.10/bin/python3
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /Users/kevin/Documents/opis-chatgpt
+plugins: anyio-4.12.1, cov-7.1.0, hypothesis-6.151.4, Faker-40.36.0, langsmith-0.10.16, django-4.14.0
+collecting ... collected 42 items
+
+integration_platform/tools/test_r5_raw_replay.py::ReadPinnedSyntheticTests::test_reads_real_pinned_blob PASSED [  2%]
+integration_platform/tools/test_r5_raw_replay.py::ReadPinnedSyntheticTests::test_rejects_absolute_path PASSED [  4%]
+integration_platform/tools/test_r5_raw_replay.py::ReadPinnedSyntheticTests::test_rejects_non_hex_ref PASSED [  7%]
+integration_platform/tools/test_r5_raw_replay.py::ReadPinnedSyntheticTests::test_rejects_non_json_path PASSED [  9%]
+integration_platform/tools/test_r5_raw_replay.py::ReadPinnedSyntheticTests::test_rejects_path_traversal PASSED [ 11%]
+integration_platform/tools/test_r5_raw_replay.py::ReadPinnedSyntheticTests::test_rejects_wrong_blob PASSED [ 14%]
+integration_platform/tools/test_r5_raw_replay.py::ManifestCoverageTests::test_duplicate_key_manifest_rejected PASSED [ 16%]
+integration_platform/tools/test_r5_raw_replay.py::ManifestCoverageTests::test_incomplete_manifest_rejected PASSED [ 19%]
+integration_platform/tools/test_r5_raw_replay.py::FullCorpusExecutionTests::test_full_corpus_replay_executes_and_counts_match PASSED [ 21%]
+integration_platform/tools/test_r5_raw_replay_exception_audit.py::ReconciliationTests::test_all_mismatches_are_gemini PASSED [ 23%]
+integration_platform/tools/test_r5_raw_replay_exception_audit.py::ReconciliationTests::test_chatgpt_matches_prior_exactly PASSED [ 26%]
+integration_platform/tools/test_r5_raw_replay_exception_audit.py::ReconciliationTests::test_gemini_diverges_from_prior PASSED [ 28%]
+integration_platform/tools/test_r5_raw_replay_exception_audit.py::ReconciliationTests::test_mismatch_count PASSED [ 30%]
+integration_platform/tools/test_r5_raw_replay_exception_audit.py::ReconciliationTests::test_totals_coincide_despite_different_composition PASSED [ 33%]
+integration_platform/tools/test_r5_reference_adapter.py::AdapterTests::test_chat_adapter PASSED [ 35%]
+integration_platform/tools/test_r5_reference_adapter.py::AdapterTests::test_decision_rejected PASSED [ 38%]
+integration_platform/tools/test_r5_reference_adapter.py::AdapterTests::test_duplicate_attribute PASSED [ 40%]
+integration_platform/tools/test_r5_reference_adapter.py::AdapterTests::test_duplicate_overlay PASSED [ 42%]
+integration_platform/tools/test_r5_reference_adapter.py::AdapterTests::test_gemini_adapter PASSED [ 45%]
+integration_platform/tools/test_r5_reference_adapter.py::AdapterTests::test_out_of_range PASSED [ 47%]
+integration_platform/tools/test_r5_reference_adapter.py::AdapterTests::test_overlay_readonly PASSED [ 50%]
+integration_platform/tools/test_r5_reference_adapter.py::AdapterTests::test_unknown_model PASSED [ 52%]
+integration_platform/tools/test_r5_reference_adapter.py::AdapterTests::test_wrong_hash PASSED [ 54%]
+integration_platform/tools/test_r5_reference_adapter.py::AdapterTests::test_wrong_model PASSED [ 57%]
+integration_platform/tools/test_r5_reference_adapter.py::AdapterTests::test_wrong_original_pages PASSED [ 59%]
+integration_platform/tools/test_r5_reference_adapter.py::AdapterTests::test_wrong_section PASSED [ 61%]
+integration_platform/tools/test_r5_page_resolver.py::ResolverTests::test_above_max PASSED [ 64%]
+integration_platform/tools/test_r5_page_resolver.py::ResolverTests::test_duplicate PASSED [ 66%]
+integration_platform/tools/test_r5_page_resolver.py::ResolverTests::test_form_scope PASSED [ 69%]
+integration_platform/tools/test_r5_page_resolver.py::ResolverTests::test_identity_mismatch PASSED [ 71%]
+integration_platform/tools/test_r5_page_resolver.py::ResolverTests::test_invalid_boolean PASSED [ 73%]
+integration_platform/tools/test_r5_page_resolver.py::ResolverTests::test_invalid_object PASSED [ 76%]
+integration_platform/tools/test_r5_page_resolver.py::ResolverTests::test_missing_label PASSED [ 78%]
+integration_platform/tools/test_r5_page_resolver.py::ResolverTests::test_mixed_no_partial_proposal PASSED [ 80%]
+integration_platform/tools/test_r5_page_resolver.py::ResolverTests::test_no_labels PASSED [ 83%]
+integration_platform/tools/test_r5_page_resolver.py::ResolverTests::test_no_page PASSED [ 85%]
+integration_platform/tools/test_r5_page_resolver.py::ResolverTests::test_null_preserved PASSED [ 88%]
+integration_platform/tools/test_r5_page_resolver.py::ResolverTests::test_original_preserved_and_no_approval PASSED [ 90%]
+integration_platform/tools/test_r5_page_resolver.py::ResolverTests::test_overlay_collision PASSED [ 92%]
+integration_platform/tools/test_r5_page_resolver.py::ResolverTests::test_review_hash_mismatch PASSED [ 95%]
+integration_platform/tools/test_r5_page_resolver.py::ResolverTests::test_review_page_mismatch PASSED [ 97%]
+integration_platform/tools/test_r5_page_resolver.py::ResolverTests::test_unique PASSED [100%]
+
+============================= 42 passed in 19.30s ==============================
+
+=== Command: python3 integration_platform/tools/r5_raw_replay.py . integration_platform/acceptance/c10_pre_r5/RAW_JSON_REPLAY_MANIFEST_V1.json (summary; full 114-record output archived in RAW_JSON_REPLAY_EXECUTION_SUMMARY_V1.json) ===
+{
+  "status": "REPLAY_EXECUTED_COUNTS_MATCH",
+  "cases": 114,
+  "refs": 4635,
+  "overlays": 124,
+  "approved": false,
+  "eligible": false,
+  "can_ship": false,
+  "actual_data_import": false
+}
+
+=== Command: python3 integration_platform/tools/r5_raw_replay.py . integration_platform/acceptance/c10_pre_r5/RAW_JSON_REPLAY_MANIFEST_V1.json (summary; per-case 'records' array archived in RAW_JSON_REPLAY_EXECUTION_SUMMARY_V1.json) ===
+{
+  "status": "REPLAY_EXECUTED_COUNTS_MATCH",
+  "cases": 114,
+  "refs": 4635,
+  "overlays": 124,
+  "approved": false,
+  "eligible": false,
+  "can_ship": false,
+  "actual_data_import": false
+}
+
+=== Command: python3 integration_platform/tools/r5_raw_replay_exception_audit.py . integration_platform/acceptance/c10_pre_r5/RAW_JSON_REPLAY_MANIFEST_V1.json ===
+{
+  "actual_exceptions_by_model": {
+    "CHATGPT": 80,
+    "GEMINI": 227,
+    "CLAUDE": 124
+  },
+  "prior_exceptions_by_model": {
+    "CHATGPT": 80,
+    "GEMINI": 351
+  },
+  "actual_total": 431,
+  "prior_total": 431,
+  "mismatched_queue_count": 8,
+  "mismatches": [
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-001",
+      "prior_exceptions": 21,
+      "actual_exceptions": 0,
+      "total_refs": 75
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-004",
+      "prior_exceptions": 49,
+      "actual_exceptions": 3,
+      "total_refs": 49
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-005",
+      "prior_exceptions": 30,
+      "actual_exceptions": 21,
+      "total_refs": 62
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-011",
+      "prior_exceptions": 1,
+      "actual_exceptions": 0,
+      "total_refs": 53
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-012",
+      "prior_exceptions": 23,
+      "actual_exceptions": 22,
+      "total_refs": 81
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-021",
+      "prior_exceptions": 22,
+      "actual_exceptions": 0,
+      "total_refs": 58
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-022",
+      "prior_exceptions": 10,
+      "actual_exceptions": 0,
+      "total_refs": 57
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-025",
+      "prior_exceptions": 14,
+      "actual_exceptions": 0,
+      "total_refs": 48
+    }
+  ],
+  "note": "CLAUDE is excluded from this comparison: C10-PRE-R5-D only crosschecked CHATGPT and GEMINI (76 of 114 cases); CLAUDE exceptions are tracked separately as locator overlays."
+}
