@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R4-E",
+  "model": "CHATGPT",
+  "scope": "P3_BASELINE_STRUCTURE_ONLY",
+  "source_ref": "859512721debe4f5441accec97c8aa64f030c1fd",
+  "grid_ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e",
+  "grid_blob": "f5174189f9f76b044b92a1b23318cd8ffac9ef34",
+  "worklist_blob": "6507dd3861ee835e9bdca9effd33b8fd806b2dfe",
+  "start": 32,
+  "end": 33,
+  "records": [
+    {
+      "queue_id": "ROOT-038",
+      "event_id": "250919W2",
+      "packet": {
+        "path": "cases/2025/250919W2/review_package/EXPERT_REVIEW_PACKET_V1.json",
+        "blob": "92dd2520710131b9ab5a1bdfcad2b4add809cc19",
+        "match": true
+      },
+      "normalized": {
+        "path": "cases/2025/250919W2/review_package/ATTRIBUTE_ROLES_V1.json",
+        "blob": "c6aecfc7d238c2504a2e62f8d9ada4dfcf4ada90",
+        "match": true
+      },
+      "key_match": true,
+      "source_hash_match": true,
+      "grid_rows": 40,
+      "normalized_rows": 40,
+      "unique_codes": 40,
+      "role_names": {
+        "ADDITIONAL_REVIEW_PENDING": 12,
+        "EDUCATION_ONLY": 1,
+        "INDIRECT_REVIEW_CANDIDATE": 3,
+        "DIRECT_REVIEW_CANDIDATE": 8,
+        "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY": 16
+      },
+      "role_crosswalk": {
+        "ADDITIONAL_REVIEW_PENDING:A": 12,
+        "EDUCATION_ONLY:H": 1,
+        "INDIRECT_REVIEW_CANDIDATE:I": 3,
+        "DIRECT_REVIEW_CANDIDATE:D": 8,
+        "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY:N": 16
+      },
+      "mismatches": [],
+      "refs": 20,
+      "rationale_count": 12,
+      "physical_refs": 20,
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    }
+  ],
+  "limitations": [
+    "Normalized evidence classification and role names compared to baseline; no semantic verification, raw artifact rehash or independent decision."
+  ],
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false
+}
