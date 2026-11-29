@@ -38,9 +38,12 @@ def run(repo, manifest):
     chatgpt_unknown = [r for r in chatgpt_rows if r['raw_role'] not in CHATGPT_ROLE_VOCABULARY]
     chatgpt_role_counts = Counter(r['raw_role'] for r in chatgpt_rows)
     chatgpt_translated = Counter()
+    chatgpt_individually_reviewed_count = 0
     for r in chatgpt_rows:
         if r['raw_role'] in CHATGPT_ROLE_VOCABULARY:
-            chatgpt_translated[translate_chatgpt_role(r['raw_role'])] += 1
+            letter, individually_reviewed, _basis = translate_chatgpt_role(r['raw_role'])
+            chatgpt_translated[letter if letter is not None else 'UNDETERMINED_LEGACY_RESIDUAL'] += 1
+            chatgpt_individually_reviewed_count += int(individually_reviewed)
 
     gc_mismatches = []
     gc_unknown_role = []
@@ -65,10 +68,14 @@ def run(repo, manifest):
         gemini_claude_role_counts={f'{m}:{r}': c for (m, r), c in gemini_claude_role_counts.items()},
         gemini_claude_fully_native=(len(gc_unknown_role) == 0 and len(gc_mismatches) == 0),
         chatgpt_fully_translatable_under_draft_mapping=(len(chatgpt_unknown) == 0),
+        chatgpt_individually_reviewed_count=chatgpt_individually_reviewed_count,
+        chatgpt_legacy_residual_count=len(chatgpt_rows) - chatgpt_individually_reviewed_count,
         conclusion=('GEMINI and CLAUDE role values already satisfy c04_consensus.py\'s vote '
-                    'vocabulary natively across all real data checked; only CHATGPT needs a '
-                    'translation layer, and every real CHATGPT role value falls inside the '
-                    'draft mapping -- no unmapped category was found.'),
+                    'vocabulary natively across all real data checked. Every real CHATGPT role '
+                    'value falls inside the known six-category vocabulary (no unknown category), '
+                    'but only chatgpt_individually_reviewed_count of them were actually '
+                    'individually re-adjudicated per docs/ATTRIBUTE_ROLE_NORMALIZATION_V1.md -- '
+                    'the rest are a legacy residual bucket, not a vote, per Track C-1 (E2F).'),
     )
 
 

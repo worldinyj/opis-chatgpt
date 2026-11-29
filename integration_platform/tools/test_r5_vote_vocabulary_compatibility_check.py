@@ -36,6 +36,17 @@ class CompatibilityCheckTests(unittest.TestCase):
     def test_translated_vote_counts_sum_to_1520(self):
         self.assertEqual(sum(self.result['chatgpt_draft_translated_vote_counts'].values()), 1520)
 
+    def test_individually_reviewed_vs_legacy_residual_split(self):
+        """Per docs/ATTRIBUTE_ROLE_NORMALIZATION_V1.md, only 297 of 1,520
+        ChatGPT entries (the four CORE_AUTHOR_REVIEW categories) are
+        actual individual re-adjudications; the rest (1,223) are an
+        explicitly-documented legacy residual bucket, not a vote."""
+        self.assertEqual(self.result['chatgpt_individually_reviewed_count'], 297)
+        self.assertEqual(self.result['chatgpt_legacy_residual_count'], 1223)
+
+    def test_undetermined_bucket_present_in_translated_counts(self):
+        self.assertEqual(self.result['chatgpt_draft_translated_vote_counts'].get('UNDETERMINED_LEGACY_RESIDUAL'), 1223)
+
 
 if __name__ == '__main__':
     unittest.main()

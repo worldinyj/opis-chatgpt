@@ -2,8 +2,8 @@
   "track": "C",
   "branch": "develop/integration-platform",
   "source_ref": "fa145c17aff92e3ccf21ded05d0e85f545b0ab22",
-  "phase": "C10-PRE-R5-E2E_PHASE2_DATA_STRUCTURE_GAP_ANALYSIS_COMPLETE",
-  "status": "VOTE_VOCABULARY_GAP_FOUND_DRAFT_MAPPING_PROPOSED_NOT_ADOPTED_NO_GO",
+  "phase": "C10-PRE-R5-E2F_TRACKC1_CHATGPT_MAPPING_REVIEW_COMPLETE",
+  "status": "CONDITIONAL_MAPPING_PROPOSED_SENSITIVITY_ANALYZED_NOT_ADOPTED_NO_GO",
   "execution_status_history": {
     "note": "E2A and E2B describe two different things and must not be conflated: E2A is a RUNNER-READINESS record from a prior session that could not actually execute; E2B is THIS session's actual execution. Do not read e2a_raw_actual_cases_executed as having been true when e2a was written -- it was corrected in-place during E2B only because it is a count-of-fact field, not a historical narrative field; the narrative distinction lives here.",
     "C10_PRE_R5_E2A": {
@@ -74,7 +74,8 @@
     "C10_PRE_R5_E2C_GEMINI_EXCEPTION_REFERENCE_LEVEL_RECONCILIATION_AND_8_QUEUE_OVERLAY",
     "C10_PRE_R5_E2D_PDF_PAGES_SELF_CONSISTENCY_DUAL_VERIFICATION_LAYER",
     "C10_PRE_R5_E2D_R1_MATCH_QUALITY_INDICATORS",
-    "C10_PRE_R5_E2E_PHASE2_DATA_STRUCTURE_GAP_ANALYSIS_AND_VOTE_VOCABULARY_CHECK"
+    "C10_PRE_R5_E2E_PHASE2_DATA_STRUCTURE_GAP_ANALYSIS_AND_VOTE_VOCABULARY_CHECK",
+    "C10_PRE_R5_E2F_TRACKC1_CHATGPT_MAPPING_STANDARDIZATION_REVIEW"
   ],
   "next": "C10_PRE_R5_E2F_PHASE3_EXPERT_REVIEW_OF_VOTE_VOCABULARY_MAPPING_THEN_PHASE4_5_GAP_ANALYSIS",
   "actual_data_import": false,
@@ -590,5 +591,40 @@
   "c10_pre_r5_e2e_approved": false,
   "c10_pre_r5_e2e_can_ship": false,
   "c10_pre_r5_e2e_actual_data_import": false,
-  "c10_pre_r5_e2e_main_merge": false
+  "c10_pre_r5_e2e_main_merge": false,
+  "c10_pre_r5_e2f_trackc1_title": "ChatGPT role to D/I/A/H/P/N mapping standardization review",
+  "c10_pre_r5_e2f_trackc1_authoritative_sources": ["prompts/independent_ai_review_v1.0.md (lines 27-32, common D/I/A/H/P/N definitions)", "docs/ATTRIBUTE_ROLE_NORMALIZATION_V1.md (Phase 3-C, ChatGPT-specific role normalization)", "standards/attribute_roles_v1.schema.json"],
+  "c10_pre_r5_e2f_trackc1_correction_to_e2e_draft": "EDUCATION_ONLY was previously guessed as ->P in E2E; ATTRIBUTE_ROLE_NORMALIZATION_V1.md explicitly labels it 'H 교육가설' (H, education hypothesis). Corrected to EDUCATION_ONLY->H.",
+  "c10_pre_r5_e2f_trackc1_core_author_review_mapping": {"DIRECT_REVIEW_CANDIDATE": "D", "INDIRECT_REVIEW_CANDIDATE": "I", "EDUCATION_ONLY": "H", "POSITIVE_LEARNING": "P"},
+  "c10_pre_r5_e2f_trackc1_core_author_review_count": 297,
+  "c10_pre_r5_e2f_trackc1_legacy_residual_categories": ["ADDITIONAL_REVIEW_PENDING", "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY"],
+  "c10_pre_r5_e2f_trackc1_legacy_residual_count": 1223,
+  "c10_pre_r5_e2f_trackc1_legacy_residual_basis": "docs/ATTRIBUTE_ROLE_NORMALIZATION_V1.md states verbatim these two roles are NOT individual evidence re-adjudications; 100% correlated with review_scope=LEGACY_ONLY_NOT_INDIVIDUALLY_REVIEWED across all 1,223 real entries, zero exceptions.",
+  "c10_pre_r5_e2f_trackc1_mapping_status": "CONDITIONAL_PROPOSAL_NOT_ADOPTED",
+  "c10_pre_r5_e2f_trackc1_full_simulation_tool": "integration_platform/tools/r5_chatgpt_mapping_simulation.py",
+  "c10_pre_r5_e2f_trackc1_full_simulation_artifact": "integration_platform/acceptance/c10_pre_r5/CHATGPT_MAPPING_SIMULATION_V1.json",
+  "c10_pre_r5_e2f_trackc1_total_keys_simulated": 1520,
+  "c10_pre_r5_e2f_trackc1_sensitivity_recommended_distribution": {"INTERNAL_CONSENSUS_SELECTED": 191, "PENDING_INPUT": 1223, "EXPERT_REVIEW_REQUIRED": 106},
+  "c10_pre_r5_e2f_trackc1_sensitivity_naive_distribution": {"INTERNAL_CONSENSUS_SELECTED": 191, "EXPERT_REVIEW_REQUIRED": 1329},
+  "c10_pre_r5_e2f_trackc1_sensitivity_keys_changed": 1223,
+  "c10_pre_r5_e2f_trackc1_sensitivity_finding": "Forcing the 1,223 legacy-residual entries into A/N votes (instead of treating them as not-yet-individually-reviewed) flips all 1,223 from PENDING_INPUT to EXPERT_REVIEW_REQUIRED -- a 12.5x inflation of the apparent expert-review backlog (106 -> 1,329) from a mapping choice alone, with zero underlying data change. This is why the mapping must not be adopted unilaterally.",
+  "c10_pre_r5_e2f_trackc1_hold_insufficient_deferred_not_conflated": true,
+  "c10_pre_r5_e2f_trackc1_distinct_letter_result_pairs": [["A", "판단보류"], ["D", "선정"], ["H", "미선정"], ["I", "선정"], ["N", "미선정"], ["P", "미선정"]],
+  "c10_pre_r5_e2f_trackc1_traceability_preserved": true,
+  "c10_pre_r5_e2f_trackc1_csv_review_material": "integration_platform/acceptance/c10_pre_r5/CHATGPT_MAPPING_SIMULATION_1520.csv",
+  "c10_pre_r5_e2f_trackc1_md_report": "integration_platform/docs/C10_PRE_R5_E2F_TRACK_C1_CHATGPT_MAPPING_REVIEW_REPORT.md",
+  "c10_pre_r5_e2f_trackc1_mapping_connected_to_any_approval_or_import_path": false,
+  "c10_pre_r5_e2f_trackc1_new_unit_tests": 20,
+  "c10_pre_r5_e2f_trackc1_total_unit_tests_passed": 113,
+  "c10_pre_r5_e2f_trackc1_total_unit_tests_failed": 0,
+  "c10_pre_r5_e2f_trackc1_execution_log": "integration_platform/acceptance/c10_pre_r5/C10_PRE_R5_E2F_TRACK_C1_EXECUTION_LOG.txt",
+  "c10_pre_r5_e2f_trackc1_requires_expert_review": [
+    "Confirm or revise the core-author-review mapping (D/I/H/P), corrected in this phase from E2E's earlier guess.",
+    "Decide the treatment policy for the 1,223 legacy-residual entries: exclude from vote (recommended, treated as not-yet-reviewed) vs force into A/N (not recommended; shown to massively distort expert-review backlog counts) vs some third policy this session did not consider.",
+    "Decide whether the 1,223 legacy-residual ChatGPT attributes should instead be routed to actual individual re-review before any cross-model consensus is computed for them."
+  ],
+  "c10_pre_r5_e2f_trackc1_approved": false,
+  "c10_pre_r5_e2f_trackc1_can_ship": false,
+  "c10_pre_r5_e2f_trackc1_actual_data_import": false,
+  "c10_pre_r5_e2f_trackc1_main_merge": false
 }
