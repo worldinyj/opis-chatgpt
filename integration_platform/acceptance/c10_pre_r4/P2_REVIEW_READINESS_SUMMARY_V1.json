@@ -1,0 +1,100 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R4-D",
+  "date": "2026-11-29",
+  "status": "P2_EVIDENCE_PACKETS_READY_NO_DECISIONS_NO_GO",
+  "scope": "ADMINISTRATIVE_SUMMARY_NOT_BLIND_REVIEW_INPUT",
+  "source_ref": "a6bcc01f1289d33cc7f4ff9b3d98314c62b39ad1",
+  "artifacts": [
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/GEMINI_P2_DERIVED_CSV_AUDIT_V1.json",
+      "blob": "af3e3c363ebbd9bf7510302ea70cdccd40332a95"
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/GEMINI_ROOT004_P2_EVIDENCE_V1.json",
+      "blob": "058c4dd7a80abd254709582b9d81219eb4a13480"
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/CLAUDE_P2_EVIDENCE_0_16_V1.json",
+      "blob": "4be0991273cdf7c6e38ca4e8ed5a0aa165774966"
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/CLAUDE_P2_EVIDENCE_16_32_V1.json",
+      "blob": "282737ef326985187b5cc070a78c56ed2f9d3449"
+    }
+  ],
+  "counts": {
+    "p2": 38,
+    "gemini": 6,
+    "claude": 32,
+    "derived_csv_hash_matches": 5,
+    "derived_rows_compared": 200,
+    "claude_attributes": 1280,
+    "claude_missing_original_hash": 32,
+    "claude_missing_original_page_count": 32,
+    "claude_physical_nonempty_refs": 0,
+    "authorized_decisions": 0,
+    "eligible": 0
+  },
+  "claude_reference_totals": {
+    "facts": 294,
+    "fact_refs": 631,
+    "attribute_refs": 1273,
+    "fact_printed_refs": 629,
+    "attribute_printed_refs": 1273,
+    "disclosure_flag_false": 32
+  },
+  "checks": [
+    {
+      "name": "P2 coverage exact",
+      "pass": true
+    },
+    {
+      "name": "Gemini 5 derived hashes match",
+      "pass": true
+    },
+    {
+      "name": "Gemini 200 rows parity",
+      "pass": true
+    },
+    {
+      "name": "Gemini candidates inactive",
+      "pass": true
+    },
+    {
+      "name": "ROOT004 DM3 gaps",
+      "pass": true
+    },
+    {
+      "name": "Claude 32 historical hashes absent",
+      "pass": true
+    },
+    {
+      "name": "Claude 32 original page counts absent",
+      "pass": true
+    },
+    {
+      "name": "Claude 1280 attributes",
+      "pass": true
+    },
+    {
+      "name": "Claude physical page refs empty",
+      "pass": true
+    },
+    {
+      "name": "No approvals",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "ROOT-017 is P1, not in these five P2 derived CSV audits.",
+    "Gemini row parity checks do not establish semantic source evidence or authorization; ROOT-004 B05 is pinned prior reinspection, not a fresh PDF render.",
+    "Claude metadata reopened; historical input logs, original binary binding, exposure adjudication, physical page mapping and semantic evidence review remain pending.",
+    "No actual import, new model run, runtime regression or independent reviewer approval."
+  ],
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false,
+  "main_merge": false,
+  "next": "C10_PRE_R4_E_P3_EVIDENCE_PREPARATION"
+}
