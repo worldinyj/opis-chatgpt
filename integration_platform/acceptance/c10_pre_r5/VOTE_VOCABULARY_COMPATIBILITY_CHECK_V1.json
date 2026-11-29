@@ -1,0 +1,40 @@
+{
+  "total_attribute_entries": 4560,
+  "chatgpt_entries": 1520,
+  "gemini_claude_entries": 3040,
+  "chatgpt_unknown_role_count": 0,
+  "chatgpt_role_counts": {
+    "INDIRECT_REVIEW_CANDIDATE": 80,
+    "ADDITIONAL_REVIEW_PENDING": 717,
+    "DIRECT_REVIEW_CANDIDATE": 173,
+    "INSUFFICIENT_OR_LOW_RELEVANCE_LEGACY": 506,
+    "EDUCATION_ONLY": 40,
+    "POSITIVE_LEARNING": 4
+  },
+  "chatgpt_draft_translated_vote_counts": {
+    "I": 80,
+    "A": 717,
+    "D": 173,
+    "N": 506,
+    "P": 44
+  },
+  "gemini_claude_unknown_role_count": 0,
+  "gemini_claude_native_vocabulary_mismatch_count": 0,
+  "gemini_claude_role_counts": {
+    "GEMINI:D": 443,
+    "GEMINI:I": 192,
+    "GEMINI:N": 765,
+    "GEMINI:H": 27,
+    "GEMINI:P": 33,
+    "GEMINI:A": 60,
+    "CLAUDE:I": 130,
+    "CLAUDE:A": 90,
+    "CLAUDE:N": 1038,
+    "CLAUDE:D": 159,
+    "CLAUDE:P": 74,
+    "CLAUDE:H": 29
+  },
+  "gemini_claude_fully_native": true,
+  "chatgpt_fully_translatable_under_draft_mapping": true,
+  "conclusion": "GEMINI and CLAUDE role values already satisfy c04_consensus.py's vote vocabulary natively across all real data checked; only CHATGPT needs a translation layer, and every real CHATGPT role value falls inside the draft mapping -- no unmapped category was found."
+}
