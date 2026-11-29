@@ -1,0 +1,1041 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R4-D",
+  "model": "CLAUDE",
+  "scope": "RESTRICTED_MODEL_ISOLATED_P2_METADATA_EVIDENCE_NOT_BLIND_RERUN_INPUT",
+  "worklist_blob": "9421c281fc27dc2892cde0e4d529343ce0bbb7bf",
+  "census_blob": "90a76383e5270c6ac09e55eadae6a91c964c9267",
+  "source_ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e",
+  "start": 16,
+  "end": 32,
+  "method": "Reopen pinned submission review.json; preserve source, independence and limitations; count reference page fields, not semantic inspection. No fresh original run logs or independent QA.",
+  "records": [
+    {
+      "queue_id": "ROOT-019",
+      "event_id": "141001Y12",
+      "revision": "v1",
+      "review_pin": {
+        "path": "claude/cases/2014/141001Y12/v1/review.json",
+        "blob": "f06a49a7ee7ad43bfaf1d34bb543e140eb196382",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "neutral_pdf": {
+        "size_bytes": 184823,
+        "physical_pages": 10,
+        "sha256": "3845ad254c76c6b2d6d83ea4bf3731af175c8b177f40b3b903468b2ba59277c3"
+      },
+      "original_source": {
+        "filename": "2014-10-01_저전압 및 비상디젤발전기 기동 (발생일 _2014. 10.1).pdf",
+        "report_number": "2014-14",
+        "report_date": "2014-10-29",
+        "sha256": null,
+        "pdf_page_count": null,
+        "reading_scope": "Google Drive 커넥터의 PDF 텍스트 추출본 전체(표지, 사건 요약, 1~5장(전 쪽); 인쇄쪽 1~9 범위). 도해·회로도·사진·그래프 이미지 미확인, 비공개 구간 미복원.",
+        "verification": "PDF_READ_HASH_UNAVAILABLE"
+      },
+      "independence": {
+        "other_ai_outputs_seen": false,
+        "notes": "분석 입력은 공통 프롬프트 V1.0, 표준 JSON, 출력 스키마, 워크플로 문서, 중립 큐의 ROOT-019 항목, KINS 원본 보고서(Google Drive 텍스트 추출본)로 한정했다. 다른 AI의 사건 분석·취약속성·사실/교훈 원장·통합 Excel·등급평가위원회 자료·타 모델 폴더는 열람하지 않았다(Drive 검색 결과의 파일명만 확인). 참고: 세션 앞부분(다른 사건 ROOT-038)에서 교육용 영상 전사문 1건을 열람했으며 ROOT-019의 분석 근거로 사용하지 않았다."
+      },
+      "original_limitations": [
+        "원본 PDF 바이너리에 접근하지 못했다(Google Drive 직접 다운로드가 실행환경 프록시에서 차단됨). SHA-256을 계산하지 않았으며 source.sha256=null, verification=PDF_READ_HASH_UNAVAILABLE로 기록한다. 큐의 기대 SHA-256(3845ad25…77c3)은 비교 기준일 뿐 검증 완료로 간주하지 않는다.",
+        "Google Drive 파일 크기 184,823 bytes는 큐의 기대 크기와 일치하나(메타데이터 대조) 이것이 판본 동일성을 증명하지 않는다. Drive에는 같은 크기의 사본이 여러 개 있으며 사건 식별은 파일명이 아니라 표지 '2014-14호(141001Y12)'와 본문으로 했다. Drive 검색 결과에 보인 다른 사건 파일은 열람하지 않았다.",
+        "PDF 물리 페이지 수와 쪽 매핑을 확인하지 못했다. 추출 텍스트의 인쇄 쪽번호는 최대 9이고 큐 기대 물리 페이지는 10이다. PDF 텍스트 추출이 가능했고 큐의 SHA-256·페이지(10)와 일치했다. 표지에는 쪽번호가 없고 사건 요약은 인쇄쪽 1(‘- 1 -’)이다. 붙임은 없다. 쪽수 차이를 보정하지 않는다. 모든 source_refs의 pdf_pages는 빈 배열이고 통합 시 판본·물리쪽 확인이 필요하다.",
+        "인쇄 쪽번호는 추출 텍스트의 '- N -' 표기를 각 면의 끝 표지로 보고 정했다(물리 페이지 = 인쇄쪽 + 1(표지 1면)로 추정한다. 면 끝 ‘- N -’ 표기를 기준으로 했다). 면 경계는 추출 순서에 의존하므로 ±1쪽 오차 가능성이 있다. 면 경계에 ±1쪽 불확실성이 있다.",
+        "분석은 Google Drive 커넥터의 PDF 텍스트 추출본에 기반하며 수식·그림·표·설정값이 일부 깨지거나 비공개 처리되어 있다. 표지부터 붙임 끝까지 전체 텍스트를 읽었다. 차단기반 내부 단자대 배치와 회로도 등 그림은 텍스트로 확인하지 못했다. 이 보고서에는 별도 붙임이 없다.",
+        "원본의 비공개 처리 구간(특이사항 없음)은 복원하지 않았다.",
+        "보고서 내 표기 차이를 보정하지 않고 기록만 했다: 특이사항 없음",
+        "D/I 후보는 AI의 독립 의견이며 전문가 승인이 아니다. 원인 D/R/C 분류는 AI 교육용 재분류이다(KINS 공식 근본원인 코드 체계는 원본에서 확인되지 않음). 보고서는 공식 규제기관 평가나 현장 작업지침이 아니다.",
+        "미선정(H/P/N)은 해당 속성이 양호하다는 의미가 아니다. N은 현재 원본에서 근거가 확인되지 않았음을 뜻한다. 이 보고서는 작업분류, 절차서 정확성, 작업전회의 소통, 감독 인력과 같은 작업관리·조직 요인을 KINS가 직접 서술해 선정이 상대적으로 많다. 한편 단자대 식별표시 부재(인간-기계 연계)나 소외전력 공유 설계는 속성 선정 대상으로 보지 않았다. 기술적 중요 사건이라는 것과 선정 개수는 별개이다.",
+        "이 세션의 이전 사건(ROOT-038) 작업 초기에 사용자가 제공한 링크 1건이 원본 PDF가 아니라 해당 사건의 교육용 내레이션 영상이었고 그 전사문을 열람했다. ROOT-019와는 무관한 사건이며 ROOT-019 분석에는 사용하지 않았다. 독립성 판단은 사용자 결정이다."
+      ],
+      "metadata": {
+        "facts": 6,
+        "attributes": 40,
+        "fact_references": {
+          "references": 11,
+          "physical_nonempty": 0,
+          "printed_nonempty": 11,
+          "out_of_range_physical": 0
+        },
+        "attribute_references": {
+          "references": 16,
+          "physical_nonempty": 0,
+          "printed_nonempty": 16,
+          "out_of_range_physical": 0
+        }
+      },
+      "review_route": "RECOVER_HISTORICAL_BINDING_AND_ADJUDICATE_OTHER_CASE_EXPOSURE; IF_UNRESOLVED_CLEAN_RERUN",
+      "historical_binding_verified": false,
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-020",
+      "event_id": "140617W4",
+      "revision": "v1",
+      "review_pin": {
+        "path": "claude/cases/2014/140617W4/v1/review.json",
+        "blob": "4a4038146e5aa5ba5e1b5c531c6210fda4d8fef6",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "neutral_pdf": {
+        "size_bytes": 253914,
+        "physical_pages": 17,
+        "sha256": "f578b6d2433e71b59b1fc03ad0abb4548737ee1a050c3496f1d1a351f5f7777f"
+      },
+      "original_source": {
+        "filename": "2014-06-17_월성4호기_계획예방정비_중_가압기_증기배출밸브_배관_연결부_관통결하.pdf",
+        "report_number": "2014-8",
+        "report_date": "2014-07-11",
+        "sha256": null,
+        "pdf_page_count": null,
+        "reading_scope": "Google Drive 커넥터의 PDF 텍스트 추출본 전체(표지, 사건 및 조사 결과 요약, 1~5장(전 쪽); 인쇄쪽 1~16 범위). 도해·회로도·사진·그래프 이미지 미확인, 비공개 구간 미복원.",
+        "verification": "PDF_READ_HASH_UNAVAILABLE"
+      },
+      "independence": {
+        "other_ai_outputs_seen": false,
+        "notes": "분석 입력은 공통 프롬프트 V1.0, 표준 JSON, 출력 스키마, 워크플로 문서, 중립 큐의 ROOT-020 항목, KINS 원본 보고서(Google Drive 텍스트 추출본)로 한정했다. 다른 AI의 사건 분석·취약속성·사실/교훈 원장·통합 Excel·등급평가위원회 자료·타 모델 폴더는 열람하지 않았다(Drive 검색 결과의 파일명만 확인). 참고: 세션 앞부분(다른 사건 ROOT-038)에서 교육용 영상 전사문 1건을 열람했으며 ROOT-020의 분석 근거로 사용하지 않았다."
+      },
+      "original_limitations": [
+        "원본 PDF 바이너리에 접근하지 못했다(Google Drive 직접 다운로드가 실행환경 프록시에서 차단됨). SHA-256을 계산하지 않았으며 source.sha256=null, verification=PDF_READ_HASH_UNAVAILABLE로 기록한다. 큐의 기대 SHA-256(f578b6d2…777f)은 비교 기준일 뿐 검증 완료로 간주하지 않는다.",
+        "Google Drive 파일 크기 253,914 bytes는 큐의 기대 크기와 일치하나(메타데이터 대조) 이것이 판본 동일성을 증명하지 않는다. Drive에는 같은 크기의 사본이 여러 개 있으며 사건 식별은 파일명이 아니라 표지 '2014-8호(140617W4)'와 본문으로 했다. Drive 검색 결과에 보인 다른 사건 파일은 열람하지 않았다.",
+        "PDF 물리 페이지 수와 쪽 매핑을 확인하지 못했다. 추출 텍스트의 인쇄 쪽번호는 최대 16이고 큐 기대 물리 페이지는 17이다. PDF 텍스트 추출이 가능했고 큐의 SHA-256·페이지(17)와 일치했다. 표지에는 쪽번호가 없고 요약은 인쇄쪽 1이다. 붙임은 없다. 쪽수 차이를 보정하지 않는다. 모든 source_refs의 pdf_pages는 빈 배열이고 통합 시 판본·물리쪽 확인이 필요하다.",
+        "인쇄 쪽번호는 추출 텍스트의 '- N -' 표기를 각 면의 끝 표지로 보고 정했다(물리 페이지 = 인쇄쪽 + 1(표지 1면)로 추정한다. 면 끝 ‘- N -’ 표기를 기준으로 했다). 면 경계는 추출 순서에 의존하므로 ±1쪽 오차 가능성이 있다. 면 경계에 ±1쪽 불확실성이 있다.",
+        "분석은 Google Drive 커넥터의 PDF 텍스트 추출본에 기반하며 수식·그림·표·설정값이 일부 깨지거나 비공개 처리되어 있다. 표지부터 붙임 끝까지 전체 텍스트를 읽었다. 파단면 조직 사진, 배관 지지대 도면, 응력해석 결과 그림 등은 텍스트로 확인하지 못했다. 이 보고서에는 별도 붙임이 없다.",
+        "원본의 비공개 처리 구간(특이사항 없음)은 복원하지 않았다.",
+        "보고서 내 표기 차이를 보정하지 않고 기록만 했다: 특이사항 없음",
+        "D/I 후보는 AI의 독립 의견이며 전문가 승인이 아니다. 원인 D/R/C 분류는 AI 교육용 재분류이다(KINS 공식 근본원인 코드 체계는 원본에서 확인되지 않음). 보고서는 공식 규제기관 평가나 현장 작업지침이 아니다.",
+        "미선정(H/P/N)은 해당 속성이 양호하다는 의미가 아니다. N은 현재 원본에서 근거가 확인되지 않았음을 뜻한다. 이 보고서는 배관 지지대 시공불량과 부식피로라는 설비·시공 요인이 중심이고, 조직 요인은 2011년 원인분석 미흡과 검사 주기 부적절을 KINS가 재발원인으로 직접 확인한 부분이 중심이라 선정이 적다. 지지대 시공불량은 건설 당시 요인으로 속성 선정 대상으로 보지 않았다. 기술적 중요 사건이라는 것과 선정 개수는 별개이다.",
+        "이 세션의 이전 사건(ROOT-038) 작업 초기에 사용자가 제공한 링크 1건이 원본 PDF가 아니라 해당 사건의 교육용 내레이션 영상이었고 그 전사문을 열람했다. ROOT-020와는 무관한 사건이며 ROOT-020 분석에는 사용하지 않았다. 독립성 판단은 사용자 결정이다."
+      ],
+      "metadata": {
+        "facts": 7,
+        "attributes": 40,
+        "fact_references": {
+          "references": 15,
+          "physical_nonempty": 0,
+          "printed_nonempty": 15,
+          "out_of_range_physical": 0
+        },
+        "attribute_references": {
+          "references": 12,
+          "physical_nonempty": 0,
+          "printed_nonempty": 12,
+          "out_of_range_physical": 0
+        }
+      },
+      "review_route": "RECOVER_HISTORICAL_BINDING_AND_ADJUDICATE_OTHER_CASE_EXPOSURE; IF_UNRESOLVED_CLEAN_RERUN",
+      "historical_binding_verified": false,
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-021",
+      "event_id": "140228Y2",
+      "revision": "v1",
+      "review_pin": {
+        "path": "claude/cases/2014/140228Y2/v1/review.json",
+        "blob": "7d5abccd5c7e2bf4662d48fccad5986bbc5463d8",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "neutral_pdf": {
+        "size_bytes": 213167,
+        "physical_pages": 11,
+        "sha256": "4eb7c17d9d60fb5c15f3a986d30c543d4d34e0262cefdc49c3bebdf58fc1f9e7"
+      },
+      "original_source": {
+        "filename": "2014-02-28 _한빛 2호기 M-G set출력차단기의 부적절한 개방.pdf",
+        "report_number": "2014-3",
+        "report_date": "2014-03-07",
+        "sha256": null,
+        "pdf_page_count": null,
+        "reading_scope": "Google Drive 커넥터의 PDF 텍스트 추출본 전체(표지, 사건 요약, 1~5장(전 쪽); 인쇄쪽 1~9 범위). 도해·회로도·사진·그래프 이미지 미확인, 비공개 구간 미복원.",
+        "verification": "PDF_READ_HASH_UNAVAILABLE"
+      },
+      "independence": {
+        "other_ai_outputs_seen": false,
+        "notes": "분석 입력은 공통 프롬프트 V1.0, 표준 JSON, 출력 스키마, 워크플로 문서, 중립 큐의 ROOT-021 항목, KINS 원본 보고서(Google Drive 텍스트 추출본)로 한정했다. 다른 AI의 사건 분석·취약속성·사실/교훈 원장·통합 Excel·등급평가위원회 자료·타 모델 폴더는 열람하지 않았다(Drive 검색 결과의 파일명만 확인). 참고: 세션 앞부분(다른 사건 ROOT-038)에서 교육용 영상 전사문 1건을 열람했으며 ROOT-021의 분석 근거로 사용하지 않았다."
+      },
+      "original_limitations": [
+        "원본 PDF 바이너리에 접근하지 못했다(Google Drive 직접 다운로드가 실행환경 프록시에서 차단됨). SHA-256을 계산하지 않았으며 source.sha256=null, verification=PDF_READ_HASH_UNAVAILABLE로 기록한다. 큐의 기대 SHA-256(4eb7c17d…f9e7)은 비교 기준일 뿐 검증 완료로 간주하지 않는다.",
+        "Google Drive 파일 크기 213,167 bytes는 큐의 기대 크기와 일치하나(메타데이터 대조) 이것이 판본 동일성을 증명하지 않는다. Drive에는 같은 크기의 사본이 여러 개 있으며 사건 식별은 파일명이 아니라 표지 '2014-3호(140228Y2)'와 본문으로 했다. Drive 검색 결과에 보인 다른 사건 파일은 열람하지 않았다.",
+        "PDF 물리 페이지 수와 쪽 매핑을 확인하지 못했다. 추출 텍스트의 인쇄 쪽번호는 최대 9이고 큐 기대 물리 페이지는 11이다. PDF 텍스트 추출이 가능했고 큐의 SHA-256·페이지(11)와 일치했다. 표지와 사건 요약 면은 쪽번호가 없고 개요 면 끝이 ‘- 1 -’이다. 붙임은 없다. 쪽수 차이를 보정하지 않는다. 모든 source_refs의 pdf_pages는 빈 배열이고 통합 시 판본·물리쪽 확인이 필요하다.",
+        "인쇄 쪽번호는 추출 텍스트의 '- N -' 표기를 각 면의 끝 표지로 보고 정했다(물리 페이지 = 인쇄쪽 + 2(표지·요약 2면 무번호)로 추정한다. 면 끝 ‘- N -’ 표기를 기준으로 했다. 요약 면은 쪽번호가 없어 근거 쪽으로 인용하지 않았다). 면 경계는 추출 순서에 의존하므로 ±1쪽 오차 가능성이 있다. 면 경계에 ±1쪽 불확실성이 있다.",
+        "분석은 Google Drive 커넥터의 PDF 텍스트 추출본에 기반하며 수식·그림·표·설정값이 일부 깨지거나 비공개 처리되어 있다. 표지부터 붙임 끝까지 전체 텍스트를 읽었다. ASTS 회로도, 패널 화면, 압력·온도 과도 그림 등은 텍스트로 확인하지 못했다. 이 보고서에는 별도 붙임이 없다.",
+        "원본의 비공개 처리 구간(특이사항 없음)은 복원하지 않았다.",
+        "보고서 내 표기 차이를 보정하지 않고 기록만 했다: 경보절차서(‘Rod Drive M-G set Trouble’ 경보 발생)와 경보논리도(경보 미발생)가 서로 다르게 기술되어 있다고 보고서가 지적했다.",
+        "D/I 후보는 AI의 독립 의견이며 전문가 승인이 아니다. 원인 D/R/C 분류는 AI 교육용 재분류이다(KINS 공식 근본원인 코드 체계는 원본에서 확인되지 않음). 보고서는 공식 규제기관 평가나 현장 작업지침이 아니다.",
+        "미선정(H/P/N)은 해당 속성이 양호하다는 의미가 아니다. N은 현재 원본에서 근거가 확인되지 않았음을 뜻한다. 이 보고서는 설계변경 전파, 시험관리(중요시험 분류), 절차서·경보 문서의 정확성 등 업무 프로세스 요인을 KINS가 직접 서술해 일부를 선정했다. 한편 회로 오류 자체(설계 오류)와 보상함수에 의한 SI 발생은 설계 요인으로 속성 선정 대상으로 보지 않았다. 기술적 중요 사건이라는 것과 선정 개수는 별개이다.",
+        "이 세션의 이전 사건(ROOT-038) 작업 초기에 사용자가 제공한 링크 1건이 원본 PDF가 아니라 해당 사건의 교육용 내레이션 영상이었고 그 전사문을 열람했다. ROOT-021와는 무관한 사건이며 ROOT-021 분석에는 사용하지 않았다. 독립성 판단은 사용자 결정이다."
+      ],
+      "metadata": {
+        "facts": 6,
+        "attributes": 40,
+        "fact_references": {
+          "references": 14,
+          "physical_nonempty": 0,
+          "printed_nonempty": 14,
+          "out_of_range_physical": 0
+        },
+        "attribute_references": {
+          "references": 10,
+          "physical_nonempty": 0,
+          "printed_nonempty": 10,
+          "out_of_range_physical": 0
+        }
+      },
+      "review_route": "RECOVER_HISTORICAL_BINDING_AND_ADJUDICATE_OTHER_CASE_EXPOSURE; IF_UNRESOLVED_CLEAN_RERUN",
+      "historical_binding_verified": false,
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-022",
+      "event_id": "130414KR4",
+      "revision": "v1",
+      "review_pin": {
+        "path": "claude/cases/2013/130414KR4/v1/review.json",
+        "blob": "ec5971f1827d86c09057f5dc06d6af4589c15f7d",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "neutral_pdf": {
+        "size_bytes": 505142,
+        "physical_pages": 21,
+        "sha256": "c5a6c0d26079b71cc81f850eba75c884d00fc601b7cf245d7ff0ddb125af4f77"
+      },
+      "original_source": {
+        "filename": "2013-04-14_고리 4호기 증기발생기 이물질 신호 점검을 위한 수동 정지 및 냉각 중 부적.pdf",
+        "report_number": "2013-03/04",
+        "report_date": "2013-04-30",
+        "sha256": null,
+        "pdf_page_count": null,
+        "reading_scope": "Google Drive 커넥터의 PDF 텍스트 추출본 전체(표지, 사건 요약, 1~5장(전 쪽); 인쇄쪽 1~20 범위). 도해·회로도·사진·그래프 이미지 미확인, 비공개 구간 미복원.",
+        "verification": "PDF_READ_HASH_UNAVAILABLE"
+      },
+      "independence": {
+        "other_ai_outputs_seen": false,
+        "notes": "분석 입력은 공통 프롬프트 V1.0, 표준 JSON, 출력 스키마, 워크플로 문서, 중립 큐의 ROOT-022 항목, KINS 원본 보고서(Google Drive 텍스트 추출본)로 한정했다. 다른 AI의 사건 분석·취약속성·사실/교훈 원장·통합 Excel·등급평가위원회 자료·타 모델 폴더는 열람하지 않았다(Drive 검색 결과의 파일명만 확인). 참고: 세션 앞부분(다른 사건 ROOT-038)에서 교육용 영상 전사문 1건을 열람했으며 ROOT-022의 분석 근거로 사용하지 않았다."
+      },
+      "original_limitations": [
+        "원본 PDF 바이너리에 접근하지 못했다(Google Drive 직접 다운로드가 실행환경 프록시에서 차단됨). SHA-256을 계산하지 않았으며 source.sha256=null, verification=PDF_READ_HASH_UNAVAILABLE로 기록한다. 큐의 기대 SHA-256(c5a6c0d2…4f77)은 비교 기준일 뿐 검증 완료로 간주하지 않는다.",
+        "Google Drive 파일 크기 505,142 bytes는 큐의 기대 크기와 일치하나(메타데이터 대조) 이것이 판본 동일성을 증명하지 않는다. Drive에는 같은 크기의 사본이 여러 개 있으며 사건 식별은 파일명이 아니라 표지 '2013-03/04호(130414KR4)'와 본문으로 했다. Drive 검색 결과에 보인 다른 사건 파일은 열람하지 않았다.",
+        "PDF 물리 페이지 수와 쪽 매핑을 확인하지 못했다. 추출 텍스트의 인쇄 쪽번호는 최대 20이고 큐 기대 물리 페이지는 21이다. PDF 텍스트 추출이 가능했고 큐의 SHA-256·페이지(21)와 일치했다. 표지와 사건 요약 면은 쪽번호가 없고 개요 면 끝이 ‘- 2 -’이다. 붙임은 없다. 이 보고서는 수동정지(2013-03)와 안전주입(2013-04) 두 보고사항을 함께 다룬다. 쪽수 차이를 보정하지 않는다. 모든 source_refs의 pdf_pages는 빈 배열이고 통합 시 판본·물리쪽 확인이 필요하다.",
+        "인쇄 쪽번호는 추출 텍스트의 '- N -' 표기를 각 면의 끝 표지로 보고 정했다(물리 페이지 = 인쇄쪽 + 1(표지 1면)로 추정한다. 요약 면은 쪽번호가 없어 근거 쪽으로 인용하지 않았다. 면 끝 ‘- N -’ 표기를 기준으로 했다). 면 경계는 추출 순서에 의존하므로 ±1쪽 오차 가능성이 있다. 면 경계에 ±1쪽 불확실성이 있다.",
+        "분석은 Google Drive 커넥터의 PDF 텍스트 추출본에 기반하며 수식·그림·표·설정값이 일부 깨지거나 비공개 처리되어 있다. 표지부터 붙임 끝까지 전체 텍스트를 읽었다. LPMS 감지기 위치, SG 구조, 이물질 사진, 압력·온도 과도 그림 등은 텍스트로 확인하지 못했다. 이 보고서에는 별도 붙임이 없다.",
+        "원본의 비공개 처리 구간(특이사항 없음)은 복원하지 않았다.",
+        "보고서 내 표기 차이를 보정하지 않고 기록만 했다: LPMS 경보 시 추정 이물질 무게(약 180.4 g)와 회수된 이물질 무게(152.4 g)가 다르게 서술된다. 수동정지 보고서 번호가 ‘2013-03’, 안전주입이 ‘2013-04’로 합본 번호 표기이다.",
+        "D/I 후보는 AI의 독립 의견이며 전문가 승인이 아니다. 원인 D/R/C 분류는 AI 교육용 재분류이다(KINS 공식 근본원인 코드 체계는 원본에서 확인되지 않음). 보고서는 공식 규제기관 평가나 현장 작업지침이 아니다.",
+        "미선정(H/P/N)은 해당 속성이 양호하다는 의미가 아니다. N은 현재 원본에서 근거가 확인되지 않았음을 뜻한다. 이 보고서는 안전주입 과정의 인적오류(절차 미준수, 감독, 역할 분담, 의사소통, 비상운전 조치)를 KINS가 직접 서술해 선정이 비교적 많다. 한편 LPMS 경보와 이물질은 2011년 작업관리 사항이며 설비 영향은 미미했다. 기술적 중요 사건이라는 것과 선정 개수는 별개이다.",
+        "이 세션의 이전 사건(ROOT-038) 작업 초기에 사용자가 제공한 링크 1건이 원본 PDF가 아니라 해당 사건의 교육용 내레이션 영상이었고 그 전사문을 열람했다. ROOT-022와는 무관한 사건이며 ROOT-022 분석에는 사용하지 않았다. 독립성 판단은 사용자 결정이다."
+      ],
+      "metadata": {
+        "facts": 7,
+        "attributes": 40,
+        "fact_references": {
+          "references": 16,
+          "physical_nonempty": 0,
+          "printed_nonempty": 16,
+          "out_of_range_physical": 0
+        },
+        "attribute_references": {
+          "references": 23,
+          "physical_nonempty": 0,
+          "printed_nonempty": 23,
+          "out_of_range_physical": 0
+        }
+      },
+      "review_route": "RECOVER_HISTORICAL_BINDING_AND_ADJUDICATE_OTHER_CASE_EXPOSURE; IF_UNRESOLVED_CLEAN_RERUN",
+      "historical_binding_verified": false,
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-023",
+      "event_id": "130117U1",
+      "revision": "v1",
+      "review_pin": {
+        "path": "claude/cases/2013/130117U1/v1/review.json",
+        "blob": "4ff9e0e1135ddfd617906a1457941cfcc7d2da91",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "neutral_pdf": {
+        "size_bytes": 414786,
+        "physical_pages": 12,
+        "sha256": "b7d1693b6d9e22b589f2f5efcd0389ce09901b8a4278c9e5a789f07e9882b20d"
+      },
+      "original_source": {
+        "filename": "2013-01-17_울진1호기_출력_고증가율_신호_발생에_의한_원자로_자동정지.pdf",
+        "report_number": "2013-1",
+        "report_date": "2013-01-25",
+        "sha256": null,
+        "pdf_page_count": null,
+        "reading_scope": "Google Drive 커넥터의 PDF 텍스트 추출본 전체(표지, 사건 요약, 1~6장(전 쪽); 인쇄쪽 1~11 범위). 도해·회로도·사진·그래프 이미지 미확인, 비공개 구간 미복원.",
+        "verification": "PDF_READ_HASH_UNAVAILABLE"
+      },
+      "independence": {
+        "other_ai_outputs_seen": false,
+        "notes": "분석 입력은 공통 프롬프트 V1.0, 표준 JSON, 출력 스키마, 워크플로 문서, 중립 큐의 ROOT-023 항목, KINS 원본 보고서(Google Drive 텍스트 추출본)로 한정했다. 다른 AI의 사건 분석·취약속성·사실/교훈 원장·통합 Excel·등급평가위원회 자료·타 모델 폴더는 열람하지 않았다(Drive 검색 결과의 파일명만 확인). 참고: 세션 앞부분(다른 사건 ROOT-038)에서 교육용 영상 전사문 1건을 열람했으며 ROOT-023의 분석 근거로 사용하지 않았다."
+      },
+      "original_limitations": [
+        "원본 PDF 바이너리에 접근하지 못했다(Google Drive 직접 다운로드가 실행환경 프록시에서 차단됨). SHA-256을 계산하지 않았으며 source.sha256=null, verification=PDF_READ_HASH_UNAVAILABLE로 기록한다. 큐의 기대 SHA-256(b7d1693b…b20d)은 비교 기준일 뿐 검증 완료로 간주하지 않는다.",
+        "Google Drive 파일 크기 414,786 bytes는 큐의 기대 크기와 일치하나(메타데이터 대조) 이것이 판본 동일성을 증명하지 않는다. Drive에는 같은 크기의 사본이 여러 개 있으며 사건 식별은 파일명이 아니라 표지 '2013-1호(130117U1)'와 본문으로 했다. Drive 검색 결과에 보인 다른 사건 파일은 열람하지 않았다.",
+        "PDF 물리 페이지 수와 쪽 매핑을 확인하지 못했다. 추출 텍스트의 인쇄 쪽번호는 최대 11이고 큐 기대 물리 페이지는 12이다. PDF 텍스트 추출이 가능했고 큐의 SHA-256·페이지(12)와 일치했다. 표지에는 쪽번호가 없고 사건 요약 면 끝이 ‘- 1 -’이다. 붙임은 없다. 쪽수 차이를 보정하지 않는다. 모든 source_refs의 pdf_pages는 빈 배열이고 통합 시 판본·물리쪽 확인이 필요하다.",
+        "인쇄 쪽번호는 추출 텍스트의 '- N -' 표기를 각 면의 끝 표지로 보고 정했다(물리 페이지 = 인쇄쪽 + 1(표지 1면)로 추정한다. 면 끝 ‘- N -’ 표기를 기준으로 했다). 면 경계는 추출 순서에 의존하므로 ±1쪽 오차 가능성이 있다. 면 경계에 ±1쪽 불확실성이 있다.",
+        "분석은 Google Drive 커넥터의 PDF 텍스트 추출본에 기반하며 수식·그림·표·설정값이 일부 깨지거나 비공개 처리되어 있다. 표지부터 붙임 끝까지 전체 텍스트를 읽었다. 노외 핵계측계통 회로도, 합산카드 사진, 재현시험 파형 등은 텍스트로 확인하지 못했다. 이 보고서에는 별도 붙임이 없다.",
+        "원본의 비공개 처리 구간(특이사항 없음)은 복원하지 않았다.",
+        "보고서 내 표기 차이를 보정하지 않고 기록만 했다: 없음",
+        "D/I 후보는 AI의 독립 의견이며 전문가 승인이 아니다. 원인 D/R/C 분류는 AI 교육용 재분류이다(KINS 공식 근본원인 코드 체계는 원본에서 확인되지 않음). 보고서는 공식 규제기관 평가나 현장 작업지침이 아니다.",
+        "미선정(H/P/N)은 해당 속성이 양호하다는 의미가 아니다. N은 현재 원본에서 근거가 확인되지 않았음을 뜻한다. 이 사건은 공급사의 설계·제작 결함이 직접원인이어서 운영조직의 행동에 관한 KINS 서술이 제한적이다. 운영자 측 사실은 교체 작업 품질활동 누락(검사지적)과 반복 이상징후 대응 경과 정도이며, 선정 개수가 적은 것은 이를 반영한 것이다.",
+        "이 세션의 이전 사건(ROOT-038) 작업 초기에 사용자가 제공한 링크 1건이 원본 PDF가 아니라 해당 사건의 교육용 내레이션 영상이었고 그 전사문을 열람했다. ROOT-023와는 무관한 사건이며 ROOT-023 분석에는 사용하지 않았다. 독립성 판단은 사용자 결정이다."
+      ],
+      "metadata": {
+        "facts": 5,
+        "attributes": 40,
+        "fact_references": {
+          "references": 14,
+          "physical_nonempty": 0,
+          "printed_nonempty": 14,
+          "out_of_range_physical": 0
+        },
+        "attribute_references": {
+          "references": 19,
+          "physical_nonempty": 0,
+          "printed_nonempty": 19,
+          "out_of_range_physical": 0
+        }
+      },
+      "review_route": "RECOVER_HISTORICAL_BINDING_AND_ADJUDICATE_OTHER_CASE_EXPOSURE; IF_UNRESOLVED_CLEAN_RERUN",
+      "historical_binding_verified": false,
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-024",
+      "event_id": "061011U2",
+      "revision": "v1",
+      "review_pin": {
+        "path": "claude/cases/2006/061011U2/v1/review.json",
+        "blob": "809039fdf436c52652baad530f13f659d9be9159",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "neutral_pdf": {
+        "size_bytes": 7643152,
+        "physical_pages": 29,
+        "sha256": "e5e57384290be5122ad9d9fde395ac38c57061deeaacc941ca274f07caef917c"
+      },
+      "original_source": {
+        "filename": "2006-10-11_가압기 살수밸브 고장 개방에 따른 원자로 미임계 진입.pdf",
+        "report_number": "2006-16",
+        "report_date": "2006-11-01",
+        "sha256": null,
+        "pdf_page_count": null,
+        "reading_scope": "Google Drive 커넥터의 PDF 텍스트 추출본 전체(표지, 조사자 명단, 사건 요약, 1~6장, 붙임 1~5(전 쪽); 인쇄쪽 1~27 범위). 도해·회로도·사진·그래프 이미지 미확인, 비공개 구간 미복원.",
+        "verification": "PDF_READ_HASH_UNAVAILABLE"
+      },
+      "independence": {
+        "other_ai_outputs_seen": false,
+        "notes": "분석 입력은 공통 프롬프트 V1.0, 표준 JSON, 출력 스키마, 워크플로 문서, 중립 큐의 ROOT-024 항목, KINS 원본 보고서(Google Drive 텍스트 추출본)로 한정했다. 다른 AI의 사건 분석·취약속성·사실/교훈 원장·통합 Excel·등급평가위원회 자료·타 모델 폴더는 열람하지 않았다(Drive 검색 결과의 파일명만 확인). 참고: 세션 앞부분(다른 사건 ROOT-038)에서 교육용 영상 전사문 1건을 열람했으며 ROOT-024의 분석 근거로 사용하지 않았다."
+      },
+      "original_limitations": [
+        "원본 PDF 바이너리에 접근하지 못했다(Google Drive 직접 다운로드가 실행환경 프록시에서 차단됨). SHA-256을 계산하지 않았으며 source.sha256=null, verification=PDF_READ_HASH_UNAVAILABLE로 기록한다. 큐의 기대 SHA-256(e5e57384…917c)은 비교 기준일 뿐 검증 완료로 간주하지 않는다.",
+        "Google Drive 파일 크기 7,643,152 bytes는 큐의 기대 크기와 일치하나(메타데이터 대조) 이것이 판본 동일성을 증명하지 않는다. Drive에는 같은 크기의 사본이 여러 개 있으며 사건 식별은 파일명이 아니라 표지 '2006-16호(061011U2)'와 본문으로 했다. Drive 검색 결과에 보인 다른 사건 파일은 열람하지 않았다.",
+        "PDF 물리 페이지 수와 쪽 매핑을 확인하지 못했다. 추출 텍스트의 인쇄 쪽번호는 최대 27이고 큐 기대 물리 페이지는 29이다. PDF 텍스트 추출이 가능했고(일부 글꼴 경고 있음) 큐의 SHA-256·페이지(29)와 일치했다. 표지와 조사자 명단 면은 쪽번호가 없고 사건 요약 면 끝이 ‘- 1 -’이다. 보고서 발행 시기는 ‘2006. 11.’만 인쇄되어 report_date를 2006-11-01로 두었다(일자 미상). 붙임 1(경보 목록 4쪽)은 표 이미지로 텍스트가 없어 내용을 확인하지 못했다. 쪽수 차이를 보정하지 않는다. 모든 source_refs의 pdf_pages는 빈 배열이고 통합 시 판본·물리쪽 확인이 필요하다.",
+        "인쇄 쪽번호는 추출 텍스트의 '- N -' 표기를 각 면의 끝 표지로 보고 정했다(물리 페이지 = 인쇄쪽 + 2(표지·조사자 명단 2면)로 추정한다. 면 끝 ‘- N -’ 표기를 기준으로 했다). 면 경계는 추출 순서에 의존하므로 ±1쪽 오차 가능성이 있다. 면 경계에 ±1쪽 불확실성이 있다.",
+        "분석은 Google Drive 커넥터의 PDF 텍스트 추출본에 기반하며 수식·그림·표·설정값이 일부 깨지거나 비공개 처리되어 있다. 표지부터 붙임 끝까지 전체 텍스트를 읽었다. 붙임 1 경보 목록(이미지), RCS 압력 그림(그림 1), 살수배관 배치 그림(그림 3), 모의시험 결과 그래프(붙임 4)는 텍스트로 확인하지 못했다.",
+        "원본의 비공개 처리 구간(특이사항 없음)은 복원하지 않았다.",
+        "보고서 내 표기 차이를 보정하지 않고 기록만 했다: 제목이 표지(‘…및 부적절한 안전주입 우회’)와 사건 요약 면(‘…미임계 진입’), 파일명에서 다르게 표기된다. 사건 요약 면의 ‘고장 개발’은 오기로 보인다. 운전상태를 본문은 ‘고온대기’, 붙임 3은 ‘고온정지 유지 중’으로 적는다.",
+        "D/I 후보는 AI의 독립 의견이며 전문가 승인이 아니다. 원인 D/R/C 분류는 AI 교육용 재분류이다(KINS 공식 근본원인 코드 체계는 원본에서 확인되지 않음). 보고서는 공식 규제기관 평가나 현장 작업지침이 아니다.",
+        "미선정(H/P/N)은 해당 속성이 양호하다는 의미가 아니다. N은 현재 원본에서 근거가 확인되지 않았음을 뜻한다. 이 보고서는 KINS가 운전원 조치 오류의 원인으로 ‘안전문화 결여’를 직접 지목하고 운영기술지침서 위반을 확인한 사건이라 선정이 많다. 판단 근거는 KINS가 서술한 행위(임의 차단, 정지 미실시, 수동 안전주입 미이행)와 절차·교육훈련·시뮬레이터 요인이며 AI가 개인의 심리나 의도를 추정한 것이 아니다.",
+        "이 세션의 이전 사건(ROOT-038) 작업 초기에 사용자가 제공한 링크 1건이 원본 PDF가 아니라 해당 사건의 교육용 내레이션 영상이었고 그 전사문을 열람했다. ROOT-024와는 무관한 사건이며 ROOT-024 분석에는 사용하지 않았다. 독립성 판단은 사용자 결정이다."
+      ],
+      "metadata": {
+        "facts": 8,
+        "attributes": 40,
+        "fact_references": {
+          "references": 23,
+          "physical_nonempty": 0,
+          "printed_nonempty": 23,
+          "out_of_range_physical": 0
+        },
+        "attribute_references": {
+          "references": 69,
+          "physical_nonempty": 0,
+          "printed_nonempty": 69,
+          "out_of_range_physical": 0
+        }
+      },
+      "review_route": "RECOVER_HISTORICAL_BINDING_AND_ADJUDICATE_OTHER_CASE_EXPOSURE; IF_UNRESOLVED_CLEAN_RERUN",
+      "historical_binding_verified": false,
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-025",
+      "event_id": "121126U6",
+      "revision": "v1",
+      "review_pin": {
+        "path": "claude/cases/2012/121126U6/v1/review.json",
+        "blob": "545cef0bd9aaca6b4135bb081c33c605657c1689",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "neutral_pdf": {
+        "size_bytes": 504858,
+        "physical_pages": 12,
+        "sha256": "25c453c50ef696f2e0a0500376c6de63080d7d21c320ee945576dafc2bffab27"
+      },
+      "original_source": {
+        "filename": "2012-11-26 _울진 6호기계획예방정비 중부적절한 안전주입.pdf",
+        "report_number": "2012-17",
+        "report_date": "2012-12-03",
+        "sha256": null,
+        "pdf_page_count": null,
+        "reading_scope": "Google Drive 커넥터의 PDF 텍스트 추출본 전체(표지, 사건 및 조사 결과 요약, 1~5장(전 쪽); 인쇄쪽 1~10 범위). 도해·회로도·사진·그래프 이미지 미확인, 비공개 구간 미복원.",
+        "verification": "PDF_READ_HASH_UNAVAILABLE"
+      },
+      "independence": {
+        "other_ai_outputs_seen": false,
+        "notes": "분석 입력은 공통 프롬프트 V1.0, 표준 JSON, 출력 스키마, 워크플로 문서, 중립 큐의 ROOT-025 항목, KINS 원본 보고서(Google Drive 텍스트 추출본)로 한정했다. 다른 AI의 사건 분석·취약속성·사실/교훈 원장·통합 Excel·등급평가위원회 자료·타 모델 폴더는 열람하지 않았다(Drive 검색 결과의 파일명만 확인). 참고: 세션 앞부분(다른 사건 ROOT-038)에서 교육용 영상 전사문 1건을 열람했으며 ROOT-025의 분석 근거로 사용하지 않았다."
+      },
+      "original_limitations": [
+        "원본 PDF 바이너리에 접근하지 못했다(Google Drive 직접 다운로드가 실행환경 프록시에서 차단됨). SHA-256을 계산하지 않았으며 source.sha256=null, verification=PDF_READ_HASH_UNAVAILABLE로 기록한다. 큐의 기대 SHA-256(25c453c5…ab27)은 비교 기준일 뿐 검증 완료로 간주하지 않는다.",
+        "Google Drive 파일 크기 504,858 bytes는 큐의 기대 크기와 일치하나(메타데이터 대조) 이것이 판본 동일성을 증명하지 않는다. Drive에는 같은 크기의 사본이 여러 개 있으며 사건 식별은 파일명이 아니라 표지 '2012-17호(121126U6)'와 본문으로 했다. Drive 검색 결과에 보인 다른 사건 파일은 열람하지 않았다.",
+        "PDF 물리 페이지 수와 쪽 매핑을 확인하지 못했다. 추출 텍스트의 인쇄 쪽번호는 최대 10이고 큐 기대 물리 페이지는 12이다. PDF 텍스트 추출이 가능했고 큐의 SHA-256·페이지(12)와 일치했다. 표지와 사건 요약 면은 쪽번호가 없고 개요 면 끝이 ‘- 1 -’이다. 붙임은 없다. Drive에는 파일 크기가 다른 같은 제목 사본(471,573 bytes)이 있었으나 큐의 크기·SHA와 일치하는 파일만 사용했다. 쪽수 차이를 보정하지 않는다. 모든 source_refs의 pdf_pages는 빈 배열이고 통합 시 판본·물리쪽 확인이 필요하다.",
+        "인쇄 쪽번호는 추출 텍스트의 '- N -' 표기를 각 면의 끝 표지로 보고 정했다(물리 페이지 = 인쇄쪽 + 2(표지, 사건 요약 2면)로 추정한다. 면 끝 ‘- N -’ 표기를 기준으로 했다). 면 경계는 추출 순서에 의존하므로 ±1쪽 오차 가능성이 있다. 면 경계에 ±1쪽 불확실성이 있다.",
+        "분석은 Google Drive 커넥터의 PDF 텍스트 추출본에 기반하며 수식·그림·표·설정값이 일부 깨지거나 비공개 처리되어 있다. 표지부터 붙임 끝까지 전체 텍스트를 읽었다. 운전모드 변경 관련 시간대별 정비·운전활동 그림과 일부 표는 텍스트로 확인하지 못했다. 이 보고서에는 별도 붙임이 없다.",
+        "원본의 비공개 처리 구간(특이사항 없음)은 복원하지 않았다.",
+        "보고서 내 표기 차이를 보정하지 않고 기록만 했다: 유출유로 격리밸브 수동 개방 시점을 본문은 ‘사건 발생 33분 후’, 사건전개표는 01:46(43분 후)으로 적는다. 5장 결론 첫머리의 ‘인적오류 누적’ 표현은 본문 서술(정비 1, 운전 2단계)과 일치한다.",
+        "D/I 후보는 AI의 독립 의견이며 전문가 승인이 아니다. 원인 D/R/C 분류는 AI 교육용 재분류이다(KINS 공식 근본원인 코드 체계는 원본에서 확인되지 않음). 보고서는 공식 규제기관 평가나 현장 작업지침이 아니다.",
+        "미선정(H/P/N)은 해당 속성이 양호하다는 의미가 아니다. N은 현재 원본에서 근거가 확인되지 않았음을 뜻한다. 이 보고서는 정비원 계통 복귀 누락, 운전조의 확인 누락, 안전주입 후 절차 순서 미준수가 사건의 중심이고 KINS가 절차서 불완전·교육 부족·작업 부하를 원인으로 함께 서술해 WP·CL·CO 계열 속성이 선정되었다. 한편 리더십·조직 차원의 서술은 제한적이어서 LA·PA 계열은 후보나 판단보류에 그쳤다.",
+        "이 세션의 이전 사건(ROOT-038) 작업 초기에 사용자가 제공한 링크 1건이 원본 PDF가 아니라 해당 사건의 교육용 내레이션 영상이었고 그 전사문을 열람했다. ROOT-025와는 무관한 사건이며 ROOT-025 분석에는 사용하지 않았다. 독립성 판단은 사용자 결정이다."
+      ],
+      "metadata": {
+        "facts": 5,
+        "attributes": 40,
+        "fact_references": {
+          "references": 14,
+          "physical_nonempty": 0,
+          "printed_nonempty": 14,
+          "out_of_range_physical": 0
+        },
+        "attribute_references": {
+          "references": 32,
+          "physical_nonempty": 0,
+          "printed_nonempty": 32,
+          "out_of_range_physical": 0
+        }
+      },
+      "review_route": "RECOVER_HISTORICAL_BINDING_AND_ADJUDICATE_OTHER_CASE_EXPOSURE; IF_UNRESOLVED_CLEAN_RERUN",
+      "historical_binding_verified": false,
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-026",
+      "event_id": "110621K2",
+      "revision": "v1",
+      "review_pin": {
+        "path": "claude/cases/2011/110621K2/v1/review.json",
+        "blob": "a644f2076d08fef7d79b73b9c9c77e1981ba6210",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "neutral_pdf": {
+        "size_bytes": 364751,
+        "physical_pages": 11,
+        "sha256": "e8bedf1d68e47eed941e90e950f30e971de1a1014664d3096801337f4d1d7355"
+      },
+      "original_source": {
+        "filename": "2011-06-21_원자로냉각재펌프_정지로인한_원자로_자동정지.pdf",
+        "report_number": "2011-08",
+        "report_date": "2011-08-30",
+        "sha256": null,
+        "pdf_page_count": null,
+        "reading_scope": "Google Drive 커넥터의 PDF 텍스트 추출본 전체(표지, 조사자 명단, 사건 요약, 1~7장(전 쪽); 인쇄쪽 1~9 범위). 도해·회로도·사진·그래프 이미지 미확인, 비공개 구간 미복원.",
+        "verification": "PDF_READ_HASH_UNAVAILABLE"
+      },
+      "independence": {
+        "other_ai_outputs_seen": false,
+        "notes": "분석 입력은 공통 프롬프트 V1.0, 표준 JSON, 출력 스키마, 워크플로 문서, 중립 큐의 ROOT-026 항목, KINS 원본 보고서(Google Drive 텍스트 추출본)로 한정했다. 다른 AI의 사건 분석·취약속성·사실/교훈 원장·통합 Excel·등급평가위원회 자료·타 모델 폴더는 열람하지 않았다(Drive 검색 결과의 파일명만 확인). 참고: 세션 앞부분(다른 사건 ROOT-038)에서 교육용 영상 전사문 1건을 열람했으며 ROOT-026의 분석 근거로 사용하지 않았다."
+      },
+      "original_limitations": [
+        "원본 PDF 바이너리에 접근하지 못했다(Google Drive 직접 다운로드가 실행환경 프록시에서 차단됨). SHA-256을 계산하지 않았으며 source.sha256=null, verification=PDF_READ_HASH_UNAVAILABLE로 기록한다. 큐의 기대 SHA-256(e8bedf1d…7355)은 비교 기준일 뿐 검증 완료로 간주하지 않는다.",
+        "Google Drive 파일 크기 364,751 bytes는 큐의 기대 크기와 일치하나(메타데이터 대조) 이것이 판본 동일성을 증명하지 않는다. Drive에는 같은 크기의 사본이 여러 개 있으며 사건 식별은 파일명이 아니라 표지 '2011-08호(110621K2)'와 본문으로 했다. Drive 검색 결과에 보인 다른 사건 파일은 열람하지 않았다.",
+        "PDF 물리 페이지 수와 쪽 매핑을 확인하지 못했다. 추출 텍스트의 인쇄 쪽번호는 최대 9이고 큐 기대 물리 페이지는 11이다. PDF 텍스트 추출이 가능했고 큐의 SHA-256·페이지(11)와 일치했다. 표지와 조사자 명단 면은 쪽번호가 없고 사건 요약 면 끝이 ‘- 1 -’이다. 붙임은 없다. 쪽수 차이를 보정하지 않는다. 모든 source_refs의 pdf_pages는 빈 배열이고 통합 시 판본·물리쪽 확인이 필요하다.",
+        "인쇄 쪽번호는 추출 텍스트의 '- N -' 표기를 각 면의 끝 표지로 보고 정했다(물리 페이지 = 인쇄쪽 + 2(표지, 조사자 명단 2면)로 추정한다. 면 끝 ‘- N -’ 표기를 기준으로 했다). 면 경계는 추출 순서에 의존하므로 ±1쪽 오차 가능성이 있다. 면 경계에 ±1쪽 불확실성이 있다.",
+        "분석은 Google Drive 커넥터의 PDF 텍스트 추출본에 기반하며 수식·그림·표·설정값이 일부 깨지거나 비공개 처리되어 있다. 표지부터 붙임 끝까지 전체 텍스트를 읽었다. 송전선로 계통도, 사건 전후 변수 그래프, 보호계전기 구성도 등은 텍스트로 확인하지 못했다. 이 보고서에는 별도 붙임이 없다.",
+        "원본의 비공개 처리 구간(특이사항 없음)은 복원하지 않았다.",
+        "보고서 내 표기 차이를 보정하지 않고 기록만 했다: 없음",
+        "D/I 후보는 AI의 독립 의견이며 전문가 승인이 아니다. 원인 D/R/C 분류는 AI 교육용 재분류이다(KINS 공식 근본원인 코드 체계는 원본에서 확인되지 않음). 보고서는 공식 규제기관 평가나 현장 작업지침이 아니다.",
+        "미선정(H/P/N)은 해당 속성이 양호하다는 의미가 아니다. N은 현재 원본에서 근거가 확인되지 않았음을 뜻한다. 이 보고서는 송전선로 순간지락에 따른 원자로정지 사건으로 운전원 행동보다 설계변경 관리와 운전경험 반영이 중심이다. KINS가 설계변경 관리 미흡·운전경험반영 미흡·조직 간 소통 미흡을 직접 서술해 WP2, CL1, PA3가 선정되었다. 운전원 조치는 적절하다고 평가되어 긍정 사례로 분류했다.",
+        "이 세션의 이전 사건(ROOT-038) 작업 초기에 사용자가 제공한 링크 1건이 원본 PDF가 아니라 해당 사건의 교육용 내레이션 영상이었고 그 전사문을 열람했다. ROOT-026와는 무관한 사건이며 ROOT-026 분석에는 사용하지 않았다. 독립성 판단은 사용자 결정이다."
+      ],
+      "metadata": {
+        "facts": 6,
+        "attributes": 40,
+        "fact_references": {
+          "references": 14,
+          "physical_nonempty": 0,
+          "printed_nonempty": 14,
+          "out_of_range_physical": 0
+        },
+        "attribute_references": {
+          "references": 20,
+          "physical_nonempty": 0,
+          "printed_nonempty": 20,
+          "out_of_range_physical": 0
+        }
+      },
+      "review_route": "RECOVER_HISTORICAL_BINDING_AND_ADJUDICATE_OTHER_CASE_EXPOSURE; IF_UNRESOLVED_CLEAN_RERUN",
+      "historical_binding_verified": false,
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-027",
+      "event_id": "110419K34",
+      "revision": "v1",
+      "review_pin": {
+        "path": "claude/cases/2011/110419K34/v1/review.json",
+        "blob": "0dca170178027a2f265bde533e49c0d14030eb5d",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "neutral_pdf": {
+        "size_bytes": 510723,
+        "physical_pages": 12,
+        "sha256": "4086f8961a4e8cf00819db5df9d69d4cb6283d46452d4f5d099719a605018fa3"
+      },
+      "original_source": {
+        "filename": "2011-04-19_고리3호기_계획예방정비_중_인적오류로_인한_지락으로_고리3_4호기_안전모선_저저.pdf",
+        "report_number": "2011-07",
+        "report_date": "2011-11-03",
+        "sha256": null,
+        "pdf_page_count": null,
+        "reading_scope": "Google Drive 커넥터의 PDF 텍스트 추출본 전체(표지, 조사자 명단, 사건 요약, 1~7장, 붙임 1(사건전개 개략도); 인쇄쪽 1~10 범위). 도해·회로도·사진·그래프 이미지 미확인, 비공개 구간 미복원.",
+        "verification": "PDF_READ_HASH_UNAVAILABLE"
+      },
+      "independence": {
+        "other_ai_outputs_seen": false,
+        "notes": "분석 입력은 공통 프롬프트 V1.0, 표준 JSON, 출력 스키마, 워크플로 문서, 중립 큐의 ROOT-027 항목, KINS 원본 보고서(Google Drive 텍스트 추출본)로 한정했다. 다른 AI의 사건 분석·취약속성·사실/교훈 원장·통합 Excel·등급평가위원회 자료·타 모델 폴더는 열람하지 않았다(Drive 검색 결과의 파일명만 확인). 참고: 세션 앞부분(다른 사건 ROOT-038)에서 교육용 영상 전사문 1건을 열람했으며 ROOT-027의 분석 근거로 사용하지 않았다."
+      },
+      "original_limitations": [
+        "원본 PDF 바이너리에 접근하지 못했다(Google Drive 직접 다운로드가 실행환경 프록시에서 차단됨). SHA-256을 계산하지 않았으며 source.sha256=null, verification=PDF_READ_HASH_UNAVAILABLE로 기록한다. 큐의 기대 SHA-256(4086f896…8fa3)은 비교 기준일 뿐 검증 완료로 간주하지 않는다.",
+        "Google Drive 파일 크기 510,723 bytes는 큐의 기대 크기와 일치하나(메타데이터 대조) 이것이 판본 동일성을 증명하지 않는다. Drive에는 같은 크기의 사본이 여러 개 있으며 사건 식별은 파일명이 아니라 표지 '2011-07호(110419K34)'와 본문으로 했다. Drive 검색 결과에 보인 다른 사건 파일은 열람하지 않았다.",
+        "PDF 물리 페이지 수와 쪽 매핑을 확인하지 못했다. 추출 텍스트의 인쇄 쪽번호는 최대 10이고 큐 기대 물리 페이지는 12이다. PDF 텍스트 추출이 가능했고 큐의 SHA-256·페이지(12)와 일치했다. 표지와 조사자 명단 면은 쪽번호가 없고 사건 요약 면 끝이 ‘- 1 -’이다. 붙임 1(사건전개 개략도)은 그림이라 확인하지 못했다. Drive에는 파일 크기가 다른 같은 제목 사본(479,822 bytes)이 있었으나 큐와 일치하는 파일만 사용했다. 쪽수 차이를 보정하지 않는다. 모든 source_refs의 pdf_pages는 빈 배열이고 통합 시 판본·물리쪽 확인이 필요하다.",
+        "인쇄 쪽번호는 추출 텍스트의 '- N -' 표기를 각 면의 끝 표지로 보고 정했다(물리 페이지 = 인쇄쪽 + 2(표지, 조사자 명단 2면)로 추정한다. 면 끝 ‘- N -’ 표기를 기준으로 했다). 면 경계는 추출 순서에 의존하므로 ±1쪽 오차 가능성이 있다. 면 경계에 ±1쪽 불확실성이 있다.",
+        "분석은 Google Drive 커넥터의 PDF 텍스트 추출본에 기반하며 수식·그림·표·설정값이 일부 깨지거나 비공개 처리되어 있다. 표지부터 붙임 끝까지 전체 텍스트를 읽었다. 붙임 사건전개 개략도와 그림 1은 이미지라 확인하지 못했다. 전력계통 단선도는 텍스트로 확인하지 못했다.",
+        "원본의 비공개 처리 구간(특이사항 없음)은 복원하지 않았다.",
+        "보고서 내 표기 차이를 보정하지 않고 기록만 했다: 4호기 EDG-A 전원공급 불가 상태를 지침서 제한시간 12시간으로 서술하나, 같은 보고서 경위에는 3.8.1 LCO 제한시간 72시간이 적용 중이었다고 서술된다(서로 다른 조건의 제한시간으로 보인다). 사건 ID는 큐 ‘110419K34’, 표지 ‘110419K3,4’로 표기가 다르다.",
+        "D/I 후보는 AI의 독립 의견이며 전문가 승인이 아니다. 원인 D/R/C 분류는 AI 교육용 재분류이다(KINS 공식 근본원인 코드 체계는 원본에서 확인되지 않음). 보고서는 공식 규제기관 평가나 현장 작업지침이 아니다.",
+        "미선정(H/P/N)은 해당 속성이 양호하다는 의미가 아니다. N은 현재 원본에서 근거가 확인되지 않았음을 뜻한다. 이 사건은 협력업체 작업자의 작업대상 판단 오류가 직접 원인이며 KINS가 작업관리·감독 미흡, 절차서 미준수, 절차서 오류, 작업자 친숙화 미흡을 구체적으로 서술해 WP·CO·CL 계열 속성이 선정되었다. 4호기 EDG-A 지연은 정렬과 설계 요인이 겹친 사안으로 QA4만 선정했다.",
+        "이 세션의 이전 사건(ROOT-038) 작업 초기에 사용자가 제공한 링크 1건이 원본 PDF가 아니라 해당 사건의 교육용 내레이션 영상이었고 그 전사문을 열람했다. ROOT-027와는 무관한 사건이며 ROOT-027 분석에는 사용하지 않았다. 독립성 판단은 사용자 결정이다."
+      ],
+      "metadata": {
+        "facts": 5,
+        "attributes": 40,
+        "fact_references": {
+          "references": 11,
+          "physical_nonempty": 0,
+          "printed_nonempty": 11,
+          "out_of_range_physical": 0
+        },
+        "attribute_references": {
+          "references": 27,
+          "physical_nonempty": 0,
+          "printed_nonempty": 27,
+          "out_of_range_physical": 0
+        }
+      },
+      "review_route": "RECOVER_HISTORICAL_BINDING_AND_ADJUDICATE_OTHER_CASE_EXPOSURE; IF_UNRESOLVED_CLEAN_RERUN",
+      "historical_binding_verified": false,
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-028",
+      "event_id": "100917SK1",
+      "revision": "v1",
+      "review_pin": {
+        "path": "claude/cases/2010/100917SK1/v1/review.json",
+        "blob": "e8d3f77ebab08df9cd97dc70b93b9a32b6a35853",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "neutral_pdf": {
+        "size_bytes": 901625,
+        "physical_pages": 25,
+        "sha256": "f80140a0395ac3332c13a9b6a5de254f97475cfd1de124b9cbf8a4b74afe73e4"
+      },
+      "original_source": {
+        "filename": "2010-09-17_신고리 1호기시운전중 살수격리밸브의 비정상.pdf",
+        "report_number": "2010-11",
+        "report_date": "2010-10-15",
+        "sha256": null,
+        "pdf_page_count": null,
+        "reading_scope": "Google Drive 커넥터의 PDF 텍스트 추출본 전체(표지, 조사자 명단, 사건 요약, 1~6장, 붙임 1~3(전 쪽); 인쇄쪽 1~23 범위). 도해·회로도·사진·그래프 이미지 미확인, 비공개 구간 미복원.",
+        "verification": "PDF_READ_HASH_UNAVAILABLE"
+      },
+      "independence": {
+        "other_ai_outputs_seen": false,
+        "notes": "분석 입력은 공통 프롬프트 V1.0, 표준 JSON, 출력 스키마, 워크플로 문서, 중립 큐의 ROOT-028 항목, KINS 원본 보고서(Google Drive 텍스트 추출본)로 한정했다. 다른 AI의 사건 분석·취약속성·사실/교훈 원장·통합 Excel·등급평가위원회 자료·타 모델 폴더는 열람하지 않았다(Drive 검색 결과의 파일명만 확인). 참고: 세션 앞부분(다른 사건 ROOT-038)에서 교육용 영상 전사문 1건을 열람했으며 ROOT-028의 분석 근거로 사용하지 않았다."
+      },
+      "original_limitations": [
+        "원본 PDF 바이너리에 접근하지 못했다(Google Drive 직접 다운로드가 실행환경 프록시에서 차단됨). SHA-256을 계산하지 않았으며 source.sha256=null, verification=PDF_READ_HASH_UNAVAILABLE로 기록한다. 큐의 기대 SHA-256(f80140a0…73e4)은 비교 기준일 뿐 검증 완료로 간주하지 않는다.",
+        "Google Drive 파일 크기 901,625 bytes는 큐의 기대 크기와 일치하나(메타데이터 대조) 이것이 판본 동일성을 증명하지 않는다. Drive에는 같은 크기의 사본이 여러 개 있으며 사건 식별은 파일명이 아니라 표지 '2010-11호(100917SK1)'와 본문으로 했다. Drive 검색 결과에 보인 다른 사건 파일은 열람하지 않았다.",
+        "PDF 물리 페이지 수와 쪽 매핑을 확인하지 못했다. 추출 텍스트의 인쇄 쪽번호는 최대 23이고 큐 기대 물리 페이지는 25이다. PDF 텍스트 추출이 가능했고 큐의 SHA-256·페이지(25)와 일치했다. 표지와 조사자 명단 면은 쪽번호가 없고 사건 요약 면 끝이 ‘- 1 -’이다. 붙임 1(살수 경로·사건 개략도)과 그림 2-1은 그림이라 확인하지 못했다. 이 보고서는 재가동 사전안전성확인 검토결과로 근본원인 분석에 따른 규제 시정조치는 별도로 서술하겠다고 적고 있다. Drive에는 파일 크기가 다른 같은 제목 사본(462,731 bytes)이 있었으나 큐와 일치하는 파일만 사용했다. 쪽수 차이를 보정하지 않는다. 모든 source_refs의 pdf_pages는 빈 배열이고 통합 시 판본·물리쪽 확인이 필요하다.",
+        "인쇄 쪽번호는 추출 텍스트의 '- N -' 표기를 각 면의 끝 표지로 보고 정했다(물리 페이지 = 인쇄쪽 + 2(표지, 조사자 명단 2면)로 추정한다. 면 끝 ‘- N -’ 표기를 기준으로 했다). 면 경계는 추출 순서에 의존하므로 ±1쪽 오차 가능성이 있다. 면 경계에 ±1쪽 불확실성이 있다.",
+        "분석은 Google Drive 커넥터의 PDF 텍스트 추출본에 기반하며 수식·그림·표·설정값이 일부 깨지거나 비공개 처리되어 있다. 표지부터 붙임 끝까지 전체 텍스트를 읽었다. 붙임 1 그림, 그림 1(살수 개략도)·그림 2-1(비정상 개방 원인)은 이미지라 확인하지 못했다. 붙임 3 표는 텍스트가 섞여 일부 해석이 불확실하다.",
+        "원본의 비공개 처리 구간(특이사항 없음)은 복원하지 않았다.",
+        "보고서 내 표기 차이를 보정하지 않고 기록만 했다: 안전주입 총량을 사건 요약·본문(423톤 살수)과 붙임 3(437톤 안전주입, 427톤 액체폐기물)에서 서로 다른 값으로 서술한다. 백색비상 발령 지연을 붙임 3은 ‘40분’으로 서술하나 사건 발생(14:17)과 발령(15:00)의 차는 43분이다. 사건 요약의 ‘상업운전일 2010.5.19’는 운영허가일이다.",
+        "D/I 후보는 AI의 독립 의견이며 전문가 승인이 아니다. 원인 D/R/C 분류는 AI 교육용 재분류이다(KINS 공식 근본원인 코드 체계는 원본에서 확인되지 않음). 보고서는 공식 규제기관 평가나 현장 작업지침이 아니다.",
+        "미선정(H/P/N)은 해당 속성이 양호하다는 의미가 아니다. N은 현재 원본에서 근거가 확인되지 않았음을 뜻한다. 이 보고서는 신규 호기 시운전 중 사건으로 KINS가 시운전 조직·인력 부실, 설계변경·절차서 관리 부실, 운전원·시험원의 기본임무 소홀과 규정·절차서 미준수를 근본원인으로 직접 서술하고 운영기술지침서 위반도 확인해 선정이 많다. 다만 재가동 사전안전성 확인 보고서라 규제 시정조치와 근본원인 분석 결과는 별도 보고서로 미루었다.",
+        "이 세션의 이전 사건(ROOT-038) 작업 초기에 사용자가 제공한 링크 1건이 원본 PDF가 아니라 해당 사건의 교육용 내레이션 영상이었고 그 전사문을 열람했다. ROOT-028와는 무관한 사건이며 ROOT-028 분석에는 사용하지 않았다. 독립성 판단은 사용자 결정이다."
+      ],
+      "metadata": {
+        "facts": 6,
+        "attributes": 40,
+        "fact_references": {
+          "references": 21,
+          "physical_nonempty": 0,
+          "printed_nonempty": 21,
+          "out_of_range_physical": 0
+        },
+        "attribute_references": {
+          "references": 77,
+          "physical_nonempty": 0,
+          "printed_nonempty": 77,
+          "out_of_range_physical": 0
+        }
+      },
+      "review_route": "RECOVER_HISTORICAL_BINDING_AND_ADJUDICATE_OTHER_CASE_EXPOSURE; IF_UNRESOLVED_CLEAN_RERUN",
+      "historical_binding_verified": false,
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-029",
+      "event_id": "090903W2",
+      "revision": "v1",
+      "review_pin": {
+        "path": "claude/cases/2009/090903W2/v1/review.json",
+        "blob": "23709611cb4b2dccf34ee98aa19a6fc65efe2998",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "neutral_pdf": {
+        "size_bytes": 340760,
+        "physical_pages": 9,
+        "sha256": "67e06071f2af223e884c59f1671e0724c893413bdd1319844706b73ad8a95cd8"
+      },
+      "original_source": {
+        "filename": "2009-09-03_월성2호기_계획예방정비_기간중_역전력계전기_오작동에_의한_스위치야드ᄎ.pdf",
+        "report_number": "2009-9",
+        "report_date": "2009-12-28",
+        "sha256": null,
+        "pdf_page_count": null,
+        "reading_scope": "Google Drive 커넥터의 PDF 텍스트 추출본 전체(표지, 조사자 명단, 사건 요약, 1~6장(전 쪽); 인쇄쪽 1~7 범위). 도해·회로도·사진·그래프 이미지 미확인, 비공개 구간 미복원.",
+        "verification": "PDF_READ_HASH_UNAVAILABLE"
+      },
+      "independence": {
+        "other_ai_outputs_seen": false,
+        "notes": "분석 입력은 공통 프롬프트 V1.0, 표준 JSON, 출력 스키마, 워크플로 문서, 중립 큐의 ROOT-029 항목, KINS 원본 보고서(Google Drive 텍스트 추출본)로 한정했다. 다른 AI의 사건 분석·취약속성·사실/교훈 원장·통합 Excel·등급평가위원회 자료·타 모델 폴더는 열람하지 않았다(Drive 검색 결과의 파일명만 확인). 참고: 세션 앞부분(다른 사건 ROOT-038)에서 교육용 영상 전사문 1건을 열람했으며 ROOT-029의 분석 근거로 사용하지 않았다."
+      },
+      "original_limitations": [
+        "원본 PDF 바이너리에 접근하지 못했다(Google Drive 직접 다운로드가 실행환경 프록시에서 차단됨). SHA-256을 계산하지 않았으며 source.sha256=null, verification=PDF_READ_HASH_UNAVAILABLE로 기록한다. 큐의 기대 SHA-256(67e06071…5cd8)은 비교 기준일 뿐 검증 완료로 간주하지 않는다.",
+        "Google Drive 파일 크기 340,760 bytes는 큐의 기대 크기와 일치하나(메타데이터 대조) 이것이 판본 동일성을 증명하지 않는다. Drive에는 같은 크기의 사본이 여러 개 있으며 사건 식별은 파일명이 아니라 표지 '2009-9호(090903W2)'와 본문으로 했다. Drive 검색 결과에 보인 다른 사건 파일은 열람하지 않았다.",
+        "PDF 물리 페이지 수와 쪽 매핑을 확인하지 못했다. 추출 텍스트의 인쇄 쪽번호는 최대 7이고 큐 기대 물리 페이지는 9이다. PDF 텍스트 추출이 가능했고 큐의 SHA-256·페이지(9)와 일치했다. 표지는 쪽번호가 없고 조사자 명단 면의 쪽 표기가 ‘- 2 -’로 개요 면과 중복되며 사건 요약 면 끝이 ‘- 1 -’이다. 붙임은 없다. 쪽수 차이를 보정하지 않는다. 모든 source_refs의 pdf_pages는 빈 배열이고 통합 시 판본·물리쪽 확인이 필요하다.",
+        "인쇄 쪽번호는 추출 텍스트의 '- N -' 표기를 각 면의 끝 표지로 보고 정했다(물리 페이지 = 인쇄쪽 + 2(표지, 조사자 명단 2면)로 추정한다. 면 끝 ‘- N -’ 표기를 기준으로 했다). 면 경계는 추출 순서에 의존하므로 ±1쪽 오차 가능성이 있다. 조사자 명단 면의 쪽 표기 중복으로 면 경계에 ±1쪽 불확실성이 있다.",
+        "분석은 Google Drive 커넥터의 PDF 텍스트 추출본에 기반하며 수식·그림·표·설정값이 일부 깨지거나 비공개 처리되어 있다. 표지부터 붙임 끝까지 전체 텍스트를 읽었다. 계통도, 점검 대상 CT 배치, 나이프스위치 구조 등 그림·사진은 이 보고서에 없다. 주석의 CT 점검 항목 수(CT 6개, 단자 18개)는 텍스트로 확인했다.",
+        "원본의 비공개 처리 구간(특이사항 없음)은 복원하지 않았다.",
+        "보고서 내 표기 차이를 보정하지 않고 기록만 했다: PCB7372 투입 시각을 사건 경위는 11:31, 3.가절은 11:32로 서술한다. 운전제한조건 번호를 경위는 3.10.1.2, 안전성 평가는 3.10.12로 적는다. 소외전원상실 시간은 SDG #2 전력공급 약 24분으로 서술되나 10:09:07~11:33:36은 약 84분이다.",
+        "D/I 후보는 AI의 독립 의견이며 전문가 승인이 아니다. 원인 D/R/C 분류는 AI 교육용 재분류이다(KINS 공식 근본원인 코드 체계는 원본에서 확인되지 않음). 보고서는 공식 규제기관 평가나 현장 작업지침이 아니다.",
+        "미선정(H/P/N)은 해당 속성이 양호하다는 의미가 아니다. N은 현재 원본에서 근거가 확인되지 않았음을 뜻한다. 이 사건은 계획예방정비 중 작업관리 실패가 근본원인이라는 KINS의 명확한 평가가 있으나 직접 원인은 예상하기 어려운 하드웨어 특성과의 결합이다. KINS 서술이 작업관리·문서·운전경험 반영·원인분석에 집중되어 WP1, WP3, CL1, PI2가 선정되었고 행동 수준의 서술(재확인 실패)은 후보로 두었다.",
+        "이 세션의 이전 사건(ROOT-038) 작업 초기에 사용자가 제공한 링크 1건이 원본 PDF가 아니라 해당 사건의 교육용 내레이션 영상이었고 그 전사문을 열람했다. ROOT-029와는 무관한 사건이며 ROOT-029 분석에는 사용하지 않았다. 독립성 판단은 사용자 결정이다."
+      ],
+      "metadata": {
+        "facts": 5,
+        "attributes": 40,
+        "fact_references": {
+          "references": 13,
+          "physical_nonempty": 0,
+          "printed_nonempty": 13,
+          "out_of_range_physical": 0
+        },
+        "attribute_references": {
+          "references": 23,
+          "physical_nonempty": 0,
+          "printed_nonempty": 23,
+          "out_of_range_physical": 0
+        }
+      },
+      "review_route": "RECOVER_HISTORICAL_BINDING_AND_ADJUDICATE_OTHER_CASE_EXPOSURE; IF_UNRESOLVED_CLEAN_RERUN",
+      "historical_binding_verified": false,
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-030",
+      "event_id": "060507U1",
+      "revision": "v1",
+      "review_pin": {
+        "path": "claude/cases/2006/060507U1/v1/review.json",
+        "blob": "f3ec2a4d94c97e9b4dc92d52c5d0653276819784",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "neutral_pdf": {
+        "size_bytes": 863091,
+        "physical_pages": 20,
+        "sha256": "b4a68f422f2e90d7c84e8d9cd6d8255c353bbd83a84c6e7459ec8d52fe0d0e2e"
+      },
+      "original_source": {
+        "filename": "2006-05-07_울진1호기 원자로냉각재계통 가열 중 부적절한 안전주입 발생.pdf",
+        "report_number": "2006-8",
+        "report_date": "2006-05-22",
+        "sha256": null,
+        "pdf_page_count": null,
+        "reading_scope": "Google Drive 커넥터의 PDF 텍스트 추출본 전체(표지, 조사자 명단, 사건 요약, 1~7장, 붙임 1(SOE)·붙임 5(안전주입 신호 논리) 텍스트; 인쇄쪽 1~18 범위). 도해·회로도·사진·그래프 이미지 미확인, 비공개 구간 미복원.",
+        "verification": "PDF_READ_HASH_UNAVAILABLE"
+      },
+      "independence": {
+        "other_ai_outputs_seen": false,
+        "notes": "분석 입력은 공통 프롬프트 V1.0, 표준 JSON, 출력 스키마, 워크플로 문서, 중립 큐의 ROOT-030 항목, KINS 원본 보고서(Google Drive 텍스트 추출본)로 한정했다. 다른 AI의 사건 분석·취약속성·사실/교훈 원장·통합 Excel·등급평가위원회 자료·타 모델 폴더는 열람하지 않았다(Drive 검색 결과의 파일명만 확인). 참고: 세션 앞부분(다른 사건 ROOT-038)에서 교육용 영상 전사문 1건을 열람했으며 ROOT-030의 분석 근거로 사용하지 않았다."
+      },
+      "original_limitations": [
+        "원본 PDF 바이너리에 접근하지 못했다(Google Drive 직접 다운로드가 실행환경 프록시에서 차단됨). SHA-256을 계산하지 않았으며 source.sha256=null, verification=PDF_READ_HASH_UNAVAILABLE로 기록한다. 큐의 기대 SHA-256(b4a68f42…0e2e)은 비교 기준일 뿐 검증 완료로 간주하지 않는다.",
+        "Google Drive 파일 크기 863,091 bytes는 큐의 기대 크기와 일치하나(메타데이터 대조) 이것이 판본 동일성을 증명하지 않는다. Drive에는 같은 크기의 사본이 여러 개 있으며 사건 식별은 파일명이 아니라 표지 '2006-8호(060507U1)'와 본문으로 했다. Drive 검색 결과에 보인 다른 사건 파일은 열람하지 않았다.",
+        "PDF 물리 페이지 수와 쪽 매핑을 확인하지 못했다. 추출 텍스트의 인쇄 쪽번호는 최대 18이고 큐 기대 물리 페이지는 20이다. PDF 텍스트 추출이 가능했고 큐의 SHA-256·페이지(20)와 일치했다. 표지와 조사자 명단 면은 쪽번호가 없고 사건 요약 면 끝이 ‘- 1 -’이다. 붙임 2(변수 거동 그래프), 붙임 3(현장 사진), 붙임 4(계통도), 붙임 6(운전모드별 이용 가능성 표), 붙임 7(EOP 화면)은 이미지·그림이라 확인하지 못했다. Drive에는 같은 크기의 복사본이 여럿 있었다. 쪽수 차이를 보정하지 않는다. 모든 source_refs의 pdf_pages는 빈 배열이고 통합 시 판본·물리쪽 확인이 필요하다.",
+        "인쇄 쪽번호는 추출 텍스트의 '- N -' 표기를 각 면의 끝 표지로 보고 정했다(물리 페이지 = 인쇄쪽 + 2(표지, 조사자 명단 2면)이다. 면 끝 ‘- N -’ 표기를 기준으로 했다). 면 경계는 추출 순서에 의존하므로 ±1쪽 오차 가능성이 있다. 면 경계에 ±1쪽 불확실성이 있다.",
+        "분석은 Google Drive 커넥터의 PDF 텍스트 추출본에 기반하며 수식·그림·표·설정값이 일부 깨지거나 비공개 처리되어 있다. 표지부터 붙임 끝까지 전체 텍스트를 읽었다. 붙임 2~4, 6, 7의 그래프·사진·계통도·표·화면은 이미지라 확인하지 못했다. 붙임 1 SOE는 태그 기록이며 일부만 해석했다.",
+        "원본의 비공개 처리 구간(특이사항 없음)은 복원하지 않았다.",
+        "보고서 내 표기 차이를 보정하지 않고 기록만 했다: 사건 요약은 교정 작업을 4월 18일로 서술하고 본문은 구두 지시 작업(밸브 닫음)을 4월 19일로 서술한다. 가열 시작 시각을 경위는 09:50, 본문은 09:30으로 적는다. 안전주입 발생 시각은 21:44:39이고 SOE는 21:43:42부터 기록한다.",
+        "D/I 후보는 AI의 독립 의견이며 전문가 승인이 아니다. 원인 D/R/C 분류는 AI 교육용 재분류이다(KINS 공식 근본원인 코드 체계는 원본에서 확인되지 않음). 보고서는 공식 규제기관 평가나 현장 작업지침이 아니다.",
+        "미선정(H/P/N)은 해당 속성이 양호하다는 의미가 아니다. N은 현재 원본에서 근거가 확인되지 않았음을 뜻한다. 이 사건은 KINS가 정비 작업자의 확인 미흡(구두 지시 작업)과 운전원의 대응 미숙(모드별 안전주입 신호 차단 오인)을 직접 원인으로 서술하고 T/S-EOP 불일치도 지적해 선정이 많지 않다. 문서·교육·작업관리 정도만 선정했고 판단·소통 영역은 후보이다.",
+        "이 세션의 이전 사건(ROOT-038) 작업 초기에 사용자가 제공한 링크 1건이 원본 PDF가 아니라 해당 사건의 교육용 내레이션 영상이었고 그 전사문을 열람했다. ROOT-030와는 무관한 사건이며 ROOT-030 분석에는 사용하지 않았다. 독립성 판단은 사용자 결정이다."
+      ],
+      "metadata": {
+        "facts": 5,
+        "attributes": 40,
+        "fact_references": {
+          "references": 17,
+          "physical_nonempty": 0,
+          "printed_nonempty": 17,
+          "out_of_range_physical": 0
+        },
+        "attribute_references": {
+          "references": 36,
+          "physical_nonempty": 0,
+          "printed_nonempty": 36,
+          "out_of_range_physical": 0
+        }
+      },
+      "review_route": "RECOVER_HISTORICAL_BINDING_AND_ADJUDICATE_OTHER_CASE_EXPOSURE; IF_UNRESOLVED_CLEAN_RERUN",
+      "historical_binding_verified": false,
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-031",
+      "event_id": "051106W1",
+      "revision": "v1",
+      "review_pin": {
+        "path": "claude/cases/2005/051106W1/v1/review.json",
+        "blob": "b13e3d47c06abb020240ca28db97e5b8e10c8002",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "neutral_pdf": {
+        "size_bytes": 1996480,
+        "physical_pages": 17,
+        "sha256": "32cd0b8a3ba57f7c9ee4c73c4bd7a71d2b61240dbca3eb5ab173dcab033440cb"
+      },
+      "original_source": {
+        "filename": "2005-11-06_월성1호기 비상발전기실 스프링클러 오작동에 의한 원자로건물 격리 신호 발생.pdf",
+        "report_number": "2005-14",
+        "report_date": "2005-11-10",
+        "sha256": null,
+        "pdf_page_count": null,
+        "reading_scope": "Google Drive 커넥터의 PDF 텍스트 추출본 전체(표지, 조사자 명단, 사건 요약, 1~6장, 붙임 2 텍스트; 인쇄쪽 1~17 범위). 도해·회로도·사진·그래프 이미지 미확인, 비공개 구간 미복원.",
+        "verification": "PDF_READ_HASH_UNAVAILABLE"
+      },
+      "independence": {
+        "other_ai_outputs_seen": false,
+        "notes": "분석 입력은 공통 프롬프트 V1.0, 표준 JSON, 출력 스키마, 워크플로 문서, 중립 큐의 ROOT-031 항목, KINS 원본 보고서(Google Drive 텍스트 추출본)로 한정했다. 다른 AI의 사건 분석·취약속성·사실/교훈 원장·통합 Excel·등급평가위원회 자료·타 모델 폴더는 열람하지 않았다(Drive 검색 결과의 파일명만 확인). 참고: 세션 앞부분(다른 사건 ROOT-038)에서 교육용 영상 전사문 1건을 열람했으며 ROOT-031의 분석 근거로 사용하지 않았다."
+      },
+      "original_limitations": [
+        "원본 PDF 바이너리에 접근하지 못했다(Google Drive 직접 다운로드가 실행환경 프록시에서 차단됨). SHA-256을 계산하지 않았으며 source.sha256=null, verification=PDF_READ_HASH_UNAVAILABLE로 기록한다. 큐의 기대 SHA-256(32cd0b8a…40cb)은 비교 기준일 뿐 검증 완료로 간주하지 않는다.",
+        "Google Drive 파일 크기 1,996,480 bytes는 큐의 기대 크기와 일치하나(메타데이터 대조) 이것이 판본 동일성을 증명하지 않는다. Drive에는 같은 크기의 사본이 여러 개 있으며 사건 식별은 파일명이 아니라 표지 '2005-14호(051106W1)'와 본문으로 했다. Drive 검색 결과에 보인 다른 사건 파일은 열람하지 않았다.",
+        "PDF 물리 페이지 수와 쪽 매핑을 확인하지 못했다. 추출 텍스트의 인쇄 쪽번호는 최대 17이고 큐 기대 물리 페이지는 17이다. PDF 텍스트 추출이 가능했고 큐의 SHA-256·페이지(17)와 일치했다. 표지(1쪽)와 조사자 명단(2쪽)은 쪽번호가 없고 사건 요약 면 끝이 ‘- 3 -’이어서 인쇄쪽은 PDF 물리쪽과 같다. 붙임 1(SOE, PDF 12~13쪽)은 텍스트 추출이 되지 않았고 붙임 3~5의 평면도·사진은 이미지라 확인하지 못했다. 쪽수 차이를 보정하지 않는다. 모든 source_refs의 pdf_pages는 빈 배열이고 통합 시 판본·물리쪽 확인이 필요하다.",
+        "인쇄 쪽번호는 추출 텍스트의 '- N -' 표기를 각 면의 끝 표지로 보고 정했다(물리 페이지 = 인쇄쪽이다(표지·명단 면이 번호 없이 1, 2쪽으로 계산됨). 면 끝 ‘- N -’ 표기를 기준으로 했다). 면 경계는 추출 순서에 의존하므로 ±1쪽 오차 가능성이 있다. 특이사항 없음(경계 일치 확인).",
+        "분석은 Google Drive 커넥터의 PDF 텍스트 추출본에 기반하며 수식·그림·표·설정값이 일부 깨지거나 비공개 처리되어 있다. 표지부터 붙임 끝까지 전체 텍스트를 읽었다. 붙임 1 SOE(텍스트 미추출), 붙임 3 평면도·침투 경로도, 붙임 4·5 현장 사진은 확인하지 못했다.",
+        "원본의 비공개 처리 구간(특이사항 없음)은 복원하지 않았다.",
+        "보고서 내 표기 차이를 보정하지 않고 기록만 했다: 사건 요약은 원자로건물 격리를 11.6 07:33에 해제했다고 서술하나 시간대별 경위는 09:21:35에 격리 신호가 해제되었다고 서술한다. 3장에 ‘라’ 항목이 두 번 있다(사건 후 기기 건전성 점검, 운전원 조치 사항 평가). 사건 요약의 방사선감시 패널 ‘P, Q 채널’과 3.라의 ‘P1/P2 및 Q1/Q2’ 표기가 다르다.",
+        "D/I 후보는 AI의 독립 의견이며 전문가 승인이 아니다. 원인 D/R/C 분류는 AI 교육용 재분류이다(KINS 공식 근본원인 코드 체계는 원본에서 확인되지 않음). 보고서는 공식 규제기관 평가나 현장 작업지침이 아니다.",
+        "미선정(H/P/N)은 해당 속성이 양호하다는 의미가 아니다. N은 현재 원본에서 근거가 확인되지 않았음을 뜻한다. 이 사건은 KINS가 노후 스프링클러 노즐 파손(추정)과 격실 간 소화수 침투 경로를 원인으로, 압력스위치 고착과 예비경보 부재를 경보 미발생 원인으로 서술하나 개인·조직의 행동 원인은 거의 서술하지 않았다. 문서 개선(WP3)만 직접 근거로 선정하고 설비·운전경험·원인분석은 후보로 두었다.",
+        "이 세션의 이전 사건(ROOT-038) 작업 초기에 사용자가 제공한 링크 1건이 원본 PDF가 아니라 해당 사건의 교육용 내레이션 영상이었고 그 전사문을 열람했다. ROOT-031와는 무관한 사건이며 ROOT-031 분석에는 사용하지 않았다. 독립성 판단은 사용자 결정이다."
+      ],
+      "metadata": {
+        "facts": 6,
+        "attributes": 40,
+        "fact_references": {
+          "references": 18,
+          "physical_nonempty": 0,
+          "printed_nonempty": 18,
+          "out_of_range_physical": 0
+        },
+        "attribute_references": {
+          "references": 22,
+          "physical_nonempty": 0,
+          "printed_nonempty": 22,
+          "out_of_range_physical": 0
+        }
+      },
+      "review_route": "RECOVER_HISTORICAL_BINDING_AND_ADJUDICATE_OTHER_CASE_EXPOSURE; IF_UNRESOLVED_CLEAN_RERUN",
+      "historical_binding_verified": false,
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-032",
+      "event_id": "031229Y5",
+      "revision": "v1",
+      "review_pin": {
+        "path": "claude/cases/2003/031229Y5/v1/review.json",
+        "blob": "94043b64f41db3874021dfe9627033eaf2bd4b71",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "neutral_pdf": {
+        "size_bytes": 287427,
+        "physical_pages": 14,
+        "sha256": "52201ea999e1c9f61b2b3130056ded81162abb492f839b00227024d689035a0c"
+      },
+      "original_source": {
+        "filename": "2003-12-29_영광5호기_탈염수_공급_모관_방사능_검출_원인_조사_위한_원자로_수동_정지.pdf",
+        "report_number": "2003-21",
+        "report_date": "2003-12-01",
+        "sha256": null,
+        "pdf_page_count": null,
+        "reading_scope": "Google Drive 커넥터의 PDF 텍스트 추출본 전체(표지, 조사자 명단, 사건 요약, 1~5장, 6·7장(‘추후 작성 예정’), 첨부 1·4 텍스트(OCR); 인쇄쪽 1~14 범위). 도해·회로도·사진·그래프 이미지 미확인, 비공개 구간 미복원.",
+        "verification": "PDF_READ_HASH_UNAVAILABLE"
+      },
+      "independence": {
+        "other_ai_outputs_seen": false,
+        "notes": "분석 입력은 공통 프롬프트 V1.0, 표준 JSON, 출력 스키마, 워크플로 문서, 중립 큐의 ROOT-032 항목, KINS 원본 보고서(Google Drive 텍스트 추출본)로 한정했다. 다른 AI의 사건 분석·취약속성·사실/교훈 원장·통합 Excel·등급평가위원회 자료·타 모델 폴더는 열람하지 않았다(Drive 검색 결과의 파일명만 확인). 참고: 세션 앞부분(다른 사건 ROOT-038)에서 교육용 영상 전사문 1건을 열람했으며 ROOT-032의 분석 근거로 사용하지 않았다."
+      },
+      "original_limitations": [
+        "원본 PDF 바이너리에 접근하지 못했다(Google Drive 직접 다운로드가 실행환경 프록시에서 차단됨). SHA-256을 계산하지 않았으며 source.sha256=null, verification=PDF_READ_HASH_UNAVAILABLE로 기록한다. 큐의 기대 SHA-256(52201ea9…5a0c)은 비교 기준일 뿐 검증 완료로 간주하지 않는다.",
+        "Google Drive 파일 크기 287,427 bytes는 큐의 기대 크기와 일치하나(메타데이터 대조) 이것이 판본 동일성을 증명하지 않는다. Drive에는 같은 크기의 사본이 여러 개 있으며 사건 식별은 파일명이 아니라 표지 '2003-21호(031229Y5)'와 본문으로 했다. Drive 검색 결과에 보인 다른 사건 파일은 열람하지 않았다.",
+        "PDF 물리 페이지 수와 쪽 매핑을 확인하지 못했다. 추출 텍스트의 인쇄 쪽번호는 최대 14이고 큐 기대 물리 페이지는 14이다. PDF에 텍스트 층이 없어 OCR(한국어)로 추출했으며 숫자·단위·밸브번호·방사능 수치가 많이 깨져 있다. 큐의 SHA-256·페이지(14)와 일치했다. 이 보고서는 ‘1차’ 보고서로 6장 개선·보완요구사항과 7장 결론이 ‘추후 작성 예정’이다. 발행일은 월만(2003. 12) 표기라 12월 1일로 부호화했다. 인쇄쪽 번호가 없어 PDF 물리쪽을 인쇄쪽으로 사용했다. 첨부 2·3(계통도, 사진)은 이미지이고 첨부 4(감시기 지시값)는 수치표라 해석하지 않았다. 쪽수 차이를 보정하지 않는다. 모든 source_refs의 pdf_pages는 빈 배열이고 통합 시 판본·물리쪽 확인이 필요하다.",
+        "인쇄 쪽번호는 추출 텍스트의 '- N -' 표기를 각 면의 끝 표지로 보고 정했다(인쇄쪽 번호가 없어 PDF 물리쪽을 인쇄쪽으로 사용한다(표지 1쪽, 명단 2쪽, 사건 요약 3쪽)). 면 경계는 추출 순서에 의존하므로 ±1쪽 오차 가능성이 있다. 인쇄쪽 번호가 없어 인용 쪽은 PDF 물리쪽이며 OCR 오류로 면 경계가 부정확할 수 있다.",
+        "분석은 Google Drive 커넥터의 PDF 텍스트 추출본에 기반하며 수식·그림·표·설정값이 일부 깨지거나 비공개 처리되어 있다. 표지부터 붙임 끝까지 전체 텍스트를 읽었다. 첨부 2 개략도, 첨부 3 사진, 첨부 4 감시기 지시값은 확인하지 못했다. 방사능 배출량·선량 수치와 밸브번호는 OCR 오류로 신뢰할 수 없어 본문에서 사용하지 않았다.",
+        "원본의 비공개 처리 구간(특이사항 없음)은 복원하지 않았다.",
+        "보고서 내 표기 차이를 보정하지 않고 기록만 했다: 사건 요약은 연간 유효선량이 기준치의 0.00156 %라고 서술하나 개요는 터빈건물 집수조 경로만 해당하고 우수관 집수조 경로는 계산 중이라고 서술한다. 사건 개요는 정지냉각 후단 ‘사고후 시료채취계통’ 세정 배관을 오염원으로 추정하나 3장은 12.22 정지냉각계통 운전 중 역류로 설명한다. 보고서 번호 칸의 사건ID는 OCR상 ‘0312295’이며 큐의 031229Y5와 같은 사건으로 확인했다.",
+        "D/I 후보는 AI의 독립 의견이며 전문가 승인이 아니다. 원인 D/R/C 분류는 AI 교육용 재분류이다(KINS 공식 근본원인 코드 체계는 원본에서 확인되지 않음). 보고서는 공식 규제기관 평가나 현장 작업지침이 아니다.",
+        "미선정(H/P/N)은 해당 속성이 양호하다는 의미가 아니다. N은 현재 원본에서 근거가 확인되지 않았음을 뜻한다. 이 보고서는 1차 보고서로 KINS가 원인·책임을 평가하지 않았고(결론 미작성) 오염 경로 추정과 환경 영향 평가, 후속 조사 항목만 서술한다. 따라서 선정 가능한 직접 근거가 부족해 설계·연결배관(WP2)만 후보로 선정하고 문제 파악(PI1)은 판단보류, 사업자의 수동 정지와 방사선 구역 관리는 긍정 사례로 분류했다.",
+        "이 세션의 이전 사건(ROOT-038) 작업 초기에 사용자가 제공한 링크 1건이 원본 PDF가 아니라 해당 사건의 교육용 내레이션 영상이었고 그 전사문을 열람했다. ROOT-032와는 무관한 사건이며 ROOT-032 분석에는 사용하지 않았다. 독립성 판단은 사용자 결정이다."
+      ],
+      "metadata": {
+        "facts": 4,
+        "attributes": 40,
+        "fact_references": {
+          "references": 13,
+          "physical_nonempty": 0,
+          "printed_nonempty": 13,
+          "out_of_range_physical": 0
+        },
+        "attribute_references": {
+          "references": 16,
+          "physical_nonempty": 0,
+          "printed_nonempty": 16,
+          "out_of_range_physical": 0
+        }
+      },
+      "review_route": "RECOVER_HISTORICAL_BINDING_AND_ADJUDICATE_OTHER_CASE_EXPOSURE; IF_UNRESOLVED_CLEAN_RERUN",
+      "historical_binding_verified": false,
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-033",
+      "event_id": "020405U4",
+      "revision": "v1",
+      "review_pin": {
+        "path": "claude/cases/2002/020405U4/v1/review.json",
+        "blob": "657ae0d2206eb0d3a60b3262ac04498186d0f312",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "neutral_pdf": {
+        "size_bytes": 1017134,
+        "physical_pages": 6,
+        "sha256": "a3dff667158b6c61f576f87221b4e458afd25e66ba3d31c712f3ea5aa4fc13cf"
+      },
+      "original_source": {
+        "filename": "2002-04-05_울진 4호기 증기발생기 세관 손상.pdf",
+        "report_number": "2002-02",
+        "report_date": "2002-04-05",
+        "sha256": null,
+        "pdf_page_count": null,
+        "reading_scope": "Google Drive 커넥터의 PDF 텍스트 추출본 전체(사건 제목·조사자 면, 사건 요약, 1~4장(전 쪽); 인쇄쪽 1~6 범위). 도해·회로도·사진·그래프 이미지 미확인, 비공개 구간 미복원.",
+        "verification": "PDF_READ_HASH_UNAVAILABLE"
+      },
+      "independence": {
+        "other_ai_outputs_seen": false,
+        "notes": "분석 입력은 공통 프롬프트 V1.0, 표준 JSON, 출력 스키마, 워크플로 문서, 중립 큐의 ROOT-033 항목, KINS 원본 보고서(Google Drive 텍스트 추출본)로 한정했다. 다른 AI의 사건 분석·취약속성·사실/교훈 원장·통합 Excel·등급평가위원회 자료·타 모델 폴더는 열람하지 않았다(Drive 검색 결과의 파일명만 확인). 참고: 세션 앞부분(다른 사건 ROOT-038)에서 교육용 영상 전사문 1건을 열람했으며 ROOT-033의 분석 근거로 사용하지 않았다."
+      },
+      "original_limitations": [
+        "원본 PDF 바이너리에 접근하지 못했다(Google Drive 직접 다운로드가 실행환경 프록시에서 차단됨). SHA-256을 계산하지 않았으며 source.sha256=null, verification=PDF_READ_HASH_UNAVAILABLE로 기록한다. 큐의 기대 SHA-256(a3dff667…13cf)은 비교 기준일 뿐 검증 완료로 간주하지 않는다.",
+        "Google Drive 파일 크기 1,017,134 bytes는 큐의 기대 크기와 일치하나(메타데이터 대조) 이것이 판본 동일성을 증명하지 않는다. Drive에는 같은 크기의 사본이 여러 개 있으며 사건 식별은 파일명이 아니라 표지 '2002-02호(020405U4)'와 본문으로 했다. Drive 검색 결과에 보인 다른 사건 파일은 열람하지 않았다.",
+        "PDF 물리 페이지 수와 쪽 매핑을 확인하지 못했다. 추출 텍스트의 인쇄 쪽번호는 최대 6이고 큐 기대 물리 페이지는 6이다. PDF에 텍스트 층이 없어 OCR(한국어)로 추출했으며 숫자·단위·절차 번호가 많이 깨져 있다. 큐의 SHA-256·페이지(6)와 일치했다. PDF는 사건 제목·조사자 면으로 시작하고 표지 면이 없으며 발행일이 서술되지 않아 보고서 날짜는 사건발생일(2002-04-05)로 부호화했다. 인쇄쪽 번호가 없어 PDF 물리쪽을 인쇄쪽으로 사용했다. 이 보고서는 세관 손상 근본원인과 개선요구가 ‘추후 확인’으로 남아 있는 예비 성격이다. 쪽수 차이를 보정하지 않는다. 모든 source_refs의 pdf_pages는 빈 배열이고 통합 시 판본·물리쪽 확인이 필요하다.",
+        "인쇄 쪽번호는 추출 텍스트의 '- N -' 표기를 각 면의 끝 표지로 보고 정했다(인쇄쪽 번호가 없어 PDF 물리쪽을 인쇄쪽으로 사용한다(1쪽 사건 제목·조사자, 2쪽 사건 요약)). 면 경계는 추출 순서에 의존하므로 ±1쪽 오차 가능성이 있다. 인쇄쪽 번호가 없어 인용 쪽은 PDF 물리쪽이며 OCR 오류로 면 경계가 부정확할 수 있다.",
+        "분석은 Google Drive 커넥터의 PDF 텍스트 추출본에 기반하며 수식·그림·표·설정값이 일부 깨지거나 비공개 처리되어 있다. 표지부터 붙임 끝까지 전체 텍스트를 읽었다. 누설량·누설률·붕소농도·방사능 수치는 OCR 오류로 판독이 불가능하거나 불확실해 본문에서 사용하지 않았다. 첨부·그림은 이 PDF에 없다.",
+        "원본의 비공개 처리 구간(특이사항 없음)은 복원하지 않았다.",
+        "보고서 내 표기 차이를 보정하지 않고 기록만 했다: 사건 요약은 ‘세관파단 사고’, 18:40 취출수 방사선감시기 경보, 18:49 안전주입 수동 작동, 다음 날 13:25 저온정지 도달로 서술하나, 경위는 18:46 경보와 4.6 02:58 정지냉각계통 운전으로 서술한다. 제목은 ‘세관 손상’, 요약은 ‘세관 파단’, 3장은 ‘세관 누설’로 용어가 다르다.",
+        "D/I 후보는 AI의 독립 의견이며 전문가 승인이 아니다. 원인 D/R/C 분류는 AI 교육용 재분류이다(KINS 공식 근본원인 코드 체계는 원본에서 확인되지 않음). 보고서는 공식 규제기관 평가나 현장 작업지침이 아니다.",
+        "미선정(H/P/N)은 해당 속성이 양호하다는 의미가 아니다. N은 현재 원본에서 근거가 확인되지 않았음을 뜻한다. 이 보고서는 증기발생기 세관 손상의 원인이 확정되지 않은 예비 성격이고 KINS는 운전원 조치가 적절했다고 평가했으며 조직·행동 원인을 서술하지 않았다. 따라서 선정이 없고 절차 준수(WP4)만 긍정 사례로 분류했다.",
+        "이 세션의 이전 사건(ROOT-038) 작업 초기에 사용자가 제공한 링크 1건이 원본 PDF가 아니라 해당 사건의 교육용 내레이션 영상이었고 그 전사문을 열람했다. ROOT-033와는 무관한 사건이며 ROOT-033 분석에는 사용하지 않았다. 독립성 판단은 사용자 결정이다."
+      ],
+      "metadata": {
+        "facts": 5,
+        "attributes": 40,
+        "fact_references": {
+          "references": 13,
+          "physical_nonempty": 0,
+          "printed_nonempty": 13,
+          "out_of_range_physical": 0
+        },
+        "attribute_references": {
+          "references": 3,
+          "physical_nonempty": 0,
+          "printed_nonempty": 3,
+          "out_of_range_physical": 0
+        }
+      },
+      "review_route": "RECOVER_HISTORICAL_BINDING_AND_ADJUDICATE_OTHER_CASE_EXPOSURE; IF_UNRESOLVED_CLEAN_RERUN",
+      "historical_binding_verified": false,
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-034",
+      "event_id": "001117K1",
+      "revision": "v1",
+      "review_pin": {
+        "path": "claude/cases/2000/001117K1/v1/review.json",
+        "blob": "93d2e90ef7eec61c5fe5e32251bdd781fe87df92",
+        "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+      },
+      "neutral_pdf": {
+        "size_bytes": 924278,
+        "physical_pages": 8,
+        "sha256": "cf7f06887e0bcd6ec8fba8b3f7c3502513db866bff518a05bb16de330e1016a0"
+      },
+      "original_source": {
+        "filename": "2000-11-17_계획예방정비중 증기발생기 저저 수위 시험신호에 의한 원자로 정지.pdf",
+        "report_number": "00-001-00",
+        "report_date": "2000-11-17",
+        "sha256": null,
+        "pdf_page_count": null,
+        "reading_scope": "Google Drive 커넥터의 PDF 텍스트 추출본 전체(제출 공문, 표지, 세부 고장내용, 안전성평가, 근본원인·시정조치, 재발방지, 교훈, 붙임 목록(전 쪽); 인쇄쪽 1~8 범위). 도해·회로도·사진·그래프 이미지 미확인, 비공개 구간 미복원.",
+        "verification": "PDF_READ_HASH_UNAVAILABLE"
+      },
+      "independence": {
+        "other_ai_outputs_seen": false,
+        "notes": "분석 입력은 공통 프롬프트 V1.0, 표준 JSON, 출력 스키마, 워크플로 문서, 중립 큐의 ROOT-034 항목, KINS 원본 보고서(Google Drive 텍스트 추출본)로 한정했다. 다른 AI의 사건 분석·취약속성·사실/교훈 원장·통합 Excel·등급평가위원회 자료·타 모델 폴더는 열람하지 않았다(Drive 검색 결과의 파일명만 확인). 참고: 세션 앞부분(다른 사건 ROOT-038)에서 교육용 영상 전사문 1건을 열람했으며 ROOT-034의 분석 근거로 사용하지 않았다."
+      },
+      "original_limitations": [
+        "원본 PDF 바이너리에 접근하지 못했다(Google Drive 직접 다운로드가 실행환경 프록시에서 차단됨). SHA-256을 계산하지 않았으며 source.sha256=null, verification=PDF_READ_HASH_UNAVAILABLE로 기록한다. 큐의 기대 SHA-256(cf7f0688…16a0)은 비교 기준일 뿐 검증 완료로 간주하지 않는다.",
+        "Google Drive 파일 크기 924,278 bytes는 큐의 기대 크기와 일치하나(메타데이터 대조) 이것이 판본 동일성을 증명하지 않는다. Drive에는 같은 크기의 사본이 여러 개 있으며 사건 식별은 파일명이 아니라 표지 '00-001-00호(001117K1)'와 본문으로 했다. Drive 검색 결과에 보인 다른 사건 파일은 열람하지 않았다.",
+        "PDF 물리 페이지 수와 쪽 매핑을 확인하지 못했다. 추출 텍스트의 인쇄 쪽번호는 최대 8이고 큐 기대 물리 페이지는 8이다. 이 문서는 KINS 조사보고서가 아니라 한국전력공사 원자력발전처가 고시 제96-25호에 따라 한국원자력안전기술원에 제출한 ‘원자력 관계시설 사고·고장 보고서’이다. PDF에 텍스트 층이 없어 OCR(한국어)로 추출했고 숫자·문서번호·절차번호가 많이 깨져 있다. 큐의 SHA-256·페이지(8)와 일치했다. 보고서 번호는 큐의 ‘00-001-00’을 사용한다(OCR상 ‘049’ 등 불일치). 문서 작성일이 판독되지 않아 보고서 날짜는 사건발생일(2000-11-17)로 부호화했다. 인쇄쪽 번호가 없어 PDF 물리쪽을 인쇄쪽으로 사용했다. 붙임 1(소내 전산기 기록)은 OCR로 판독 불가이고 붙임 2(보호계통 논리도)는 도면이다. 쪽수 차이를 보정하지 않는다. 모든 source_refs의 pdf_pages는 빈 배열이고 통합 시 판본·물리쪽 확인이 필요하다.",
+        "인쇄 쪽번호는 추출 텍스트의 '- N -' 표기를 각 면의 끝 표지로 보고 정했다(인쇄쪽 번호가 없어 PDF 물리쪽을 인쇄쪽으로 사용한다(1쪽 제출 공문, 2쪽 표지)). 면 경계는 추출 순서에 의존하므로 ±1쪽 오차 가능성이 있다. 인쇄쪽 번호가 없어 인용 쪽은 PDF 물리쪽이며 OCR 오류로 면 경계가 부정확할 수 있다.",
+        "분석은 Google Drive 커넥터의 PDF 텍스트 추출본에 기반하며 수식·그림·표·설정값이 일부 깨지거나 비공개 처리되어 있다. 표지부터 붙임 끝까지 전체 텍스트를 읽었다. 붙임 1(소내 전산기 기록)은 OCR로 판독 불가이고 붙임 2(원자로 보호계통 논리도)는 도면이라 확인하지 못했다.",
+        "원본의 비공개 처리 구간(특이사항 없음)은 복원하지 않았다.",
+        "보고서 내 표기 차이를 보정하지 않고 기록만 했다: 원자로 출력을 개요는 2 %로, 진행 과정 앞부분은 ‘저출력(5 % 또는 6 %)’ 특성시험으로 서술하며 OCR 오류로 수치가 불확실하다. 11.17 일정에서 17:00 영출력 특성시험 완료와 원자로 정지, 19:25 임계, 20:43 정지의 순서가 OCR 오류로 일부 불분명하다.",
+        "D/I 후보는 AI의 독립 의견이며 전문가 승인이 아니다. 원인 D/R/C 분류는 AI 교육용 재분류이다(KINS 공식 근본원인 코드 체계는 원본에서 확인되지 않음). 보고서는 공식 규제기관 평가나 현장 작업지침이 아니다.",
+        "미선정(H/P/N)은 해당 속성이 양호하다는 의미가 아니다. N은 현재 원본에서 근거가 확인되지 않았음을 뜻한다. 이 문서는 원전운영자 제출 보고서로 KINS의 독립 조사·평가가 없고 사업자 서술(절차서 불명확, 운전원 인지 부족)만 있다. 따라서 문서(WP3)만 선정하고 교육(CL4)·작업계획(WP1)은 후보로 두었으며 시정조치는 긍정 사례로 분류했다.",
+        "이 세션의 이전 사건(ROOT-038) 작업 초기에 사용자가 제공한 링크 1건이 원본 PDF가 아니라 해당 사건의 교육용 내레이션 영상이었고 그 전사문을 열람했다. ROOT-034와는 무관한 사건이며 ROOT-034 분석에는 사용하지 않았다. 독립성 판단은 사용자 결정이다."
+      ],
+      "metadata": {
+        "facts": 5,
+        "attributes": 40,
+        "fact_references": {
+          "references": 10,
+          "physical_nonempty": 0,
+          "printed_nonempty": 10,
+          "out_of_range_physical": 0
+        },
+        "attribute_references": {
+          "references": 12,
+          "physical_nonempty": 0,
+          "printed_nonempty": 12,
+          "out_of_range_physical": 0
+        }
+      },
+      "review_route": "RECOVER_HISTORICAL_BINDING_AND_ADJUDICATE_OTHER_CASE_EXPOSURE; IF_UNRESOLVED_CLEAN_RERUN",
+      "historical_binding_verified": false,
+      "semantic_evidence_review": "PENDING",
+      "independent_qa": "PENDING",
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    }
+  ],
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false
+}
