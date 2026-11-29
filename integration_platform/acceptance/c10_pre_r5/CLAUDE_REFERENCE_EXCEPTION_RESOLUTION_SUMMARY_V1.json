@@ -1,0 +1,85 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R5-C2",
+  "status": "ALL124_EXCEPTION_LOCATORS_PREPARED_RESOLVER_UNIT_TESTED_NO_GO",
+  "date": "2026-11-29",
+  "source_ref": "62ea75285f1e108678bd82a9e65d449449e4f285",
+  "pins": [
+    {
+      "path": "integration_platform/acceptance/c10_pre_r5/CLAUDE_REFERENCE_CANDIDATE_SUMMARY_V1.json",
+      "blob": "9e0d97001a44edde9fc013cc1c7ad82b36eb35f8"
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r5/CLAUDE_REFERENCE_EXCEPTION_LOCATORS_V1.json",
+      "blob": "3690cff8b83f76e54586dd36ea480f9cf895c858"
+    },
+    {
+      "path": "integration_platform/tools/r5_page_resolver.py",
+      "blob": "45cb0e487bb197853c165271b2d596e03c9b5653"
+    },
+    {
+      "path": "integration_platform/tools/test_r5_page_resolver.py",
+      "blob": "c674bbc3e569f9ca97a1681d03733ba69242cbdb"
+    }
+  ],
+  "counts": {
+    "original_references": 2257,
+    "prior_unique_numeric_references": 2133,
+    "exception_references": 124,
+    "section_locator_candidates": 11,
+    "legacy_ordinal_candidates": 103,
+    "broad_or_ambiguous_references": 10,
+    "proposed_locator_coverage": 2247,
+    "section_number_warnings": 18,
+    "semantic_verified": 0,
+    "approved": 0,
+    "eligible": 0
+  },
+  "checks": [
+    {
+      "name": "all 124 exact reference keys",
+      "pass": true
+    },
+    {
+      "name": "preserve sections and original printed labels",
+      "pass": true
+    },
+    {
+      "name": "candidate bounds and observed sections",
+      "pass": true
+    },
+    {
+      "name": "114 narrowed, 10 broad or ambiguous",
+      "pass": true
+    },
+    {
+      "name": "18 section-number warning records retained",
+      "pass": true
+    },
+    {
+      "name": "all approval flags false",
+      "pass": true
+    },
+    {
+      "name": "local-tested module and test git blobs match",
+      "pass": true
+    }
+  ],
+  "local_unit_tests": {
+    "command": "cd integration_platform/tools && python -m unittest -v test_r5_page_resolver",
+    "executed_in": "isolated local copy; git blob match verified",
+    "passed": 16,
+    "failed": 0,
+    "actual_full_corpus_python_replay": false
+  },
+  "limitations": [
+    "114 narrowed candidates not approved; 10 broad/ambiguous references need manual content matching. ROOT-034 18 section-number differences and original identity issues remain recorded.",
+    "Python resolver operates on neutral numeric/form map only, not manual locator supplement; accepts facts/attributes review.json shape, not ChatGPT normalized packet shape; caller must supply pinned inputs. Does not check Git blob identity or execute full actual-corpus replay. Unit tests synthetic only.",
+    "No full semantic source audit, original-run provenance proof, independent QA, integration runtime regression, DB import or main merge."
+  ],
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false,
+  "main_merge": false,
+  "next": "C10_PRE_R5_D_CHATGPT_GEMINI_REFERENCE_CROSSCHECK_AND_RESOLVER_REPLAY"
+}
