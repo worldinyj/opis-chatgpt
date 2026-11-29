@@ -2,8 +2,8 @@
   "track": "C",
   "branch": "develop/integration-platform",
   "source_ref": "fa145c17aff92e3ccf21ded05d0e85f545b0ab22",
-  "phase": "C10-PRE-R5-A_NEUTRAL_PAGE_LABEL_CENSUS",
-  "status": "NEUTRAL_PAGE_LABEL_CENSUS_AND_VISUAL_PILOT_NO_GO",
+  "phase": "C10-PRE-R5-B_NEUTRAL_PAGE_LABEL_VISUAL_SUPPLEMENT",
+  "status": "ALL_PRIOR_NULL_PAGES_VISUALLY_REVIEWED_DUPLICATE_SECTIONS_LOCATED_NO_GO",
   "completed": [
     "C01",
     "C02",
@@ -46,9 +46,10 @@
     "C10_PRE_R4_D_P2_EVIDENCE_PREPARATION",
     "C10_PRE_R4_E_P3_EVIDENCE_PREPARATION",
     "C10_PRE_R4_ALL114_REVIEW_PREPARATION",
-    "C10_PRE_R5_A_ALL38_NEUTRAL_PAGE_LABEL_CENSUS_AND_VISUAL_PILOT"
+    "C10_PRE_R5_A_ALL38_NEUTRAL_PAGE_LABEL_CENSUS_AND_VISUAL_PILOT",
+    "C10_PRE_R5_B_UNRESOLVED_PAGE_LABELS_AND_DUPLICATE_SECTION_LOCATORS"
   ],
-  "next": "C10_PRE_R5_B_UNRESOLVED_PAGE_LABELS_AND_SECTION_DISAMBIGUATION",
+  "next": "C10_PRE_R5_C_CLAUDE_REFERENCE_PAGE_RESOLUTION_PILOT",
   "actual_data_import": false,
   "tests_executed": true,
   "approved": false,
@@ -300,5 +301,16 @@
   "c10_pre_r5_a_duplicate_reports": 5,
   "c10_pre_r5_a_zero_label_reports": 7,
   "c10_pre_r5_a_summary": "integration_platform/acceptance/c10_pre_r5/NEUTRAL_PAGE_LABEL_CENSUS_V1.json",
-  "c10_pre_r5_a_summary_blob": "b34857e9406baa468f0945433cf20ab5b8b213da"
+  "c10_pre_r5_a_summary_blob": "b34857e9406baa468f0945433cf20ab5b8b213da",
+  "c10_pre_r5_b_missing_pages_reviewed": 132,
+  "c10_pre_r5_b_duplicate_pages_reviewed": 10,
+  "c10_pre_r5_b_new_numeric_labels": 36,
+  "c10_pre_r5_b_new_form_labels": 5,
+  "c10_pre_r5_b_numeric_label_total": 945,
+  "c10_pre_r5_b_all_label_total": 950,
+  "c10_pre_r5_b_no_label_observed": 91,
+  "c10_pre_r5_b_duplicate_groups_scoped": 5,
+  "c10_pre_r5_b_checks_passed": 8,
+  "c10_pre_r5_b_summary": "integration_platform/acceptance/c10_pre_r5/NEUTRAL_PAGE_LABEL_VISUAL_SUPPLEMENT_V1.json",
+  "c10_pre_r5_b_summary_blob": "8d8682007e795898c90cb0762b67412738fb022c"
 }
