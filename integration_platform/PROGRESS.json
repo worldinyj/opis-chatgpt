@@ -2,8 +2,8 @@
   "track": "C",
   "branch": "develop/integration-platform",
   "source_ref": "fa145c17aff92e3ccf21ded05d0e85f545b0ab22",
-  "phase": "C10-PRE-R5-E1_EXCEPTION_TRIAGE_AND_ADAPTER",
-  "status": "ALL431_EXCEPTION_ROUTES_PREPARED_ADAPTER_UNIT_TESTED_NO_GO",
+  "phase": "C10-PRE-R5-E2A_RAW_REPLAY_READINESS",
+  "status": "RAW_REPLAY_RUNNER_READY_FULL_CORPUS_EXECUTION_BLOCKED_NO_GO",
   "completed": [
     "C01",
     "C02",
@@ -51,9 +51,10 @@
     "C10_PRE_R5_C_ALL38_CLAUDE_REFERENCE_PAGE_CANDIDATES",
     "C10_PRE_R5_C2_ALL124_EXCEPTION_LOCATORS_AND_RESOLVER_UNIT_TESTS",
     "C10_PRE_R5_D_ALL76_CROSSCHECKS_AND_CLAUDE_NUMBER_PATTERN_REPLAY",
-    "C10_PRE_R5_E1_ALL431_EXCEPTION_ROUTES_AND_ADAPTER_UNIT_TESTS"
+    "C10_PRE_R5_E1_ALL431_EXCEPTION_ROUTES_AND_ADAPTER_UNIT_TESTS",
+    "C10_PRE_R5_E2A_RAW_REPLAY_RUNNER_AND_FOCUSED_LOCATORS"
   ],
-  "next": "C10_PRE_R5_E2_RAW_JSON_ADAPTER_REPLAY_AND_EXCEPTION_FOCUS",
+  "next": "C10_PRE_R5_E2B_EXECUTE_PINNED_RAW_REPLAY_AND_COMPARE_OUTPUTS",
   "actual_data_import": false,
   "tests_executed": true,
   "approved": false,
@@ -362,5 +363,14 @@
   "c10_pre_r5_e1_checks_passed": 9,
   "c10_pre_r5_e1_actual_full_raw_json_pipeline_replay": false,
   "c10_pre_r5_e1_summary": "integration_platform/acceptance/c10_pre_r5/CROSS_MODEL_EXCEPTION_TRIAGE_AND_ADAPTER_SUMMARY_V1.json",
-  "c10_pre_r5_e1_summary_blob": "801df02b9e79e6eb74a6893f31c1e02d6e640fca"
+  "c10_pre_r5_e1_summary_blob": "801df02b9e79e6eb74a6893f31c1e02d6e640fca",
+  "c10_pre_r5_e2a_manifest_cases": 114,
+  "c10_pre_r5_e2a_expected_references": 4635,
+  "c10_pre_r5_e2a_expected_claude_overlays": 124,
+  "c10_pre_r5_e2a_focus_locator_checks": 4,
+  "c10_pre_r5_e2a_synthetic_git_checks_passed": 7,
+  "c10_pre_r5_e2a_raw_actual_cases_executed": 0,
+  "c10_pre_r5_e2a_full_corpus_execution": false,
+  "c10_pre_r5_e2a_summary": "integration_platform/acceptance/c10_pre_r5/RAW_JSON_REPLAY_READINESS_SUMMARY_V1.json",
+  "c10_pre_r5_e2a_summary_blob": "2a419285fc51666b2446485bc72447cb65853e1d"
 }
