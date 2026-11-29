@@ -1,0 +1,213 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R4-C",
+  "scope": "NEUTRAL_IDENTITY_EVIDENCE_ONLY",
+  "date": "2026-11-29",
+  "pins": [
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/SUBMISSION_DISPOSITION_PROTOCOL_V1.json",
+      "blob": "81ad8e08afe7a8a614bf2c4693a53cee682bf53c",
+      "ref": "c85c740f9f02ea0ecd0ede0f1622eb2159dbd485"
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r3/NEUTRAL_PDF_BINARY_CENSUS_V1.json",
+      "blob": "90a76383e5270c6ac09e55eadae6a91c964c9267",
+      "ref": "c85c740f9f02ea0ecd0ede0f1622eb2159dbd485"
+    },
+    {
+      "path": "index/independent_source_queue_v1.json",
+      "blob": "8336cf23bcfda080d1856d6ef5143b70e18e8235",
+      "ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e"
+    }
+  ],
+  "records": [
+    {
+      "queue_id": "ROOT-005",
+      "event_id": "250314SH2",
+      "baseline_report_number": "2025-03",
+      "source_sha256": "c79f5dab8a197d8b17e0addb985cf4a43640f610a74e0d5b188576dfc2589d4f",
+      "size_bytes": 997678,
+      "physical_pages": 35,
+      "measurement_match": true,
+      "inspection": "PDF_TEXT",
+      "evidence": [
+        {
+          "page": 1,
+          "field": "표지 제목 날짜",
+          "value": "2024.03.14."
+        },
+        {
+          "page": 1,
+          "field": "보고서 번호 및 발행일",
+          "value": "2025-03호(250314SH2), 2025.08.13."
+        },
+        {
+          "page": 2,
+          "field": "조사 및 서류검토 기간",
+          "value": "2025.03.14.~2025.08.13."
+        },
+        {
+          "page": 3,
+          "field": "발견 일시 및 호기",
+          "value": "2025.03.14., 신한울2호기"
+        }
+      ],
+      "assessment": "표지 연도 오기 가능성이 강하지만 발행기관 정정 확인 또는 권한 있는 검토자의 예외승인 필요. 기준 날짜 변경하지 않음.",
+      "required_authoritative_evidence": "KINS 발행 원장 또는 OPIS 공식 사건 상세 및 정정 이력",
+      "authoritative_evidence_obtained": false,
+      "identity_gate": "HOLD_PENDING_AUTHORIZED_RESOLUTION",
+      "decision": null,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-017",
+      "event_id": "150903K4",
+      "baseline_report_number": "2015-05",
+      "source_sha256": "e84f694b3a279a4bbd801bc85a227fad9aa3f38d7021b9477bf13038e37e0901",
+      "size_bytes": 183781,
+      "physical_pages": 10,
+      "measurement_match": true,
+      "inspection": "PDF_TEXT",
+      "evidence": [
+        {
+          "page": 1,
+          "field": "표지 보고서 번호",
+          "value": "2015-05호(150903K4)"
+        },
+        {
+          "page": 2,
+          "field": "본문 보고서 번호",
+          "value": "2015-4호(150903K4)"
+        },
+        {
+          "page": 2,
+          "field": "발생일 및 호기",
+          "value": "2015.09.03., 고리4호기"
+        },
+        {
+          "page": 1,
+          "field": "발행일",
+          "value": "2015.09.14."
+        }
+      ],
+      "assessment": "사건은 일치하나 번호 차이는 단순 선행 0 차이가 아님. 두 값을 보존.",
+      "required_authoritative_evidence": "KINS 발행 원장 또는 해당 보고서 번호 공식 정정 확인",
+      "authoritative_evidence_obtained": false,
+      "identity_gate": "HOLD_PENDING_AUTHORIZED_RESOLUTION",
+      "decision": null,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-035",
+      "event_id": "990323Y2",
+      "baseline_report_number": "1402-99-02",
+      "source_sha256": "13d80baa4e31bb0bea57852824c684ae244783e43b5176dac64feba698f95407",
+      "size_bytes": 905688,
+      "physical_pages": 1,
+      "measurement_match": true,
+      "inspection": "ALL_PAGES_VISUAL_RENDER",
+      "evidence": [
+        {
+          "page": 1,
+          "field": "인쇄 관리번호",
+          "value": "1402-99-02"
+        },
+        {
+          "page": 1,
+          "field": "인쇄 발생일",
+          "value": "1999.03.23."
+        },
+        {
+          "page": 1,
+          "field": "수기 주석",
+          "value": "영광 2호기(판독)"
+        }
+      ],
+      "assessment": "수기 주석은 정식 발행 정보와 구분. 별도 사건번호 및 인쇄된 호기 미확인.",
+      "required_authoritative_evidence": "1999년 사고고장 목록에서 관리번호·발생일·제목·호기 대조",
+      "authoritative_evidence_obtained": false,
+      "identity_gate": "HOLD_PENDING_AUTHORIZED_RESOLUTION",
+      "decision": null,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-036",
+      "event_id": "970117-1502",
+      "baseline_report_number": "1502-97-02",
+      "source_sha256": "77c64ecd353163f6ae8b8ee108588eb850dd1ac38a9aff0bd913b2b53788ecee",
+      "size_bytes": 502360,
+      "physical_pages": 2,
+      "measurement_match": true,
+      "inspection": "ALL_PAGES_VISUAL_RENDER",
+      "evidence": [
+        {
+          "page": 1,
+          "field": "인쇄 관리번호 및 발생일",
+          "value": "1502-97-02, 1997.01.17."
+        },
+        {
+          "page": 2,
+          "field": "인쇄 관리번호 및 발생일",
+          "value": "1502-97-02, 1997.01.17."
+        },
+        {
+          "page": 1,
+          "field": "발전소·호기",
+          "value": null
+        },
+        {
+          "page": 2,
+          "field": "발전소·호기",
+          "value": null
+        }
+      ],
+      "assessment": "두 페이지는 같은 관리번호의 사건 요약. 발전소/호기는 관리번호나 출력값으로 추정하지 않음.",
+      "required_authoritative_evidence": "1997년 사고고장 목록 또는 관리번호-호기 공식 대응표",
+      "authoritative_evidence_obtained": false,
+      "identity_gate": "HOLD_PENDING_AUTHORIZED_RESOLUTION",
+      "decision": null,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-037",
+      "event_id": "941020-1301",
+      "baseline_report_number": "1301-1994-02",
+      "source_sha256": "6a20318b90cbc8e50836467dd741a9f8d56ad710fb8f1bf301e8d4af5922b23f",
+      "size_bytes": 295684,
+      "physical_pages": 1,
+      "measurement_match": true,
+      "inspection": "ALL_PAGES_VISUAL_RENDER",
+      "evidence": [
+        {
+          "page": 1,
+          "field": "인쇄 보고서 번호 및 발생일",
+          "value": "1301-1994-02, 1994.10.20."
+        },
+        {
+          "page": 1,
+          "field": "발전소·호기",
+          "value": null
+        }
+      ],
+      "assessment": "발전소/호기 직접 표기 없음. 설비 종류나 발전기 출력만으로 확정 금지.",
+      "required_authoritative_evidence": "1994년 사고고장 목록 또는 보고번호-호기 공식 대응표",
+      "authoritative_evidence_obtained": false,
+      "identity_gate": "HOLD_PENDING_AUTHORIZED_RESOLUTION",
+      "decision": null,
+      "eligible": false
+    }
+  ],
+  "counts": {
+    "events": 5,
+    "affected_submission_rows": 15,
+    "remeasured": 5,
+    "match": 5,
+    "resolved": 0
+  },
+  "limitations": [
+    "No official issuer register or correction obtained; do not infer missing identities. PDF bytes unchanged. Reviewer decisions not made."
+  ],
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false
+}
