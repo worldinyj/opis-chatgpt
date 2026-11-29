@@ -1,0 +1,352 @@
+queue_id,owner_kind,owner_id,ref_index,printed_page_status,pdf_consistency_status,match_quality,extra_page_count,extra_page_ratio,broad_citation_candidate,pdf_consistency_reason
+ROOT-001,ATTRIBUTE,CL1,1,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,2,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,ATTRIBUTE,CL2,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,2,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,ATTRIBUTE,CL4,1,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,ATTRIBUTE,CL4,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,2,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,ATTRIBUTE,CO3,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.1111111111111111,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,ATTRIBUTE,LA2,3,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,2,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,ATTRIBUTE,LA5,1,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,2,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,ATTRIBUTE,LA7,1,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.16666666666666666,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,ATTRIBUTE,LA7,3,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,2,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,ATTRIBUTE,PI1,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,2,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,ATTRIBUTE,QA2,1,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,ATTRIBUTE,QA4,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,ATTRIBUTE,WP1,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,ATTRIBUTE,WP2,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.16666666666666666,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,ATTRIBUTE,WP3,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.16666666666666666,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,ATTRIBUTE,WP4,4,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,FACT,GEMINI-F01,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.5,True,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,FACT,GEMINI-F07,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,FACT,GEMINI-F08,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.16666666666666666,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,FACT,GEMINI-F13,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.1111111111111111,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-001,FACT,GEMINI-F14,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,2,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-004,ATTRIBUTE,CL1,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,CL2,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,CL3,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,CL4,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,CO1,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,CO3,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,DM1,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,DM2,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,DM3,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,LA1,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,LA4,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,LA5,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,LA6,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,LA7,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,LA8,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,PA1,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,PA2,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,PA3,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,PI1,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,PI2,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,PI3,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,PI4,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,QA1,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,QA2,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,QA3,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,QA4,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,WP1,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,WP2,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,WP3,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,ATTRIBUTE,WP4,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,FACT,GEMINI-F01,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-004,FACT,GEMINI-F02,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,FACT,GEMINI-F03,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-004,FACT,GEMINI-F04,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,FACT,GEMINI-F05,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,FACT,GEMINI-F06,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,FACT,GEMINI-F07,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,FACT,GEMINI-F08,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,FACT,GEMINI-F09,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,FACT,GEMINI-F10,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,FACT,GEMINI-F11,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,FACT,GEMINI-F12,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,FACT,GEMINI-F13,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-004,FACT,GEMINI-F14,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,FACT,GEMINI-F15,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,FACT,GEMINI-F16,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,FACT,GEMINI-F17,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,FACT,GEMINI-F18,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-004,FACT,GEMINI-F19,0,ALL_UNIQUE_CANDIDATES,NOT_DECLARED,,,,False,pdf_pages is empty/null for this reference
+ROOT-005,ATTRIBUTE,CL1,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.2,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-005,ATTRIBUTE,CO1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,ATTRIBUTE,CO1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,ATTRIBUTE,DM2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,ATTRIBUTE,LA5,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.2,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-005,ATTRIBUTE,PA2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,ATTRIBUTE,PA3,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,ATTRIBUTE,PA3,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,ATTRIBUTE,PI1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,ATTRIBUTE,PI2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,ATTRIBUTE,PI3,1,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.2,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-005,ATTRIBUTE,PI4,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,ATTRIBUTE,QA1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,ATTRIBUTE,QA2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,ATTRIBUTE,QA3,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,ATTRIBUTE,QA4,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,ATTRIBUTE,WP1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,ATTRIBUTE,WP1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,ATTRIBUTE,WP2,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.2,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-005,ATTRIBUTE,WP2,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,2,0.2857142857142857,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-005,ATTRIBUTE,WP3,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,ATTRIBUTE,WP3,3,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.2,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-005,ATTRIBUTE,WP4,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,FACT,GEMINI-F01,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,FACT,GEMINI-F03,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,FACT,GEMINI-F04,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,FACT,GEMINI-F05,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.2,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-005,FACT,GEMINI-F07,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-005,FACT,GEMINI-F12,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,2,0.2857142857142857,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-005,FACT,GEMINI-F13,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.2,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-011,FACT,GEMINI-F01,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.1111111111111111,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-012,ATTRIBUTE,CL1,2,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,ATTRIBUTE,CL2,3,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,ATTRIBUTE,CL3,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,ATTRIBUTE,CL4,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,ATTRIBUTE,DM1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,ATTRIBUTE,DM3,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,ATTRIBUTE,LA2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,ATTRIBUTE,LA6,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,ATTRIBUTE,PA1,2,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,ATTRIBUTE,PA3,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,ATTRIBUTE,PI2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,ATTRIBUTE,QA2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,ATTRIBUTE,QA3,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,ATTRIBUTE,WP1,3,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,ATTRIBUTE,WP2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,ATTRIBUTE,WP2,2,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,ATTRIBUTE,WP3,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,ATTRIBUTE,WP4,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,ATTRIBUTE,WP4,2,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,FACT,GEMINI-F01,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.2,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-012,FACT,GEMINI-F04,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,FACT,GEMINI-F10,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-012,FACT,GEMINI-F11,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,CL2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,CO2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,DM1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,DM1,2,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,DM2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,LA1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,LA1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,LA7,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,LA7,2,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,PA1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,PA1,2,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,PA2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,PI1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,PI2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,PI4,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,QA1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,QA2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,QA3,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,WP1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,WP1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,WP3,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,WP3,2,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,ATTRIBUTE,WP4,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,FACT,GEMINI-F01,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,FACT,GEMINI-F02,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,FACT,GEMINI-F03,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-015,FACT,GEMINI-F07,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,CL1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,CL1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,CL2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,CL2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,CL4,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,DM1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,DM1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,LA5,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,LA7,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,LA7,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,PA1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,PA1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,PA2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,PI1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,PI2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,PI4,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,QA1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,QA2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,QA3,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,QA4,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,WP1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,WP1,3,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,WP3,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,ATTRIBUTE,WP3,3,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,FACT,GEMINI-F01,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,FACT,GEMINI-F02,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-017,FACT,GEMINI-F06,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-021,ATTRIBUTE,CL4,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,ATTRIBUTE,DM1,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,ATTRIBUTE,DM2,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,ATTRIBUTE,DM2,1,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,ATTRIBUTE,LA2,1,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,ATTRIBUTE,LA5,1,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,ATTRIBUTE,PA1,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,ATTRIBUTE,PA2,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,ATTRIBUTE,PI1,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,ATTRIBUTE,PI1,1,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,ATTRIBUTE,QA1,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,ATTRIBUTE,QA2,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,ATTRIBUTE,QA2,1,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,ATTRIBUTE,QA3,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,ATTRIBUTE,QA4,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,ATTRIBUTE,WP1,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,ATTRIBUTE,WP2,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,ATTRIBUTE,WP4,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,FACT,GEMINI-F01,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,FACT,GEMINI-F02,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.3333333333333333,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,FACT,GEMINI-F07,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-021,FACT,GEMINI-F08,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-022,ATTRIBUTE,CL1,1,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.16666666666666666,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-022,ATTRIBUTE,CL4,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.16666666666666666,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-022,ATTRIBUTE,CO1,1,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.16666666666666666,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-022,ATTRIBUTE,LA1,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.16666666666666666,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-022,ATTRIBUTE,PA3,1,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.16666666666666666,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-022,ATTRIBUTE,WP2,1,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.16666666666666666,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-022,ATTRIBUTE,WP3,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.16666666666666666,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-022,FACT,GEMINI-F01,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.125,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-022,FACT,GEMINI-F07,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.14285714285714285,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-022,FACT,GEMINI-F08,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.16666666666666666,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-025,ATTRIBUTE,CL4,1,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-025,ATTRIBUTE,CO1,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-025,ATTRIBUTE,DM1,1,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.2,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-025,ATTRIBUTE,DM1,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-025,ATTRIBUTE,LA1,1,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-025,ATTRIBUTE,LA6,1,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-025,ATTRIBUTE,PA1,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.2,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-025,ATTRIBUTE,PA2,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.2,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-025,ATTRIBUTE,QA1,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.2,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-025,ATTRIBUTE,WP3,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-025,ATTRIBUTE,WP4,2,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.2,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-025,FACT,GEMINI-F01,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-025,FACT,GEMINI-F04,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.2,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-025,FACT,GEMINI-F06,0,ALL_UNIQUE_CANDIDATES,MATCH,SUPERSET_MATCH,1,0.25,False,every resolved physical page is present in declared pdf_pages (extra declared pages allowed)
+ROOT-029,ATTRIBUTE,DM2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-029,ATTRIBUTE,QA1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-029,ATTRIBUTE,WP4,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-029,FACT,GEMINI-F01,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-029,FACT,GEMINI-F05,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-032,ATTRIBUTE,DM2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-032,ATTRIBUTE,DM2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-032,ATTRIBUTE,PI1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-032,ATTRIBUTE,PI1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-032,ATTRIBUTE,PI2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-032,ATTRIBUTE,PI2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-032,ATTRIBUTE,PI2,2,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-032,ATTRIBUTE,QA1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-032,ATTRIBUTE,QA1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-032,ATTRIBUTE,WP1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-032,ATTRIBUTE,WP2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-032,ATTRIBUTE,WP2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-032,ATTRIBUTE,WP4,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-032,FACT,GEMINI-F01,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-032,FACT,GEMINI-F02,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-032,FACT,GEMINI-F03,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-032,FACT,GEMINI-F04,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-032,FACT,GEMINI-F05,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-032,FACT,GEMINI-F06,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-033,ATTRIBUTE,DM2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-033,ATTRIBUTE,DM2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-033,ATTRIBUTE,PI1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-033,ATTRIBUTE,PI2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-033,ATTRIBUTE,PI2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-033,ATTRIBUTE,WP2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-033,ATTRIBUTE,WP2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-033,ATTRIBUTE,WP4,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-033,ATTRIBUTE,WP4,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-033,FACT,GEMINI-F01,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-033,FACT,GEMINI-F02,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-033,FACT,GEMINI-F03,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-033,FACT,GEMINI-F04,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-033,FACT,GEMINI-F05,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,CL4,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,CL4,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,DM1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,DM1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,DM2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,DM2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,DM2,2,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,PA2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,PA2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,PA2,2,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,PI1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,PI1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,QA1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,QA1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,QA2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,QA2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,QA3,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,WP1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,WP1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,WP3,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,WP3,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,ATTRIBUTE,WP4,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,FACT,GEMINI-F01,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,FACT,GEMINI-F02,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,FACT,GEMINI-F03,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-034,FACT,GEMINI-F04,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-035,ATTRIBUTE,CL1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-035,ATTRIBUTE,CL4,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-035,ATTRIBUTE,DM2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-035,ATTRIBUTE,DM2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-035,ATTRIBUTE,PA1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-035,ATTRIBUTE,PA2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-035,ATTRIBUTE,PI2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-035,ATTRIBUTE,PI2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-035,ATTRIBUTE,QA1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-035,ATTRIBUTE,QA1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-035,ATTRIBUTE,QA2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-035,ATTRIBUTE,WP1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-035,ATTRIBUTE,WP1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-035,ATTRIBUTE,WP2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-035,ATTRIBUTE,WP2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-035,ATTRIBUTE,WP3,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-035,FACT,GEMINI-F01,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-035,FACT,GEMINI-F02,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-035,FACT,GEMINI-F03,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,DM2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,LA2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,LA2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,PA1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,PA2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,PA2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,PI1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,PI1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,QA1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,QA1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,QA2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,QA2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,QA3,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,QA3,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,QA4,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,WP1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,WP1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,WP2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,WP2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,WP3,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,ATTRIBUTE,WP3,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,FACT,GEMINI-F01,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,FACT,GEMINI-F02,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-036,FACT,GEMINI-F03,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-037,ATTRIBUTE,CL4,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-037,ATTRIBUTE,CL4,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-037,ATTRIBUTE,DM2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-037,ATTRIBUTE,DM2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-037,ATTRIBUTE,PI4,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-037,ATTRIBUTE,PI4,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-037,ATTRIBUTE,WP1,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-037,ATTRIBUTE,WP1,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-037,ATTRIBUTE,WP2,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-037,ATTRIBUTE,WP2,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-037,ATTRIBUTE,WP3,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-037,ATTRIBUTE,WP3,1,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-037,FACT,GEMINI-F01,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-037,FACT,GEMINI-F02,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-037,FACT,GEMINI-F03,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-038,ATTRIBUTE,CO3,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-038,ATTRIBUTE,CO3,2,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-038,FACT,GEMINI-F01,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-038,FACT,GEMINI-F17,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against
+ROOT-038,FACT,GEMINI-F19,0,MANUAL_REVIEW_REQUIRED,UNVERIFIABLE,,,,False,printed-page resolution is MANUAL_REVIEW_REQUIRED; no settled expected physical page to compare against

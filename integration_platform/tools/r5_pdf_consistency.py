@@ -19,9 +19,38 @@ for human review, never auto-adjudicated here.
 Statuses: MATCH, MISMATCH, AMBIGUOUS, NOT_DECLARED, NOT_APPLICABLE,
 UNVERIFIABLE. No status implies eligibility, approval, or semantic
 correctness.
+
+C10-PRE-R5-E2D-R1 addendum (ChatGPT independent review feedback, adopted
+by the user as additional working criteria): the MATCH verdict itself is
+unchanged, but every result now also carries secondary quality signals
+that must not be read as error determinations --
+  - match_quality: EXACT_MATCH (declared pdf_pages == expected physical
+    pages) vs SUPERSET_MATCH (declared has extra pages) -- set only when
+    status == MATCH.
+  - extra_page_count / extra_page_ratio: size of declared_pdf_pages minus
+    expected_physical_pages, computed whenever pdf_pages was declared
+    (MATCH/AMBIGUOUS/MISMATCH). None when there is nothing declared to
+    measure (NOT_DECLARED/UNVERIFIABLE/NOT_APPLICABLE).
+  - broad_citation_candidate: a triage flag (ratio >= 0.5 or count >= 3),
+    not an error verdict -- it only marks a reference as worth an
+    expert's attention for being unusually broad; a broad but accurate
+    citation is not wrong, and this flag must never be auto-escalated to
+    MISMATCH or treated as a verification outcome.
 """
 
 STATUSES = ('MATCH', 'MISMATCH', 'AMBIGUOUS', 'NOT_DECLARED', 'NOT_APPLICABLE', 'UNVERIFIABLE')
+BROAD_CITATION_RATIO_THRESHOLD = 0.5
+BROAD_CITATION_COUNT_THRESHOLD = 3
+
+
+def _extra_page_metrics(expected, declared):
+    """Shared by MATCH/AMBIGUOUS/MISMATCH, where declared is non-empty."""
+    extra = sorted(declared - expected)
+    extra_page_count = len(extra)
+    extra_page_ratio = extra_page_count / len(declared)
+    broad_citation_candidate = (extra_page_ratio >= BROAD_CITATION_RATIO_THRESHOLD
+                                 or extra_page_count >= BROAD_CITATION_COUNT_THRESHOLD)
+    return extra, extra_page_count, extra_page_ratio, broad_citation_candidate
 
 
 def classify_pdf_consistency(ref, has_pdf_pages_field, pdf_pages_declared):
@@ -30,35 +59,45 @@ def classify_pdf_consistency(ref, has_pdf_pages_field, pdf_pages_declared):
     returns a dict, never mutates ref. Makes no eligibility/approval claim."""
     if not has_pdf_pages_field:
         return dict(status='NOT_APPLICABLE', reason='model schema has no pdf_pages key for this reference',
-                    expected_physical_pages=[], declared_pdf_pages=[], extra_declared_pages=[], missing_physical_pages=[])
+                    expected_physical_pages=[], declared_pdf_pages=[], extra_declared_pages=[], missing_physical_pages=[],
+                    match_quality=None, extra_page_count=None, extra_page_ratio=None, broad_citation_candidate=False)
 
     declared = set(pdf_pages_declared or [])
 
     if ref['status'] != 'ALL_UNIQUE_CANDIDATES':
         return dict(status='UNVERIFIABLE',
                     reason=f"printed-page resolution is {ref['status']}; no settled expected physical page to compare against",
-                    expected_physical_pages=[], declared_pdf_pages=sorted(declared), extra_declared_pages=[], missing_physical_pages=[])
+                    expected_physical_pages=[], declared_pdf_pages=sorted(declared), extra_declared_pages=[], missing_physical_pages=[],
+                    match_quality=None, extra_page_count=None, extra_page_ratio=None, broad_citation_candidate=False)
 
     expected = {item['candidates'][0]['physical_page'] for item in ref['items']}
 
     if not declared:
         return dict(status='NOT_DECLARED', reason='pdf_pages is empty/null for this reference',
-                    expected_physical_pages=sorted(expected), declared_pdf_pages=[], extra_declared_pages=[], missing_physical_pages=sorted(expected))
+                    expected_physical_pages=sorted(expected), declared_pdf_pages=[], extra_declared_pages=[], missing_physical_pages=sorted(expected),
+                    match_quality=None, extra_page_count=None, extra_page_ratio=None, broad_citation_candidate=False)
 
     if expected <= declared:
+        extra, extra_page_count, extra_page_ratio, broad = _extra_page_metrics(expected, declared)
         return dict(status='MATCH', reason='every resolved physical page is present in declared pdf_pages (extra declared pages allowed)',
                     expected_physical_pages=sorted(expected), declared_pdf_pages=sorted(declared),
-                    extra_declared_pages=sorted(declared - expected), missing_physical_pages=[])
+                    extra_declared_pages=extra, missing_physical_pages=[],
+                    match_quality=('EXACT_MATCH' if extra_page_count == 0 else 'SUPERSET_MATCH'),
+                    extra_page_count=extra_page_count, extra_page_ratio=extra_page_ratio, broad_citation_candidate=broad)
 
     overlap = expected & declared
     if overlap:
+        extra, extra_page_count, extra_page_ratio, broad = _extra_page_metrics(expected, declared)
         return dict(status='AMBIGUOUS', reason='partial overlap between resolved physical pages and declared pdf_pages',
                     expected_physical_pages=sorted(expected), declared_pdf_pages=sorted(declared),
-                    extra_declared_pages=sorted(declared - expected), missing_physical_pages=sorted(expected - declared))
+                    extra_declared_pages=extra, missing_physical_pages=sorted(expected - declared),
+                    match_quality=None, extra_page_count=extra_page_count, extra_page_ratio=extra_page_ratio, broad_citation_candidate=broad)
 
+    extra, extra_page_count, extra_page_ratio, broad = _extra_page_metrics(expected, declared)
     return dict(status='MISMATCH', reason='zero overlap between resolved physical pages and declared pdf_pages',
                 expected_physical_pages=sorted(expected), declared_pdf_pages=sorted(declared),
-                extra_declared_pages=sorted(declared - expected), missing_physical_pages=sorted(expected - declared))
+                extra_declared_pages=extra, missing_physical_pages=sorted(expected - declared),
+                match_quality=None, extra_page_count=extra_page_count, extra_page_ratio=extra_page_ratio, broad_citation_candidate=broad)
 
 
 def pdf_pages_field_present(source):

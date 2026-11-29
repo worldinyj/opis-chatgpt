@@ -56,6 +56,52 @@ class PdfConsistencyTests(unittest.TestCase):
         r = classify_pdf_consistency(unique_ref([5]), has_pdf_pages_field=True, pdf_pages_declared=[3, 5])
         self.assertEqual(r['status'], 'MATCH')
         self.assertEqual(r['extra_declared_pages'], [3])
+        self.assertEqual(r['match_quality'], 'SUPERSET_MATCH')
+        self.assertEqual(r['extra_page_count'], 1)
+        self.assertAlmostEqual(r['extra_page_ratio'], 0.5)
+
+    def test_match_quality_exact_when_no_extra_pages(self):
+        r = classify_pdf_consistency(unique_ref([5]), has_pdf_pages_field=True, pdf_pages_declared=[5])
+        self.assertEqual(r['match_quality'], 'EXACT_MATCH')
+        self.assertEqual(r['extra_page_count'], 0)
+        self.assertEqual(r['extra_page_ratio'], 0.0)
+        self.assertFalse(r['broad_citation_candidate'])
+
+    def test_broad_citation_candidate_by_ratio(self):
+        """3 of the 4 declared pages are extra (ratio 0.75) -> flagged, but
+        status stays MATCH, never auto-escalated to an error verdict."""
+        r = classify_pdf_consistency(unique_ref([5]), has_pdf_pages_field=True, pdf_pages_declared=[5, 1, 2, 3])
+        self.assertEqual(r['status'], 'MATCH')
+        self.assertEqual(r['match_quality'], 'SUPERSET_MATCH')
+        self.assertTrue(r['broad_citation_candidate'])
+
+    def test_not_broad_citation_candidate_when_extra_is_small_fraction(self):
+        """One extra page out of three declared (ratio 1/3, count 1) stays
+        below both thresholds -- a single extra context page alongside
+        two correctly-resolved pages should not be flagged for review."""
+        r = classify_pdf_consistency(unique_ref([5, 6]), has_pdf_pages_field=True, pdf_pages_declared=[3, 5, 6])
+        self.assertEqual(r['extra_page_count'], 1)
+        self.assertFalse(r['broad_citation_candidate'])
+
+    def test_match_quality_and_extra_metrics_none_outside_match(self):
+        for r in (
+            classify_pdf_consistency(unique_ref([5]), has_pdf_pages_field=True, pdf_pages_declared=[]),
+            classify_pdf_consistency(manual_review_ref(), has_pdf_pages_field=True, pdf_pages_declared=[1]),
+            classify_pdf_consistency(unique_ref([5]), has_pdf_pages_field=False, pdf_pages_declared=[5]),
+        ):
+            self.assertIsNone(r['match_quality'])
+            self.assertIsNone(r['extra_page_count'])
+            self.assertIsNone(r['extra_page_ratio'])
+            self.assertFalse(r['broad_citation_candidate'])
+
+    def test_ambiguous_and_mismatch_also_carry_extra_page_metrics(self):
+        amb = classify_pdf_consistency(unique_ref([11, 12]), has_pdf_pages_field=True, pdf_pages_declared=[11, 99])
+        self.assertIsNone(amb['match_quality'])
+        self.assertEqual(amb['extra_page_count'], 1)
+        mis = classify_pdf_consistency(unique_ref([5]), has_pdf_pages_field=True, pdf_pages_declared=[99])
+        self.assertIsNone(mis['match_quality'])
+        self.assertEqual(mis['extra_page_count'], 1)
+        self.assertEqual(mis['extra_page_ratio'], 1.0)
 
     def test_match_multi_page_exact_regardless_of_order_or_duplicates(self):
         r = classify_pdf_consistency(unique_ref([11, 12]), has_pdf_pages_field=True, pdf_pages_declared=[12, 11, 12])

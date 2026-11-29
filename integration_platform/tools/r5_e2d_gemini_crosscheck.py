@@ -29,6 +29,10 @@ def run(repo, manifest):
             printed_page_status=ref['status'],
             pdf_consistency_status=ref['pdf_consistency']['status'],
             pdf_consistency_reason=ref['pdf_consistency']['reason'],
+            match_quality=ref['pdf_consistency']['match_quality'],
+            extra_page_count=ref['pdf_consistency']['extra_page_count'],
+            extra_page_ratio=ref['pdf_consistency']['extra_page_ratio'],
+            broad_citation_candidate=ref['pdf_consistency']['broad_citation_candidate'],
         ))
 
     bucket_counts = {}

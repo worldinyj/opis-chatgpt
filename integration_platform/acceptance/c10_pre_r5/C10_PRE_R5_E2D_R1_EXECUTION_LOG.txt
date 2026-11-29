@@ -1,0 +1,124 @@
+=== Command: cd integration_platform/tools && python3 -m pytest test_r5_raw_replay.py test_r5_raw_replay_exception_audit.py test_r5_reference_adapter.py test_r5_page_resolver.py test_r5_gemini_exception_delta_audit.py test_r5_gemini_review_package_v2.py test_r5_pdf_consistency.py test_r5_pdf_consistency_corpus_run.py test_r5_e2d_gemini_crosscheck.py -v ===
+============================= test session starts ==============================
+platform darwin -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- /Users/kevin/.pyenv/versions/3.12.10/bin/python3
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /Users/kevin/Documents/opis-chatgpt/integration_platform/tools
+plugins: anyio-4.12.1, cov-7.1.0, hypothesis-6.151.4, Faker-40.36.0, langsmith-0.10.16, django-4.14.0
+collecting ... collected 83 items
+
+test_r5_raw_replay.py::ReadPinnedSyntheticTests::test_reads_real_pinned_blob PASSED [  1%]
+test_r5_raw_replay.py::ReadPinnedSyntheticTests::test_rejects_absolute_path PASSED [  2%]
+test_r5_raw_replay.py::ReadPinnedSyntheticTests::test_rejects_non_hex_ref PASSED [  3%]
+test_r5_raw_replay.py::ReadPinnedSyntheticTests::test_rejects_non_json_path PASSED [  4%]
+test_r5_raw_replay.py::ReadPinnedSyntheticTests::test_rejects_path_traversal PASSED [  6%]
+test_r5_raw_replay.py::ReadPinnedSyntheticTests::test_rejects_wrong_blob PASSED [  7%]
+test_r5_raw_replay.py::ManifestCoverageTests::test_duplicate_key_manifest_rejected PASSED [  8%]
+test_r5_raw_replay.py::ManifestCoverageTests::test_incomplete_manifest_rejected PASSED [  9%]
+test_r5_raw_replay.py::FullCorpusExecutionTests::test_full_corpus_replay_executes_and_counts_match PASSED [ 10%]
+test_r5_raw_replay_exception_audit.py::ReconciliationTests::test_all_mismatches_are_gemini PASSED [ 12%]
+test_r5_raw_replay_exception_audit.py::ReconciliationTests::test_chatgpt_matches_prior_exactly PASSED [ 13%]
+test_r5_raw_replay_exception_audit.py::ReconciliationTests::test_gemini_diverges_from_prior PASSED [ 14%]
+test_r5_raw_replay_exception_audit.py::ReconciliationTests::test_mismatch_count PASSED [ 15%]
+test_r5_raw_replay_exception_audit.py::ReconciliationTests::test_totals_coincide_despite_different_composition PASSED [ 16%]
+test_r5_reference_adapter.py::AdapterTests::test_chat_adapter PASSED     [ 18%]
+test_r5_reference_adapter.py::AdapterTests::test_decision_rejected PASSED [ 19%]
+test_r5_reference_adapter.py::AdapterTests::test_duplicate_attribute PASSED [ 20%]
+test_r5_reference_adapter.py::AdapterTests::test_duplicate_overlay PASSED [ 21%]
+test_r5_reference_adapter.py::AdapterTests::test_gemini_adapter PASSED   [ 22%]
+test_r5_reference_adapter.py::AdapterTests::test_out_of_range PASSED     [ 24%]
+test_r5_reference_adapter.py::AdapterTests::test_overlay_readonly PASSED [ 25%]
+test_r5_reference_adapter.py::AdapterTests::test_unknown_model PASSED    [ 26%]
+test_r5_reference_adapter.py::AdapterTests::test_wrong_hash PASSED       [ 27%]
+test_r5_reference_adapter.py::AdapterTests::test_wrong_model PASSED      [ 28%]
+test_r5_reference_adapter.py::AdapterTests::test_wrong_original_pages PASSED [ 30%]
+test_r5_reference_adapter.py::AdapterTests::test_wrong_section PASSED    [ 31%]
+test_r5_page_resolver.py::ResolverTests::test_above_max PASSED           [ 32%]
+test_r5_page_resolver.py::ResolverTests::test_duplicate PASSED           [ 33%]
+test_r5_page_resolver.py::ResolverTests::test_form_scope PASSED          [ 34%]
+test_r5_page_resolver.py::ResolverTests::test_identity_mismatch PASSED   [ 36%]
+test_r5_page_resolver.py::ResolverTests::test_invalid_boolean PASSED     [ 37%]
+test_r5_page_resolver.py::ResolverTests::test_invalid_object PASSED      [ 38%]
+test_r5_page_resolver.py::ResolverTests::test_missing_label PASSED       [ 39%]
+test_r5_page_resolver.py::ResolverTests::test_mixed_no_partial_proposal PASSED [ 40%]
+test_r5_page_resolver.py::ResolverTests::test_no_labels PASSED           [ 42%]
+test_r5_page_resolver.py::ResolverTests::test_no_page PASSED             [ 43%]
+test_r5_page_resolver.py::ResolverTests::test_null_preserved PASSED      [ 44%]
+test_r5_page_resolver.py::ResolverTests::test_original_preserved_and_no_approval PASSED [ 45%]
+test_r5_page_resolver.py::ResolverTests::test_overlay_collision PASSED   [ 46%]
+test_r5_page_resolver.py::ResolverTests::test_review_hash_mismatch PASSED [ 48%]
+test_r5_page_resolver.py::ResolverTests::test_review_page_mismatch PASSED [ 49%]
+test_r5_page_resolver.py::ResolverTests::test_unique PASSED              [ 50%]
+test_r5_gemini_exception_delta_audit.py::DeltaAuditTests::test_all_old_shard_rows_verified_against_live_source_bytes PASSED [ 51%]
+test_r5_gemini_exception_delta_audit.py::DeltaAuditTests::test_every_resolved_row_has_no_genuine_numeric_issue PASSED [ 53%]
+test_r5_gemini_exception_delta_audit.py::DeltaAuditTests::test_no_unexpected_reasons PASSED [ 54%]
+test_r5_gemini_exception_delta_audit.py::DeltaAuditTests::test_old_status_breakdown_of_resolved_rows PASSED [ 55%]
+test_r5_gemini_exception_delta_audit.py::DeltaAuditTests::test_set_math_consistent_and_no_new_exceptions_appeared PASSED [ 56%]
+test_r5_gemini_exception_delta_audit.py::DeltaAuditTests::test_totals PASSED [ 57%]
+test_r5_gemini_review_package_v2.py::ReviewPackageV2Tests::test_no_approval_flags_set PASSED [ 59%]
+test_r5_gemini_review_package_v2.py::ReviewPackageV2Tests::test_original_v1_fields_preserved_unchanged PASSED [ 60%]
+test_r5_gemini_review_package_v2.py::ReviewPackageV2Tests::test_scope_and_counts PASSED [ 61%]
+test_r5_pdf_consistency.py::PdfConsistencyTests::test_ambiguous_and_mismatch_also_carry_extra_page_metrics PASSED [ 62%]
+test_r5_pdf_consistency.py::PdfConsistencyTests::test_ambiguous_when_partial_overlap PASSED [ 63%]
+test_r5_pdf_consistency.py::PdfConsistencyTests::test_broad_citation_candidate_by_ratio PASSED [ 65%]
+test_r5_pdf_consistency.py::PdfConsistencyTests::test_match_multi_page_exact_regardless_of_order_or_duplicates PASSED [ 66%]
+test_r5_pdf_consistency.py::PdfConsistencyTests::test_match_quality_and_extra_metrics_none_outside_match PASSED [ 67%]
+test_r5_pdf_consistency.py::PdfConsistencyTests::test_match_quality_exact_when_no_extra_pages PASSED [ 68%]
+test_r5_pdf_consistency.py::PdfConsistencyTests::test_match_when_declared_has_extra_pages_superset PASSED [ 69%]
+test_r5_pdf_consistency.py::PdfConsistencyTests::test_match_when_exact PASSED [ 71%]
+test_r5_pdf_consistency.py::PdfConsistencyTests::test_mismatch_when_zero_overlap PASSED [ 72%]
+test_r5_pdf_consistency.py::PdfConsistencyTests::test_no_mutation_of_input_ref PASSED [ 73%]
+test_r5_pdf_consistency.py::PdfConsistencyTests::test_not_applicable_when_field_absent PASSED [ 74%]
+test_r5_pdf_consistency.py::PdfConsistencyTests::test_not_broad_citation_candidate_when_extra_is_small_fraction PASSED [ 75%]
+test_r5_pdf_consistency.py::PdfConsistencyTests::test_not_declared_when_pdf_pages_empty PASSED [ 77%]
+test_r5_pdf_consistency.py::PdfConsistencyTests::test_not_declared_when_pdf_pages_null PASSED [ 78%]
+test_r5_pdf_consistency.py::PdfConsistencyTests::test_pdf_pages_field_present_detection PASSED [ 79%]
+test_r5_pdf_consistency.py::PdfConsistencyTests::test_unverifiable_when_no_printed_page_declared PASSED [ 80%]
+test_r5_pdf_consistency.py::PdfConsistencyTests::test_unverifiable_when_printed_page_ambiguous PASSED [ 81%]
+test_r5_pdf_consistency.py::ResolveReviewWithPdfConsistencyTests::test_matches_plain_resolve_review_resolution PASSED [ 83%]
+test_r5_pdf_consistency.py::ResolveReviewWithPdfConsistencyTests::test_no_approval_flags PASSED [ 84%]
+test_r5_pdf_consistency.py::ResolveReviewWithPdfConsistencyTests::test_pdf_consistency_attached PASSED [ 85%]
+test_r5_pdf_consistency_corpus_run.py::CorpusRunTests::test_broad_citation_candidates_corpus_wide PASSED [ 86%]
+test_r5_pdf_consistency_corpus_run.py::CorpusRunTests::test_claude_not_declared_and_unverifiable_are_not_treated_as_verified PASSED [ 87%]
+test_r5_pdf_consistency_corpus_run.py::CorpusRunTests::test_covers_all_references PASSED [ 89%]
+test_r5_pdf_consistency_corpus_run.py::CorpusRunTests::test_full_4635_accounting_no_omission PASSED [ 90%]
+test_r5_pdf_consistency_corpus_run.py::CorpusRunTests::test_match_quality_breakdown PASSED [ 91%]
+test_r5_pdf_consistency_corpus_run.py::CorpusRunTests::test_no_approval_flags PASSED [ 92%]
+test_r5_pdf_consistency_corpus_run.py::CorpusRunTests::test_overall_counts PASSED [ 93%]
+test_r5_pdf_consistency_corpus_run.py::CorpusRunTests::test_per_model_counts PASSED [ 95%]
+test_r5_pdf_consistency_corpus_run.py::CorpusRunTests::test_zero_mismatch_or_ambiguous_anywhere PASSED [ 96%]
+test_r5_e2d_gemini_crosscheck.py::CrosscheckTests::test_bucket_counts_match_e2c_breakdown PASSED [ 97%]
+test_r5_e2d_gemini_crosscheck.py::CrosscheckTests::test_partition_is_clean PASSED [ 98%]
+test_r5_e2d_gemini_crosscheck.py::CrosscheckTests::test_zero_genuine_self_inconsistency_anywhere_in_gemini_corpus PASSED [100%]
+
+======================== 83 passed in 135.30s (0:02:15) ========================
+
+=== Command: python3 integration_platform/tools/r5_pdf_consistency_corpus_run.py . integration_platform/acceptance/c10_pre_r5/RAW_JSON_REPLAY_MANIFEST_V1.json (summary; full 'refs' in PDF_PAGES_SELF_CONSISTENCY_CORPUS_RUN_V2.json) ===
+{
+  "total_refs": 4635,
+  "cases": 114,
+  "pdf_consistency_counts": {
+    "MATCH": 2025,
+    "UNVERIFIABLE": 431,
+    "NOT_DECLARED": 2179
+  },
+  "pdf_consistency_counts_by_model": {
+    "CHATGPT": {
+      "MATCH": 445,
+      "UNVERIFIABLE": 80
+    },
+    "GEMINI": {
+      "MATCH": 1580,
+      "UNVERIFIABLE": 227,
+      "NOT_DECLARED": 46
+    },
+    "CLAUDE": {
+      "NOT_DECLARED": 2133,
+      "UNVERIFIABLE": 124
+    }
+  },
+  "approved": false,
+  "eligible": false,
+  "can_ship": false,
+  "actual_data_import": false
+}
