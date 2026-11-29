@@ -1,0 +1,84 @@
+{
+  "version": "1.0",
+  "date": "2026-11-29",
+  "scope": "NEUTRAL_PDF_BINARY_IDENTITY_PILOT_NO_AI_VERDICTS",
+  "source_ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e",
+  "worklist_blob": "66144ca2ce52b9849c9833d13cc3f23b217e5995",
+  "method": "Original downloaded bytes; Python hashlib.sha256, len(bytes), PyMuPDF document page count; no normalization",
+  "records": [
+    {
+      "queue_id": "ROOT-038",
+      "event_id": "250919W2",
+      "expected_report_number": "2025-07",
+      "measured": {
+        "size_bytes": 1114807,
+        "physical_pages": 40,
+        "sha256": "fb3348d2725396a03689556b717876d8d65c72a79dce6716ae1d8471fe6cec83"
+      },
+      "expected": {
+        "size_bytes": 1114807,
+        "physical_pages": 40,
+        "sha256": "fb3348d2725396a03689556b717876d8d65c72a79dce6716ae1d8471fe6cec83"
+      },
+      "source": "Google Drive raw PDF download",
+      "result": "BINARY_IDENTITY_MATCH",
+      "report_number_independently_read": false,
+      "submission_binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-005",
+      "event_id": "250314SH2",
+      "expected_report_number": "2025-03",
+      "measured": {
+        "size_bytes": 997678,
+        "physical_pages": 35,
+        "sha256": "c79f5dab8a197d8b17e0addb985cf4a43640f610a74e0d5b188576dfc2589d4f"
+      },
+      "expected": {
+        "size_bytes": 997678,
+        "physical_pages": 35,
+        "sha256": "c79f5dab8a197d8b17e0addb985cf4a43640f610a74e0d5b188576dfc2589d4f"
+      },
+      "source": "Google Drive raw PDF download",
+      "result": "BINARY_IDENTITY_MATCH",
+      "report_number_independently_read": false,
+      "submission_binding_verified": false,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-004",
+      "event_id": "240319W3",
+      "expected_report_number": "2024-03",
+      "measured": {
+        "size_bytes": 11276268,
+        "physical_pages": 88,
+        "sha256": "fdb886161c5c51b07b2ac823068feb5d6b6a4a5216f303aeda7ffc1a14969ccf"
+      },
+      "expected": {
+        "size_bytes": 11276268,
+        "physical_pages": 88,
+        "sha256": "fdb886161c5c51b07b2ac823068feb5d6b6a4a5216f303aeda7ffc1a14969ccf"
+      },
+      "source": "Google Drive raw PDF download",
+      "result": "BINARY_IDENTITY_MATCH",
+      "report_number_independently_read": false,
+      "submission_binding_verified": false,
+      "eligible": false
+    }
+  ],
+  "new_measurements": 3,
+  "matched": 3,
+  "mismatched": 0,
+  "remaining": 35,
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false,
+  "main_merge": false,
+  "limitations": [
+    "No independent report-number visual inspection or model-to-PDF binding review",
+    "No eligibility decision",
+    "No new automated test suite execution"
+  ],
+  "next": "C10_PRE_R3_REMAINING35_NEUTRAL_PDF_MEASUREMENT"
+}
