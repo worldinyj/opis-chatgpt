@@ -1,0 +1,46 @@
+Creating test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+Found 19 test(s).
+Operations to perform:
+  Apply all migrations: auth, contenttypes, sessions
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0001_initial... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying sessions.0001_initial...test_csrf_enforced_on_draft_post (test_review_ui.ReviewUiTests.test_csrf_enforced_on_draft_post) ... ok
+test_csv_export_contains_all_40_rows (test_review_ui.ReviewUiTests.test_csv_export_contains_all_40_rows) ... ok
+test_draft_disabled_without_configured_db (test_review_ui.ReviewUiTests.test_draft_disabled_without_configured_db) ... ok
+test_event_detail_requires_login (test_review_ui.ReviewUiTests.test_event_detail_requires_login) ... ok
+test_event_detail_shows_three_model_comparison_and_undetermined (test_review_ui.ReviewUiTests.test_event_detail_shows_three_model_comparison_and_undetermined) ... ok
+test_event_list_filter_by_plant (test_review_ui.ReviewUiTests.test_event_list_filter_by_plant) ... ok
+test_event_list_filter_excludes_nonmatching_year (test_review_ui.ReviewUiTests.test_event_list_filter_excludes_nonmatching_year) ... ok
+test_event_list_requires_login (test_review_ui.ReviewUiTests.test_event_list_requires_login) ... ok
+test_event_list_shows_real_events_and_summary (test_review_ui.ReviewUiTests.test_event_list_shows_real_events_and_summary) ... ok
+test_expert_can_post_and_see_persisted_draft (test_review_ui.ReviewUiTests.test_expert_can_post_and_see_persisted_draft) ... ok
+test_expert_sees_edit_form (test_review_ui.ReviewUiTests.test_expert_sees_edit_form) ... ok
+test_pdf_hash_mismatch_warns_instead_of_serving (test_review_ui.ReviewUiTests.test_pdf_hash_mismatch_warns_instead_of_serving) ... ok
+test_pdf_missing_file (test_review_ui.ReviewUiTests.test_pdf_missing_file) ... ok
+test_pdf_not_configured (test_review_ui.ReviewUiTests.test_pdf_not_configured) ... ok
+test_pdf_requires_login (test_review_ui.ReviewUiTests.test_pdf_requires_login) ... ok
+test_pdf_served_after_explicit_ack (test_review_ui.ReviewUiTests.test_pdf_served_after_explicit_ack) ... ok
+test_reader_cannot_post_draft (test_review_ui.ReviewUiTests.test_reader_cannot_post_draft) ... ok
+test_reader_cannot_see_edit_form (test_review_ui.ReviewUiTests.test_reader_cannot_see_edit_form) ... ok
+test_unknown_queue_id_is_404_not_500 (test_review_ui.ReviewUiTests.test_unknown_queue_id_is_404_not_500) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 24.174s
+
+OK
+Destroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+ OK
+System check identified no issues (0 silenced).
