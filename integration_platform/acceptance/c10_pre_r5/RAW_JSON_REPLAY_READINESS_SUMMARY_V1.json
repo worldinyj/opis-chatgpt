@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R5-E2A",
+  "status": "RAW_REPLAY_RUNNER_READY_FULL_CORPUS_EXECUTION_BLOCKED_NO_GO",
+  "date": "2026-11-29",
+  "pins": [
+    {
+      "path": "integration_platform/acceptance/c10_pre_r5/RAW_JSON_REPLAY_MANIFEST_V1.json",
+      "blob": "971bf5229f775d73b02d62a8f568b1830b8f1f70",
+      "ref": "812dbb3d89f68d0405752384f750316f88130bd1"
+    },
+    {
+      "path": "integration_platform/tools/r5_raw_replay.py",
+      "blob": "12e6eb65c74a8b088be0a92dee97348a63b1a188",
+      "ref": "812dbb3d89f68d0405752384f750316f88130bd1"
+    }
+  ],
+  "counts": {
+    "manifest_cases": 114,
+    "expected_references": 4635,
+    "expected_claude_overlays": 124,
+    "focus_section_locator_checks": 4,
+    "raw_actual_cases_executed": 0,
+    "semantic_verified": 0,
+    "eligible": 0
+  },
+  "test_results": {
+    "existing_unit_tests_passed": 28,
+    "synthetic_git_checks_passed": 7,
+    "synthetic_model_paths": 3,
+    "wrong_blob_rejections": 3,
+    "incomplete_manifest_rejections": 1,
+    "local_runner_blob_verified": true,
+    "full_corpus_execution": false
+  },
+  "blocker": "Local execution environment cannot resolve github.com (git ls-remote failed). Connector fetches are readable but not a local Git object store. No full raw corpus execution claimed.",
+  "command": "python integration_platform/tools/r5_raw_replay.py . integration_platform/acceptance/c10_pre_r5/RAW_JSON_REPLAY_MANIFEST_V1.json",
+  "limitations": [
+    "Execute from a clone containing the pinned commits and objects. Manifest expected counts are from prior verified shards, not new runtime outputs. Runner verifies raw Git object bytes and 40-code set, case identity and reference/overlay counts; does not compare every candidate output, prove analysis-time PDF binding, or establish semantic correctness.",
+    "Four focused locators structurally explained based on fresh rendered original PDFs, not final evidence approval. Remaining 431 routes and Claude 10 broad locators still require appropriate review. No original changes, no DB import, no independent approval."
+  ],
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false,
+  "main_merge": false,
+  "next": "C10_PRE_R5_E2B_EXECUTE_PINNED_RAW_REPLAY_AND_COMPARE_OUTPUTS"
+}
