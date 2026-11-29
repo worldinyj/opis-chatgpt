@@ -2,8 +2,8 @@
   "track": "C",
   "branch": "develop/integration-platform",
   "source_ref": "fa145c17aff92e3ccf21ded05d0e85f545b0ab22",
-  "phase": "C10-PRE-R4-B_DISPOSITION_READINESS",
-  "status": "PROTOCOL_AND_114_ACTION_ROWS_PREPARED_NO_GO",
+  "phase": "C10-PRE-R4-C_P1_REVIEW_READINESS",
+  "status": "P1_EVIDENCE_PACKETS_READY_NO_DECISIONS_NO_GO",
   "completed": [
     "C01",
     "C02",
@@ -41,9 +41,10 @@
     "C10_PRE_R3_NEUTRAL_PDF_BINARY_CENSUS",
     "C10_PRE_R3_REPORT_IDENTITY_RECONCILIATION",
     "C10_PRE_R4_A_ALL114_SOURCE_DECLARATION_AUDIT",
-    "C10_PRE_R4_B_DISPOSITION_PROTOCOL_AND_WORKLISTS"
+    "C10_PRE_R4_B_DISPOSITION_PROTOCOL_AND_WORKLISTS",
+    "C10_PRE_R4_C_P1_REVIEW_EVIDENCE_PREPARATION"
   ],
-  "next": "C10_PRE_R4_C_P1_IDENTITY_EVIDENCE_AND_DIRECT_EXPOSURE_REVIEW_PREPARATION",
+  "next": "C10_PRE_R4_D_P2_EVIDENCE_PREPARATION",
   "actual_data_import": false,
   "tests_executed": true,
   "approved": false,
@@ -256,5 +257,12 @@
   "c10_pre_r4_b_new_runtime_regression_tests": 0,
   "c10_pre_r4_b_authorized_decisions": 0,
   "c10_pre_r4_b_summary": "integration_platform/acceptance/c10_pre_r4/DISPOSITION_READINESS_SUMMARY_V1.json",
-  "c10_pre_r4_b_summary_blob": "1f8da230cc56c004e36f9cbbfc4c439703c8693c"
+  "c10_pre_r4_b_summary_blob": "1f8da230cc56c004e36f9cbbfc4c439703c8693c",
+  "c10_pre_r4_c_p1_rows": 16,
+  "c10_pre_r4_c_neutral_identity_events": 5,
+  "c10_pre_r4_c_pdf_remeasured": 6,
+  "c10_pre_r4_c_authorized_decisions": 0,
+  "c10_pre_r4_c_readback_checks_passed": 10,
+  "c10_pre_r4_c_summary": "integration_platform/acceptance/c10_pre_r4/P1_REVIEW_READINESS_SUMMARY_V1.json",
+  "c10_pre_r4_c_summary_blob": "22d610695808ca0bcbb18128ee126827df73d463"
 }
