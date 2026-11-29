@@ -1,0 +1,144 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R5-E1",
+  "date": "2026-11-29",
+  "status": "ALL431_EXCEPTION_ROUTES_PREPARED_ADAPTER_UNIT_TESTED_NO_GO",
+  "scope": "ADMINISTRATIVE_SUMMARY_NOT_BLIND_REVIEW_INPUT",
+  "source_ref": "ef82eb4f5a3fd7713b80aada7e928d95bb9abc43",
+  "pins": [
+    {
+      "path": "integration_platform/acceptance/c10_pre_r5/CROSS_MODEL_PAGE_CONSISTENCY_SUMMARY_V1.json",
+      "blob": "1cd9098bbf3e7b6eb5852698b1652e8a109ba342"
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r5/CHATGPT_PAGE_EXCEPTION_TRIAGE_V1.json",
+      "blob": "913426f7f2f707b73b538e28cb747ebb231df54d"
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r5/GEMINI_PAGE_EXCEPTION_TRIAGE_V1.json",
+      "blob": "2e800e82e429f30dd913053dfd94c3756c969f1a"
+    },
+    {
+      "path": "integration_platform/tools/r5_reference_adapter.py",
+      "blob": "7ce972154bb3c86a958284a6b87364a67f1f8f63"
+    },
+    {
+      "path": "integration_platform/tools/test_r5_reference_adapter.py",
+      "blob": "d8588ca355ccbe9472a35608e18c919afccfcf71"
+    },
+    {
+      "path": "integration_platform/tools/r5_page_resolver.py",
+      "blob": "45cb0e487bb197853c165271b2d596e03c9b5653"
+    },
+    {
+      "path": "integration_platform/tools/test_r5_page_resolver.py",
+      "blob": "c674bbc3e569f9ca97a1681d03733ba69242cbdb"
+    }
+  ],
+  "counts": {
+    "exception_refs": 431,
+    "chatgpt": 80,
+    "gemini": 351,
+    "routes": {
+      "LEGACY_PHYSICAL_ORDINAL_REVIEW": 156,
+      "LEGACY_FORM_OR_ATTACHMENT_SCOPE_REVIEW": 40,
+      "MANUAL_SOURCE_REVIEW": 4,
+      "EXTRA_SUMMARY_PAGE_EXPLAINS_NUMERIC_DIFFERENCE": 78,
+      "GENERATE_NUMERIC_CANDIDATES_AND_SECTION_REVIEW": 49,
+      "DUPLICATE_LABEL_SECTION_REVIEW": 50,
+      "UNNUMBERED_SUMMARY_LABEL_CONVENTION_REVIEW": 54
+    },
+    "numeric_conflicts": 81,
+    "extra_summary_explained": 78,
+    "residual_manual_route": 4,
+    "semantic_verified": 0,
+    "eligible": 0
+  },
+  "checks": [
+    {
+      "name": "all six input shards pinned",
+      "pass": true
+    },
+    {
+      "name": "all 431 exception locators exact",
+      "pass": true
+    },
+    {
+      "name": "original section, page arrays, statuses and source pins preserved",
+      "pass": true
+    },
+    {
+      "name": "80 ChatGPT 351 Gemini",
+      "pass": true
+    },
+    {
+      "name": "78 of 81 numerical conflicts structurally explained",
+      "pass": true
+    },
+    {
+      "name": "four residual manual routes",
+      "pass": true
+    },
+    {
+      "name": "all remain unapproved",
+      "pass": true
+    },
+    {
+      "name": "local tested exact code blobs",
+      "pass": true
+    },
+    {
+      "name": "route counts reconcile",
+      "pass": true
+    }
+  ],
+  "local_unit_tests": {
+    "command": "python -m unittest -v test_r5_reference_adapter test_r5_page_resolver",
+    "new_adapter_tests": 12,
+    "resolver_tests": 16,
+    "passed": 28,
+    "failed": 0,
+    "fixture_type": "synthetic",
+    "actual_full_raw_json_pipeline_replay": false
+  },
+  "residual_manual_locators": [
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-034",
+      "owner_kind": "ATTRIBUTE",
+      "owner_id": "PI2",
+      "ref_index": 3
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-012",
+      "owner_kind": "FACT",
+      "owner_id": "GEMINI-F01",
+      "ref_index": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-012",
+      "owner_kind": "FACT",
+      "owner_id": "GEMINI-F10",
+      "ref_index": 0
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-012",
+      "owner_kind": "ATTRIBUTE",
+      "owner_id": "WP4",
+      "ref_index": 2
+    }
+  ],
+  "limitations": [
+    "431 triage routes are not approved corrections. 10 reports reopened by SHA and selected section position checked; no exhaustive per-reference semantic check. 78 numeric conflicts structurally explained, not source-support adjudicated.",
+    "Adapter supports normalized ChatGPT ATTRIBUTE_ROLES and Gemini/Claude review.json shapes; guarded manual overlay currently Claude only. Does not validate full standard code set or cryptographically bind overlay to raw submission bytes; caller must pin artifacts. Actual raw JSON corpus integration replay pending.",
+    "No independent QA, actual database import, main merge or change of HOLD status."
+  ],
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false,
+  "main_merge": false,
+  "next": "C10_PRE_R5_E2_RAW_JSON_ADAPTER_REPLAY_AND_EXCEPTION_FOCUS"
+}
