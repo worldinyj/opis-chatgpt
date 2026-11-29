@@ -1,0 +1,356 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R4-C",
+  "date": "2026-11-29",
+  "status": "P1_EVIDENCE_PACKETS_READY_NO_DECISIONS_NO_GO",
+  "scope": "ADMINISTRATIVE_INDEX_ONLY_NOT_BLIND_REVIEW_INPUT",
+  "source_ref": "0421bed69e3855bba35e096c38964f0d64ca5d94",
+  "worklists": [
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/CHATGPT_DISPOSITION_WORKLIST_V1.json",
+      "blob": "6507dd3861ee835e9bdca9effd33b8fd806b2dfe"
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/GEMINI_DISPOSITION_WORKLIST_V1.json",
+      "blob": "15993e08b684a74aa10304914f06c211e6abdb6d"
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/CLAUDE_DISPOSITION_WORKLIST_V1.json",
+      "blob": "9421c281fc27dc2892cde0e4d529343ce0bbb7bf"
+    }
+  ],
+  "records": [
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-005",
+      "event_id": "250314SH2",
+      "revision": "CHATGPT_BASELINE_V1",
+      "identity_evidence_ref": {
+        "path": "integration_platform/acceptance/c10_pre_r4/NEUTRAL_P1_IDENTITY_EVIDENCE_V1.json",
+        "blob": "ba1f80906f8f5f2c07d2b0b3cae947311ce1e919",
+        "queue_id": "ROOT-005"
+      },
+      "restricted_independence_evidence_ref": null,
+      "decision": null,
+      "reviewer": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-017",
+      "event_id": "150903K4",
+      "revision": "CHATGPT_BASELINE_V1",
+      "identity_evidence_ref": {
+        "path": "integration_platform/acceptance/c10_pre_r4/NEUTRAL_P1_IDENTITY_EVIDENCE_V1.json",
+        "blob": "ba1f80906f8f5f2c07d2b0b3cae947311ce1e919",
+        "queue_id": "ROOT-017"
+      },
+      "restricted_independence_evidence_ref": null,
+      "decision": null,
+      "reviewer": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-035",
+      "event_id": "990323Y2",
+      "revision": "CHATGPT_BASELINE_V1",
+      "identity_evidence_ref": {
+        "path": "integration_platform/acceptance/c10_pre_r4/NEUTRAL_P1_IDENTITY_EVIDENCE_V1.json",
+        "blob": "ba1f80906f8f5f2c07d2b0b3cae947311ce1e919",
+        "queue_id": "ROOT-035"
+      },
+      "restricted_independence_evidence_ref": null,
+      "decision": null,
+      "reviewer": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-036",
+      "event_id": "970117-1502",
+      "revision": "CHATGPT_BASELINE_V1",
+      "identity_evidence_ref": {
+        "path": "integration_platform/acceptance/c10_pre_r4/NEUTRAL_P1_IDENTITY_EVIDENCE_V1.json",
+        "blob": "ba1f80906f8f5f2c07d2b0b3cae947311ce1e919",
+        "queue_id": "ROOT-036"
+      },
+      "restricted_independence_evidence_ref": null,
+      "decision": null,
+      "reviewer": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "model": "CHATGPT",
+      "queue_id": "ROOT-037",
+      "event_id": "941020-1301",
+      "revision": "CHATGPT_BASELINE_V1",
+      "identity_evidence_ref": {
+        "path": "integration_platform/acceptance/c10_pre_r4/NEUTRAL_P1_IDENTITY_EVIDENCE_V1.json",
+        "blob": "ba1f80906f8f5f2c07d2b0b3cae947311ce1e919",
+        "queue_id": "ROOT-037"
+      },
+      "restricted_independence_evidence_ref": null,
+      "decision": null,
+      "reviewer": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-005",
+      "event_id": "250314SH2",
+      "revision": "v1",
+      "identity_evidence_ref": {
+        "path": "integration_platform/acceptance/c10_pre_r4/NEUTRAL_P1_IDENTITY_EVIDENCE_V1.json",
+        "blob": "ba1f80906f8f5f2c07d2b0b3cae947311ce1e919",
+        "queue_id": "ROOT-005"
+      },
+      "restricted_independence_evidence_ref": null,
+      "decision": null,
+      "reviewer": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-017",
+      "event_id": "150903K4",
+      "revision": "v1",
+      "identity_evidence_ref": {
+        "path": "integration_platform/acceptance/c10_pre_r4/NEUTRAL_P1_IDENTITY_EVIDENCE_V1.json",
+        "blob": "ba1f80906f8f5f2c07d2b0b3cae947311ce1e919",
+        "queue_id": "ROOT-017"
+      },
+      "restricted_independence_evidence_ref": null,
+      "decision": null,
+      "reviewer": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-035",
+      "event_id": "990323Y2",
+      "revision": "v1",
+      "identity_evidence_ref": {
+        "path": "integration_platform/acceptance/c10_pre_r4/NEUTRAL_P1_IDENTITY_EVIDENCE_V1.json",
+        "blob": "ba1f80906f8f5f2c07d2b0b3cae947311ce1e919",
+        "queue_id": "ROOT-035"
+      },
+      "restricted_independence_evidence_ref": null,
+      "decision": null,
+      "reviewer": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-036",
+      "event_id": "970117-1502",
+      "revision": "v1",
+      "identity_evidence_ref": {
+        "path": "integration_platform/acceptance/c10_pre_r4/NEUTRAL_P1_IDENTITY_EVIDENCE_V1.json",
+        "blob": "ba1f80906f8f5f2c07d2b0b3cae947311ce1e919",
+        "queue_id": "ROOT-036"
+      },
+      "restricted_independence_evidence_ref": null,
+      "decision": null,
+      "reviewer": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "model": "GEMINI",
+      "queue_id": "ROOT-037",
+      "event_id": "941020-1301",
+      "revision": "v1",
+      "identity_evidence_ref": {
+        "path": "integration_platform/acceptance/c10_pre_r4/NEUTRAL_P1_IDENTITY_EVIDENCE_V1.json",
+        "blob": "ba1f80906f8f5f2c07d2b0b3cae947311ce1e919",
+        "queue_id": "ROOT-037"
+      },
+      "restricted_independence_evidence_ref": null,
+      "decision": null,
+      "reviewer": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-005",
+      "event_id": "250314SH2",
+      "revision": "v1",
+      "identity_evidence_ref": {
+        "path": "integration_platform/acceptance/c10_pre_r4/NEUTRAL_P1_IDENTITY_EVIDENCE_V1.json",
+        "blob": "ba1f80906f8f5f2c07d2b0b3cae947311ce1e919",
+        "queue_id": "ROOT-005"
+      },
+      "restricted_independence_evidence_ref": null,
+      "decision": null,
+      "reviewer": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-017",
+      "event_id": "150903K4",
+      "revision": "v1",
+      "identity_evidence_ref": {
+        "path": "integration_platform/acceptance/c10_pre_r4/NEUTRAL_P1_IDENTITY_EVIDENCE_V1.json",
+        "blob": "ba1f80906f8f5f2c07d2b0b3cae947311ce1e919",
+        "queue_id": "ROOT-017"
+      },
+      "restricted_independence_evidence_ref": null,
+      "decision": null,
+      "reviewer": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-035",
+      "event_id": "990323Y2",
+      "revision": "v1",
+      "identity_evidence_ref": {
+        "path": "integration_platform/acceptance/c10_pre_r4/NEUTRAL_P1_IDENTITY_EVIDENCE_V1.json",
+        "blob": "ba1f80906f8f5f2c07d2b0b3cae947311ce1e919",
+        "queue_id": "ROOT-035"
+      },
+      "restricted_independence_evidence_ref": null,
+      "decision": null,
+      "reviewer": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-036",
+      "event_id": "970117-1502",
+      "revision": "v1",
+      "identity_evidence_ref": {
+        "path": "integration_platform/acceptance/c10_pre_r4/NEUTRAL_P1_IDENTITY_EVIDENCE_V1.json",
+        "blob": "ba1f80906f8f5f2c07d2b0b3cae947311ce1e919",
+        "queue_id": "ROOT-036"
+      },
+      "restricted_independence_evidence_ref": null,
+      "decision": null,
+      "reviewer": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-037",
+      "event_id": "941020-1301",
+      "revision": "v1",
+      "identity_evidence_ref": {
+        "path": "integration_platform/acceptance/c10_pre_r4/NEUTRAL_P1_IDENTITY_EVIDENCE_V1.json",
+        "blob": "ba1f80906f8f5f2c07d2b0b3cae947311ce1e919",
+        "queue_id": "ROOT-037"
+      },
+      "restricted_independence_evidence_ref": null,
+      "decision": null,
+      "reviewer": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "model": "CLAUDE",
+      "queue_id": "ROOT-038",
+      "event_id": "250919W2",
+      "revision": "v1",
+      "identity_evidence_ref": null,
+      "restricted_independence_evidence_ref": {
+        "path": "integration_platform/acceptance/c10_pre_r4/CLAUDE_ROOT038_P1_INDEPENDENCE_DOSSIER_V1.json",
+        "blob": "f6fd31d91ddcb70fe838d6935886fd69703fe029"
+      },
+      "decision": null,
+      "reviewer": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    }
+  ],
+  "counts": {
+    "P1_rows": 16,
+    "neutral_identity_events": 5,
+    "neutral_identity_rows": 15,
+    "restricted_independence_rows": 1,
+    "pdf_remeasured": 6,
+    "identity_resolved": 0,
+    "authorized_decisions": 0,
+    "eligible": 0
+  },
+  "checks": [
+    {
+      "name": "P1 coverage 16",
+      "pass": true
+    },
+    {
+      "name": "unique model-case pairs",
+      "pass": true
+    },
+    {
+      "name": "15 neutral identity rows",
+      "pass": true
+    },
+    {
+      "name": "each identity case three models",
+      "pass": true
+    },
+    {
+      "name": "one restricted direct exposure row",
+      "pass": true
+    },
+    {
+      "name": "direct exposure only Claude ROOT038",
+      "pass": true
+    },
+    {
+      "name": "five PDF matches",
+      "pass": true
+    },
+    {
+      "name": "all decisions unset",
+      "pass": true
+    },
+    {
+      "name": "no authoritative resolution",
+      "pass": true
+    },
+    {
+      "name": "direct influence unresolved",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "No official KINS/OPIS confirmation or source-owner authorization obtained; no exposure adjudication, historical run logs, new blind rerun or runtime tests. P1 rows remain pending/held; evidence dossier is preparation, not approval.",
+    "Use only model-isolated review material; combined index for administration only."
+  ],
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false,
+  "main_merge": false,
+  "next": "C10_PRE_R4_D_P2_EVIDENCE_PREPARATION"
+}
