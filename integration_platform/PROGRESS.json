@@ -2,8 +2,8 @@
   "track": "C",
   "branch": "develop/integration-platform",
   "source_ref": "fa145c17aff92e3ccf21ded05d0e85f545b0ab22",
-  "phase": "C10-PRE-R5-C2_EXCEPTION_LOCATORS_AND_RESOLVER",
-  "status": "ALL124_EXCEPTION_LOCATORS_PREPARED_RESOLVER_UNIT_TESTED_NO_GO",
+  "phase": "C10-PRE-R5-D_CROSS_MODEL_PAGE_CONSISTENCY",
+  "status": "ALL76_PAGE_CROSSCHECKS_AND_CLAUDE_NUMBER_PATTERN_REPLAY_COMPLETE_NO_GO",
   "completed": [
     "C01",
     "C02",
@@ -49,9 +49,10 @@
     "C10_PRE_R5_A_ALL38_NEUTRAL_PAGE_LABEL_CENSUS_AND_VISUAL_PILOT",
     "C10_PRE_R5_B_UNRESOLVED_PAGE_LABELS_AND_DUPLICATE_SECTION_LOCATORS",
     "C10_PRE_R5_C_ALL38_CLAUDE_REFERENCE_PAGE_CANDIDATES",
-    "C10_PRE_R5_C2_ALL124_EXCEPTION_LOCATORS_AND_RESOLVER_UNIT_TESTS"
+    "C10_PRE_R5_C2_ALL124_EXCEPTION_LOCATORS_AND_RESOLVER_UNIT_TESTS",
+    "C10_PRE_R5_D_ALL76_CROSSCHECKS_AND_CLAUDE_NUMBER_PATTERN_REPLAY"
   ],
-  "next": "C10_PRE_R5_D_CHATGPT_GEMINI_REFERENCE_CROSSCHECK_AND_RESOLVER_REPLAY",
+  "next": "C10_PRE_R5_E_CROSS_MODEL_PAGE_EXCEPTION_DISPOSITION_AND_ADAPTERS",
   "actual_data_import": false,
   "tests_executed": true,
   "approved": false,
@@ -337,5 +338,19 @@
   "c10_pre_r5_c2_local_unit_tests_failed": 0,
   "c10_pre_r5_c2_actual_full_corpus_python_replay": false,
   "c10_pre_r5_c2_summary": "integration_platform/acceptance/c10_pre_r5/CLAUDE_REFERENCE_EXCEPTION_RESOLUTION_SUMMARY_V1.json",
-  "c10_pre_r5_c2_summary_blob": "3026f6ab44a7cc20fabcfb07f3468c0920557d06"
+  "c10_pre_r5_c2_summary_blob": "3026f6ab44a7cc20fabcfb07f3468c0920557d06",
+  "c10_pre_r5_d_crosschecked_cases": 76,
+  "c10_pre_r5_d_chatgpt_refs": 525,
+  "c10_pre_r5_d_gemini_refs": 1853,
+  "c10_pre_r5_d_crosschecked_refs": 2378,
+  "c10_pre_r5_d_unique_match_refs": 1947,
+  "c10_pre_r5_d_exception_refs": 431,
+  "c10_pre_r5_d_claude_replay_cases": 38,
+  "c10_pre_r5_d_claude_replay_patterns": 610,
+  "c10_pre_r5_d_claude_replay_weighted_refs": 2257,
+  "c10_pre_r5_d_local_unit_tests_passed": 16,
+  "c10_pre_r5_d_full_raw_review_replay": false,
+  "c10_pre_r5_d_checks_passed": 14,
+  "c10_pre_r5_d_summary": "integration_platform/acceptance/c10_pre_r5/CROSS_MODEL_PAGE_CONSISTENCY_SUMMARY_V1.json",
+  "c10_pre_r5_d_summary_blob": "1cd9098bbf3e7b6eb5852698b1652e8a109ba342"
 }
