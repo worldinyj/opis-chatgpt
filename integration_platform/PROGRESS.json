@@ -2,8 +2,8 @@
   "track": "C",
   "branch": "develop/integration-platform",
   "source_ref": "fa145c17aff92e3ccf21ded05d0e85f545b0ab22",
-  "phase": "C10-PRE-R5-B_NEUTRAL_PAGE_LABEL_VISUAL_SUPPLEMENT",
-  "status": "ALL_PRIOR_NULL_PAGES_VISUALLY_REVIEWED_DUPLICATE_SECTIONS_LOCATED_NO_GO",
+  "phase": "C10-PRE-R5-C_CLAUDE_REFERENCE_PAGE_CANDIDATES",
+  "status": "ALL38_CLAUDE_REFERENCE_CANDIDATES_RESOLVED_NO_GO",
   "completed": [
     "C01",
     "C02",
@@ -47,9 +47,10 @@
     "C10_PRE_R4_E_P3_EVIDENCE_PREPARATION",
     "C10_PRE_R4_ALL114_REVIEW_PREPARATION",
     "C10_PRE_R5_A_ALL38_NEUTRAL_PAGE_LABEL_CENSUS_AND_VISUAL_PILOT",
-    "C10_PRE_R5_B_UNRESOLVED_PAGE_LABELS_AND_DUPLICATE_SECTION_LOCATORS"
+    "C10_PRE_R5_B_UNRESOLVED_PAGE_LABELS_AND_DUPLICATE_SECTION_LOCATORS",
+    "C10_PRE_R5_C_ALL38_CLAUDE_REFERENCE_PAGE_CANDIDATES"
   ],
-  "next": "C10_PRE_R5_C_CLAUDE_REFERENCE_PAGE_RESOLUTION_PILOT",
+  "next": "C10_PRE_R5_C2_MANUAL_REFERENCE_EXCEPTION_RESOLUTION_AND_REUSABLE_RESOLVER",
   "actual_data_import": false,
   "tests_executed": true,
   "approved": false,
@@ -312,5 +313,17 @@
   "c10_pre_r5_b_duplicate_groups_scoped": 5,
   "c10_pre_r5_b_checks_passed": 8,
   "c10_pre_r5_b_summary": "integration_platform/acceptance/c10_pre_r5/NEUTRAL_PAGE_LABEL_VISUAL_SUPPLEMENT_V1.json",
-  "c10_pre_r5_b_summary_blob": "8d8682007e795898c90cb0762b67412738fb022c"
+  "c10_pre_r5_b_summary_blob": "8d8682007e795898c90cb0762b67412738fb022c",
+  "c10_pre_r5_c_cases": 38,
+  "c10_pre_r5_c_reference_records": 2257,
+  "c10_pre_r5_c_printed_label_occurrences": 3938,
+  "c10_pre_r5_c_all_unique_candidate_refs": 2133,
+  "c10_pre_r5_c_exception_refs": 124,
+  "c10_pre_r5_c_unique_numeric_label_occurrences": 3805,
+  "c10_pre_r5_c_cases_all_unique": 23,
+  "c10_pre_r5_c_cases_manual_or_no_label": 15,
+  "c10_pre_r5_c_checks_passed": 8,
+  "c10_pre_r5_c_semantic_verified": 0,
+  "c10_pre_r5_c_summary": "integration_platform/acceptance/c10_pre_r5/CLAUDE_REFERENCE_CANDIDATE_SUMMARY_V1.json",
+  "c10_pre_r5_c_summary_blob": "9e0d97001a44edde9fc013cc1c7ad82b36eb35f8"
 }
