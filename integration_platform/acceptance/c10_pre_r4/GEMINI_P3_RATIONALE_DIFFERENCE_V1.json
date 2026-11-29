@@ -1,0 +1,682 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R4-E",
+  "scope": "GEMINI_P3_RATIONALE_DIFFERENCE_DIAGNOSTIC_ONLY",
+  "source_ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e",
+  "records": [
+    {
+      "queue_id": "ROOT-012",
+      "review_blob": "7e6f5e2201e21e4f5cc350cc3d976efd745d693a",
+      "csv_blob": "8253df127818a0d9f631211c73395209105b6107",
+      "pins_match": true,
+      "rows": 40,
+      "exact": 0,
+      "prefix_only": 40,
+      "prefix_trim_only": 40,
+      "unresolved": [],
+      "diff": [
+        {
+          "key": "ROOT-012-PA1",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-012-PA2",
+          "role": "A",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[A] "
+        },
+        {
+          "key": "ROOT-012-PA3",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-012-QA1",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-012-QA2",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-012-QA3",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-012-QA4",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-012-CO1",
+          "role": "A",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[A] "
+        },
+        {
+          "key": "ROOT-012-CO2",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-012-CO3",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-012-CO4",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-012-LA1",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-012-LA2",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-012-LA3",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-012-LA4",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-012-LA5",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-012-LA6",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-012-LA7",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-012-LA8",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-012-DM1",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-012-DM2",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-012-DM3",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-012-WE1",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-012-WE2",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-012-WE3",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-012-WE4",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-012-CL1",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-012-CL2",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-012-CL3",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-012-CL4",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-012-PI1",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-012-PI2",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-012-PI3",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-012-PI4",
+          "role": "A",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[A] "
+        },
+        {
+          "key": "ROOT-012-RC1",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-012-RC2",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-012-WP1",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-012-WP2",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-012-WP3",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-012-WP4",
+          "role": "P",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[P] "
+        }
+      ],
+      "decision": null,
+      "eligible": false
+    },
+    {
+      "queue_id": "ROOT-013",
+      "review_blob": "bc37a0312ff8cc66a2eabdac26e2742d56746c33",
+      "csv_blob": "7d63707bb5a82cb07ab242731ec26b22a6f8d6af",
+      "pins_match": true,
+      "rows": 40,
+      "exact": 0,
+      "prefix_only": 40,
+      "prefix_trim_only": 40,
+      "unresolved": [],
+      "diff": [
+        {
+          "key": "ROOT-013-PA1",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-013-PA2",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-013-PA3",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-013-QA1",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-013-QA2",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-013-QA3",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-013-QA4",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-013-CO1",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-013-CO2",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-013-CO3",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-013-CO4",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-013-LA1",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-013-LA2",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-013-LA3",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-013-LA4",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-013-LA5",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-013-LA6",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-013-LA7",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-013-LA8",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-013-DM1",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-013-DM2",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-013-DM3",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-013-WE1",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-013-WE2",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-013-WE3",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-013-WE4",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-013-CL1",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-013-CL2",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-013-CL3",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-013-CL4",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-013-PI1",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-013-PI2",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-013-PI3",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-013-PI4",
+          "role": "A",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[A] "
+        },
+        {
+          "key": "ROOT-013-RC1",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-013-RC2",
+          "role": "N",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[N] "
+        },
+        {
+          "key": "ROOT-013-WP1",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-013-WP2",
+          "role": "I",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[I] "
+        },
+        {
+          "key": "ROOT-013-WP3",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        },
+        {
+          "key": "ROOT-013-WP4",
+          "role": "D",
+          "exact": false,
+          "prefix_only": true,
+          "prefix_trim_only": true,
+          "csv_prefix": "[D] "
+        }
+      ],
+      "decision": null,
+      "eligible": false
+    }
+  ],
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false,
+  "limitation": "No automatic correction or change of original intake status; submit format-only authorization request if needed."
+}
