@@ -1,0 +1,87 @@
+=== test_pdf_inventory.py ===
+test_all_38_events_present (__main__.EventRegistryTests.test_all_38_events_present) ... ok
+test_lookup_known_event (__main__.EventRegistryTests.test_lookup_known_event) ... ok
+test_lookup_unknown_raises (__main__.EventRegistryTests.test_lookup_unknown_raises) ... ok
+test_metadata_parsed_for_every_event (__main__.EventRegistryTests.test_metadata_parsed_for_every_event) ... ok
+test_queue_ids_are_root_001_to_038 (__main__.EventRegistryTests.test_queue_ids_are_root_001_to_038) ... ok
+test_available_rows_have_both_identifiers (__main__.PdfInventoryTests.test_available_rows_have_both_identifiers) ... ok
+test_covers_all_events (__main__.PdfInventoryTests.test_covers_all_events) ... ok
+test_every_row_has_a_status (__main__.PdfInventoryTests.test_every_row_has_a_status) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.062s
+
+OK
+
+=== test_pdf_identity_check.py ===
+test_mismatched_fixture_reports_both_mismatches (__main__.PdfIdentityCheckTests.test_mismatched_fixture_reports_both_mismatches) ... ok
+test_page_count_matches_when_constructed_to_match (__main__.PdfIdentityCheckTests.test_page_count_matches_when_constructed_to_match)
+ROOT-001's metadata.yaml records page_count=35; build a fixture ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.069s
+
+OK
+
+=== test_independent_input_package.py ===
+test_assert_helper_actually_detects_a_violation (__main__.IndependentInputPackageTests.test_assert_helper_actually_detects_a_violation) ... ok
+test_package_carries_pdf_identity_for_self_verification (__main__.IndependentInputPackageTests.test_package_carries_pdf_identity_for_self_verification) ... ok
+test_package_contains_40_attributes_across_10_principles (__main__.IndependentInputPackageTests.test_package_contains_40_attributes_across_10_principles) ... ok
+test_package_for_every_event_has_no_forbidden_key (__main__.IndependentInputPackageTests.test_package_for_every_event_has_no_forbidden_key) ... ok
+test_package_is_json_serializable (__main__.IndependentInputPackageTests.test_package_is_json_serializable) ... ok
+test_source_metadata_actually_has_an_analysis_block_to_exclude (__main__.IndependentInputPackageTests.test_source_metadata_actually_has_an_analysis_block_to_exclude)
+Sanity check that the exclusion is doing real work, not ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.068s
+
+OK
+
+=== test_schema_compatibility_check.py ===
+test_approved_true_is_rejected (__main__.SchemaCompatibilityCheckTests.test_approved_true_is_rejected) ... ok
+test_can_ship_true_is_rejected (__main__.SchemaCompatibilityCheckTests.test_can_ship_true_is_rejected) ... ok
+test_chatgpt_provider_now_accepted (__main__.SchemaCompatibilityCheckTests.test_chatgpt_provider_now_accepted)
+Confirms the schema was actually extended, not just untouched. ... ok
+test_duplicate_attribute_code_is_rejected (__main__.SchemaCompatibilityCheckTests.test_duplicate_attribute_code_is_rejected) ... ok
+test_empty_document_reports_all_required_missing (__main__.SchemaCompatibilityCheckTests.test_empty_document_reports_all_required_missing) ... ok
+test_missing_attribute_is_rejected (__main__.SchemaCompatibilityCheckTests.test_missing_attribute_is_rejected) ... ok
+test_real_claude_document_is_valid (__main__.SchemaCompatibilityCheckTests.test_real_claude_document_is_valid) ... ok
+test_real_gemini_document_is_valid (__main__.SchemaCompatibilityCheckTests.test_real_gemini_document_is_valid) ... ok
+test_unknown_queue_id_is_rejected (__main__.SchemaCompatibilityCheckTests.test_unknown_queue_id_is_rejected) ... ok
+test_unknown_top_level_key_is_rejected (__main__.SchemaCompatibilityCheckTests.test_unknown_top_level_key_is_rejected) ... ok
+test_wrong_role_letter_is_rejected (__main__.SchemaCompatibilityCheckTests.test_wrong_role_letter_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.091s
+
+OK
+
+=== test_progress_tracker.py ===
+test_chatgpt_legacy_counts_sum_to_40 (__main__.ProgressTrackerTests.test_chatgpt_legacy_counts_sum_to_40) ... ok
+test_covers_all_38_events (__main__.ProgressTrackerTests.test_covers_all_38_events) ... ok
+test_expected_new_path_is_under_chatgpt_not_legacy_cases (__main__.ProgressTrackerTests.test_expected_new_path_is_under_chatgpt_not_legacy_cases) ... ok
+test_gemini_claude_always_complete (__main__.ProgressTrackerTests.test_gemini_claude_always_complete) ... ok
+test_no_new_analysis_fabricated (__main__.ProgressTrackerTests.test_no_new_analysis_fabricated)
+Nothing in this repository state has actually started the new ... ok
+test_totals_match_known_track_c1_figures (__main__.ProgressTrackerTests.test_totals_match_known_track_c1_figures) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 5.617s
+
+OK
+
+=== test_versioning_check.py ===
+test_event_id_mismatch_rejected (__main__.VersioningCheckTests.test_event_id_mismatch_rejected) ... ok
+test_gemini_own_path_shape_is_not_a_valid_chatgpt_target (__main__.VersioningCheckTests.test_gemini_own_path_shape_is_not_a_valid_chatgpt_target) ... ok
+test_legacy_cases_path_rejected (__main__.VersioningCheckTests.test_legacy_cases_path_rejected) ... ok
+test_no_existing_versions_yet_for_any_real_event (__main__.VersioningCheckTests.test_no_existing_versions_yet_for_any_real_event)
+Nothing has been written to chatgpt/cases/ yet in this ... ok
+test_valid_new_path_accepted (__main__.VersioningCheckTests.test_valid_new_path_accepted) ... ok
+test_version_zero_rejected (__main__.VersioningCheckTests.test_version_zero_rejected) ... ok
+test_wrong_shape_rejected (__main__.VersioningCheckTests.test_wrong_shape_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.063s
+
+OK
+

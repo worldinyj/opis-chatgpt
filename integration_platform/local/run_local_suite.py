@@ -39,6 +39,12 @@ SUITES = (
     ('REVIEW-UI-PDF-SEC','review_ui/test_pdf_security.py',(),(),9),
     ('REVIEW-UI-DRAFT','review_ui/test_draft_store.py',(),(),9),
     ('REVIEW-UI-WEB','review_ui/test_review_ui.py',(),('django','yaml'),19),
+    ('TRACKD-PDF-INV','trackd/test_pdf_inventory.py',(),('yaml',),8),
+    ('TRACKD-PDF-ID','trackd/test_pdf_identity_check.py',(),('yaml','pypdf'),2),
+    ('TRACKD-PACKAGE','trackd/test_independent_input_package.py',(),('yaml',),6),
+    ('TRACKD-SCHEMA','trackd/test_schema_compatibility_check.py',(),('yaml','jsonschema'),11),
+    ('TRACKD-PROGRESS','trackd/test_progress_tracker.py',(),('yaml',),6),
+    ('TRACKD-VERSIONING','trackd/test_versioning_check.py',(),('yaml',),7),
 )
 
 
