@@ -1,0 +1,149 @@
+=== Command: cd integration_platform/tools && python3 -m pytest test_r5_raw_replay.py test_r5_raw_replay_exception_audit.py test_r5_reference_adapter.py test_r5_page_resolver.py test_r5_gemini_exception_delta_audit.py test_r5_gemini_review_package_v2.py -v ===
+============================= test session starts ==============================
+platform darwin -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- /Users/kevin/.pyenv/versions/3.12.10/bin/python3
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /Users/kevin/Documents/opis-chatgpt/integration_platform/tools
+plugins: anyio-4.12.1, cov-7.1.0, hypothesis-6.151.4, Faker-40.36.0, langsmith-0.10.16, django-4.14.0
+collecting ... collected 51 items
+
+test_r5_raw_replay.py::ReadPinnedSyntheticTests::test_reads_real_pinned_blob PASSED [  1%]
+test_r5_raw_replay.py::ReadPinnedSyntheticTests::test_rejects_absolute_path PASSED [  3%]
+test_r5_raw_replay.py::ReadPinnedSyntheticTests::test_rejects_non_hex_ref PASSED [  5%]
+test_r5_raw_replay.py::ReadPinnedSyntheticTests::test_rejects_non_json_path PASSED [  7%]
+test_r5_raw_replay.py::ReadPinnedSyntheticTests::test_rejects_path_traversal PASSED [  9%]
+test_r5_raw_replay.py::ReadPinnedSyntheticTests::test_rejects_wrong_blob PASSED [ 11%]
+test_r5_raw_replay.py::ManifestCoverageTests::test_duplicate_key_manifest_rejected PASSED [ 13%]
+test_r5_raw_replay.py::ManifestCoverageTests::test_incomplete_manifest_rejected PASSED [ 15%]
+test_r5_raw_replay.py::FullCorpusExecutionTests::test_full_corpus_replay_executes_and_counts_match PASSED [ 17%]
+test_r5_raw_replay_exception_audit.py::ReconciliationTests::test_all_mismatches_are_gemini PASSED [ 19%]
+test_r5_raw_replay_exception_audit.py::ReconciliationTests::test_chatgpt_matches_prior_exactly PASSED [ 21%]
+test_r5_raw_replay_exception_audit.py::ReconciliationTests::test_gemini_diverges_from_prior PASSED [ 23%]
+test_r5_raw_replay_exception_audit.py::ReconciliationTests::test_mismatch_count PASSED [ 25%]
+test_r5_raw_replay_exception_audit.py::ReconciliationTests::test_totals_coincide_despite_different_composition PASSED [ 27%]
+test_r5_reference_adapter.py::AdapterTests::test_chat_adapter PASSED     [ 29%]
+test_r5_reference_adapter.py::AdapterTests::test_decision_rejected PASSED [ 31%]
+test_r5_reference_adapter.py::AdapterTests::test_duplicate_attribute PASSED [ 33%]
+test_r5_reference_adapter.py::AdapterTests::test_duplicate_overlay PASSED [ 35%]
+test_r5_reference_adapter.py::AdapterTests::test_gemini_adapter PASSED   [ 37%]
+test_r5_reference_adapter.py::AdapterTests::test_out_of_range PASSED     [ 39%]
+test_r5_reference_adapter.py::AdapterTests::test_overlay_readonly PASSED [ 41%]
+test_r5_reference_adapter.py::AdapterTests::test_unknown_model PASSED    [ 43%]
+test_r5_reference_adapter.py::AdapterTests::test_wrong_hash PASSED       [ 45%]
+test_r5_reference_adapter.py::AdapterTests::test_wrong_model PASSED      [ 47%]
+test_r5_reference_adapter.py::AdapterTests::test_wrong_original_pages PASSED [ 49%]
+test_r5_reference_adapter.py::AdapterTests::test_wrong_section PASSED    [ 50%]
+test_r5_page_resolver.py::ResolverTests::test_above_max PASSED           [ 52%]
+test_r5_page_resolver.py::ResolverTests::test_duplicate PASSED           [ 54%]
+test_r5_page_resolver.py::ResolverTests::test_form_scope PASSED          [ 56%]
+test_r5_page_resolver.py::ResolverTests::test_identity_mismatch PASSED   [ 58%]
+test_r5_page_resolver.py::ResolverTests::test_invalid_boolean PASSED     [ 60%]
+test_r5_page_resolver.py::ResolverTests::test_invalid_object PASSED      [ 62%]
+test_r5_page_resolver.py::ResolverTests::test_missing_label PASSED       [ 64%]
+test_r5_page_resolver.py::ResolverTests::test_mixed_no_partial_proposal PASSED [ 66%]
+test_r5_page_resolver.py::ResolverTests::test_no_labels PASSED           [ 68%]
+test_r5_page_resolver.py::ResolverTests::test_no_page PASSED             [ 70%]
+test_r5_page_resolver.py::ResolverTests::test_null_preserved PASSED      [ 72%]
+test_r5_page_resolver.py::ResolverTests::test_original_preserved_and_no_approval PASSED [ 74%]
+test_r5_page_resolver.py::ResolverTests::test_overlay_collision PASSED   [ 76%]
+test_r5_page_resolver.py::ResolverTests::test_review_hash_mismatch PASSED [ 78%]
+test_r5_page_resolver.py::ResolverTests::test_review_page_mismatch PASSED [ 80%]
+test_r5_page_resolver.py::ResolverTests::test_unique PASSED              [ 82%]
+test_r5_gemini_exception_delta_audit.py::DeltaAuditTests::test_all_old_shard_rows_verified_against_live_source_bytes PASSED [ 84%]
+test_r5_gemini_exception_delta_audit.py::DeltaAuditTests::test_every_resolved_row_has_no_genuine_numeric_issue PASSED [ 86%]
+test_r5_gemini_exception_delta_audit.py::DeltaAuditTests::test_no_unexpected_reasons PASSED [ 88%]
+test_r5_gemini_exception_delta_audit.py::DeltaAuditTests::test_old_status_breakdown_of_resolved_rows PASSED [ 90%]
+test_r5_gemini_exception_delta_audit.py::DeltaAuditTests::test_set_math_consistent_and_no_new_exceptions_appeared PASSED [ 92%]
+test_r5_gemini_exception_delta_audit.py::DeltaAuditTests::test_totals PASSED [ 94%]
+test_r5_gemini_review_package_v2.py::ReviewPackageV2Tests::test_no_approval_flags_set PASSED [ 96%]
+test_r5_gemini_review_package_v2.py::ReviewPackageV2Tests::test_original_v1_fields_preserved_unchanged PASSED [ 98%]
+test_r5_gemini_review_package_v2.py::ReviewPackageV2Tests::test_scope_and_counts PASSED [100%]
+
+======================== 51 passed in 92.25s (0:01:32) =========================
+
+=== Command: python3 integration_platform/tools/r5_gemini_exception_delta_audit.py . integration_platform/acceptance/c10_pre_r5/RAW_JSON_REPLAY_MANIFEST_V1.json (summary; full 351-row 'rows' array archived in GEMINI_EXCEPTION_DELTA_AUDIT_V1.json) ===
+{
+  "total_old_exception_records": 351,
+  "total_resolved": 124,
+  "total_still_exception_from_old_set": 227,
+  "total_still_exception_actual": 227,
+  "newly_appeared_exceptions_not_in_old_351": [],
+  "net_decrease": 124,
+  "set_math_consistent": true,
+  "reason_breakdown": {
+    "ADAPTER_SCOPE_NARROWER_PDF_PAGES_SELF_CONSISTENCY_NOT_CHECKED": 124,
+    "STILL_STRUCTURALLY_UNRESOLVED_CONSISTENT": 227
+  },
+  "source_bytes_mismatches": [],
+  "affected_queues_in_scope": [
+    "ROOT-001",
+    "ROOT-004",
+    "ROOT-005",
+    "ROOT-011",
+    "ROOT-012",
+    "ROOT-021",
+    "ROOT-022",
+    "ROOT-025"
+  ]
+}
+
+=== Command: python3 integration_platform/tools/r5_gemini_review_package_v2.py . integration_platform/acceptance/c10_pre_r5/RAW_JSON_REPLAY_MANIFEST_V1.json (summary; full 170-record 'records' array archived in GEMINI_PAGE_EXCEPTION_TRIAGE_V2_E2C_8QUEUE_OVERLAY.json) ===
+{
+  "version": "2.0",
+  "phase": "C10-PRE-R5-E2C",
+  "scope": "OVERLAY_OF_V1_TRIAGE_FOR_8_AFFECTED_QUEUES_ONLY",
+  "supersedes": null,
+  "overlays": "integration_platform/acceptance/c10_pre_r5/GEMINI_PAGE_EXCEPTION_TRIAGE_V1.json",
+  "note": "This file does NOT replace GEMINI_PAGE_EXCEPTION_TRIAGE_V1.json. Every original field (route, reason, candidates, decision, semantic_verified, eligible) is carried through unchanged. It adds actual_adapter_status_e2c, computed by actually executing r5_page_resolver/r5_reference_adapter against the pinned raw JSON, to show which of these records the CURRENT structural adapter still flags vs. no longer flags. A record with resolved_under_current_adapter = true is NOT semantically verified and NOT eligible for promotion; decision remains null and semantic_verified remains false exactly as in V1.",
+  "affected_queues": [
+    "ROOT-001",
+    "ROOT-004",
+    "ROOT-005",
+    "ROOT-011",
+    "ROOT-012",
+    "ROOT-021",
+    "ROOT-022",
+    "ROOT-025"
+  ],
+  "counts_by_queue": {
+    "ROOT-001": {
+      "total": 21,
+      "resolved": 21
+    },
+    "ROOT-004": {
+      "total": 49,
+      "resolved": 46
+    },
+    "ROOT-005": {
+      "total": 30,
+      "resolved": 9
+    },
+    "ROOT-011": {
+      "total": 1,
+      "resolved": 1
+    },
+    "ROOT-012": {
+      "total": 23,
+      "resolved": 1
+    },
+    "ROOT-021": {
+      "total": 22,
+      "resolved": 22
+    },
+    "ROOT-022": {
+      "total": 10,
+      "resolved": 10
+    },
+    "ROOT-025": {
+      "total": 14,
+      "resolved": 14
+    }
+  },
+  "total_records": 170,
+  "total_resolved_under_current_adapter": 124,
+  "total_still_flagged": 46,
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false,
+  "eligible": false
+}

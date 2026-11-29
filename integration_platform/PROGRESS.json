@@ -2,8 +2,25 @@
   "track": "C",
   "branch": "develop/integration-platform",
   "source_ref": "fa145c17aff92e3ccf21ded05d0e85f545b0ab22",
-  "phase": "C10-PRE-R5-E2B_ACTUAL_RAW_REPLAY_EXECUTED",
-  "status": "RAW_REPLAY_ACTUALLY_EXECUTED_COUNTS_MATCH_GEMINI_EXCEPTION_COUNT_REVISION_FLAGGED_NO_GO",
+  "phase": "C10-PRE-R5-E2C_GEMINI_EXCEPTION_DELTA_RECONCILED",
+  "status": "GEMINI_351_TO_227_FULLY_RECONCILED_AT_REFERENCE_LEVEL_SEMANTIC_REVIEW_PENDING_NO_GO",
+  "execution_status_history": {
+    "note": "E2A and E2B describe two different things and must not be conflated: E2A is a RUNNER-READINESS record from a prior session that could not actually execute; E2B is THIS session's actual execution. Do not read e2a_raw_actual_cases_executed as having been true when e2a was written -- it was corrected in-place during E2B only because it is a count-of-fact field, not a historical narrative field; the narrative distinction lives here.",
+    "C10_PRE_R5_E2A": {
+      "what_it_recorded": "A prior session prepared the manifest and runner but recorded full-corpus execution as BLOCKED (raw_actual_cases_executed: 0, full_corpus_execution: false) due to an environment-specific inability to resolve github.com.",
+      "historical_status_as_originally_written": "RAW_REPLAY_RUNNER_READY_FULL_CORPUS_EXECUTION_BLOCKED_NO_GO",
+      "artifact_unchanged": "integration_platform/acceptance/c10_pre_r5/RAW_JSON_REPLAY_READINESS_SUMMARY_V1.json is untouched since E2A; it still describes the blocked state as its own historical record."
+    },
+    "C10_PRE_R5_E2B": {
+      "what_it_recorded": "THIS session re-checked the blocker (git objects resolved locally; outbound HTTPS to github.com returned 200), found it did not reproduce, and actually executed the full 114-case replay for the first time.",
+      "actual_status": "REPLAY_EXECUTED_COUNTS_MATCH",
+      "artifact": "integration_platform/acceptance/c10_pre_r5/RAW_JSON_REPLAY_EXECUTION_SUMMARY_V1.json"
+    },
+    "C10_PRE_R5_E2C": {
+      "what_it_recorded": "Reference-level (not aggregate) reconciliation of the GEMINI exception count E2B surfaced (351 prior vs 227 actual), per-reference change table, 8-queue review-package overlay, and full regression. See c10_pre_r5_e2c_* fields below.",
+      "artifact": "integration_platform/acceptance/c10_pre_r5/GEMINI_EXCEPTION_DELTA_AUDIT_V1.json"
+    }
+  },
   "completed": [
     "C01",
     "C02",
@@ -53,9 +70,10 @@
     "C10_PRE_R5_D_ALL76_CROSSCHECKS_AND_CLAUDE_NUMBER_PATTERN_REPLAY",
     "C10_PRE_R5_E1_ALL431_EXCEPTION_ROUTES_AND_ADAPTER_UNIT_TESTS",
     "C10_PRE_R5_E2A_RAW_REPLAY_RUNNER_AND_FOCUSED_LOCATORS",
-    "C10_PRE_R5_E2B_ACTUAL_FULL_CORPUS_RAW_REPLAY_AND_EXCEPTION_RECONCILIATION"
+    "C10_PRE_R5_E2B_ACTUAL_FULL_CORPUS_RAW_REPLAY_AND_EXCEPTION_RECONCILIATION",
+    "C10_PRE_R5_E2C_GEMINI_EXCEPTION_REFERENCE_LEVEL_RECONCILIATION_AND_8_QUEUE_OVERLAY"
   ],
-  "next": "C10_PRE_R5_E2C_EXPERT_REVIEW_OF_REVISED_GEMINI_EXCEPTION_COUNT",
+  "next": "C10_PRE_R5_E2D_EXPERT_SEMANTIC_REVIEW_OF_RECONCILED_GEMINI_EXCEPTIONS",
   "actual_data_import": false,
   "tests_executed": true,
   "approved": false,
@@ -406,5 +424,53 @@
   "c10_pre_r5_e2b_approved": false,
   "c10_pre_r5_e2b_can_ship": false,
   "c10_pre_r5_e2b_actual_data_import": false,
-  "c10_pre_r5_e2b_main_merge": false
+  "c10_pre_r5_e2b_main_merge": false,
+  "c10_pre_r5_e2c_gemini_old_exception_records": 351,
+  "c10_pre_r5_e2c_gemini_resolved_records": 124,
+  "c10_pre_r5_e2c_gemini_still_exception_records": 227,
+  "c10_pre_r5_e2c_newly_appeared_exceptions_not_in_old_351": 0,
+  "c10_pre_r5_e2c_set_math_consistent": true,
+  "c10_pre_r5_e2c_source_bytes_verified_mismatches": 0,
+  "c10_pre_r5_e2c_root_cause": "ADAPTER_SCOPE_NARROWER_PDF_PAGES_SELF_CONSISTENCY_NOT_CHECKED",
+  "c10_pre_r5_e2c_root_cause_detail": "All 124 resolved references had zero genuine numeric-census ambiguity; the old R5-D shard status mixed (a) printed-page-to-neutral-census resolution (what r5_page_resolver checks) with (b) agreement between the model's self-declared pdf_pages and that resolution (NOT implemented in the current adapter). Resolving (a) alone, which is all the current code does, explains exactly 124 of 351: 78/81 NUMERIC_CANDIDATE_CONFLICT and 46/49 PHYSICAL_PAGE_NOT_DECLARED.",
+  "c10_pre_r5_e2c_resolved_by_old_status": {"NUMERIC_CANDIDATE_CONFLICT": 78, "PHYSICAL_PAGE_NOT_DECLARED": 46},
+  "c10_pre_r5_e2c_still_exception_unchanged_categories": {"UNOBSERVED_OR_FORM_LABEL": 171, "MATCH_AMBIGUOUS_LABEL": 50, "PHYSICAL_PAGE_NOT_DECLARED": 3, "NUMERIC_CANDIDATE_CONFLICT": 3},
+  "c10_pre_r5_e2c_r5e1_prior_prediction_consistency": "R5-E1's own route table (EXTRA_SUMMARY_PAGE_EXPLAINS_NUMERIC_DIFFERENCE: 78, GENERATE_NUMERIC_CANDIDATES_AND_SECTION_REVIEW: 49) numerically anticipated this exact split before this session ran any code; E2C is the first execution-based confirmation at individual-reference granularity.",
+  "c10_pre_r5_e2c_affected_queues": ["ROOT-001", "ROOT-004", "ROOT-005", "ROOT-011", "ROOT-012", "ROOT-021", "ROOT-022", "ROOT-025"],
+  "c10_pre_r5_e2c_review_package_v2_total_records": 170,
+  "c10_pre_r5_e2c_review_package_v2_resolved": 124,
+  "c10_pre_r5_e2c_review_package_v2_still_flagged": 46,
+  "c10_pre_r5_e2c_review_package_v2_decision_field": "null_for_every_record_unchanged_from_v1",
+  "c10_pre_r5_e2c_review_package_v2_semantic_verified_field": "false_for_every_record_unchanged_from_v1",
+  "c10_pre_r5_e2c_v1_artifacts_modified": false,
+  "c10_pre_r5_e2c_v1_artifacts_preserved": ["integration_platform/acceptance/c10_pre_r5/CROSS_MODEL_PAGE_CONSISTENCY_SUMMARY_V1.json", "integration_platform/acceptance/c10_pre_r5/CROSS_MODEL_EXCEPTION_TRIAGE_AND_ADAPTER_SUMMARY_V1.json", "integration_platform/acceptance/c10_pre_r5/GEMINI_PAGE_EXCEPTION_TRIAGE_V1.json", "integration_platform/acceptance/c10_pre_r5/CHATGPT_PAGE_EXCEPTION_TRIAGE_V1.json"],
+  "c10_pre_r5_e2c_aggregation_scope_definitions": {
+    "chatgpt_80": "ChatGPT normalized ATTRIBUTE_ROLES entries' source_refs (38 cases) whose printed_pages do not resolve to exactly one physical page in the pinned neutral census via r5_page_resolver.resolve_reference. Does not check pdf_pages self-consistency (ChatGPT ATTRIBUTE_ROLES carries no separate pdf_pages field).",
+    "gemini_227": "Gemini facts+attributes source_refs (38 cases) with the same printed-page-to-census resolution check. Narrower than the original R5-D 351, which additionally flagged a reference when the model's self-declared pdf_pages disagreed with the resolved physical page -- a check the current adapter does not implement. 227 is NOT a claim that these are the only semantically-questionable Gemini references.",
+    "claude_124": "Claude facts+attributes source_refs (38 cases) with the same resolution check; equals the Claude locator-overlay count by construction (phase C2 already produced a manual_locator_candidate overlay for every Claude reference the resolver flags as non-unique).",
+    "warning": "80 + 227 + 124 = 431 is coincidental in total; the three numbers are not the same measurement applied to three models -- CHATGPT/GEMINI were cross-checked by R5-D against each other's page declarations historically, CLAUDE was never part of that crosscheck. Do not quote 431 as a cross-model-validated total."
+  },
+  "c10_pre_r5_e2c_new_unit_tests_passed": 9,
+  "c10_pre_r5_e2c_total_unit_tests_passed": 51,
+  "c10_pre_r5_e2c_total_unit_tests_failed": 0,
+  "c10_pre_r5_e2c_regression_command": "cd integration_platform/tools && python3 -m pytest test_r5_raw_replay.py test_r5_raw_replay_exception_audit.py test_r5_reference_adapter.py test_r5_page_resolver.py test_r5_gemini_exception_delta_audit.py test_r5_gemini_review_package_v2.py -v",
+  "c10_pre_r5_e2c_delta_audit_tool": "integration_platform/tools/r5_gemini_exception_delta_audit.py",
+  "c10_pre_r5_e2c_review_package_v2_tool": "integration_platform/tools/r5_gemini_review_package_v2.py",
+  "c10_pre_r5_e2c_delta_audit_artifact": "integration_platform/acceptance/c10_pre_r5/GEMINI_EXCEPTION_DELTA_AUDIT_V1.json",
+  "c10_pre_r5_e2c_review_package_v2_artifact": "integration_platform/acceptance/c10_pre_r5/GEMINI_PAGE_EXCEPTION_TRIAGE_V2_E2C_8QUEUE_OVERLAY.json",
+  "c10_pre_r5_e2c_change_table_csv": "integration_platform/acceptance/c10_pre_r5/GEMINI_EXCEPTION_351_TO_227_CHANGE_TABLE.csv",
+  "c10_pre_r5_e2c_change_table_md": "integration_platform/acceptance/c10_pre_r5/GEMINI_EXCEPTION_351_TO_227_CHANGE_TABLE.md",
+  "c10_pre_r5_e2c_report": "integration_platform/docs/C10_PRE_R5_E2C_GEMINI_EXCEPTION_RECONCILIATION_REPORT.md",
+  "c10_pre_r5_e2c_semantic_verification_excluded": false,
+  "c10_pre_r5_e2c_semantic_verified": 0,
+  "c10_pre_r5_e2c_eligible": 0,
+  "c10_pre_r5_e2c_requires_expert_review": [
+    "Decide whether the GEMINI structural exception count used for review-routing purposes should be 227 (current adapter scope) or should additionally include the 124 pdf_pages-self-consistency flags the current adapter does not check, before any downstream routing decision.",
+    "Semantically review all 124 resolved-under-current-adapter references (not just the 227 still flagged) -- resolution here is structural only (printed-page-to-census), per constraint 6 these are NOT excluded from semantic/evidentiary review.",
+    "Decide whether r5_page_resolver/r5_reference_adapter should be extended to check pdf_pages self-consistency, given it was part of the original R5-D definition of 'exception'."
+  ],
+  "c10_pre_r5_e2c_approved": false,
+  "c10_pre_r5_e2c_can_ship": false,
+  "c10_pre_r5_e2c_actual_data_import": false,
+  "c10_pre_r5_e2c_main_merge": false
 }
