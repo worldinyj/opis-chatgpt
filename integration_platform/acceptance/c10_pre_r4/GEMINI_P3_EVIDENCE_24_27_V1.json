@@ -1,0 +1,127 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R4-E",
+  "model": "GEMINI",
+  "scope": "P3_PINNED_REVIEW_CSV_STRUCTURE_ONLY",
+  "source_ref": "8775c5ae6249cf0f8bcd70d513e3296cbb46343e",
+  "register_blob": "38f59eb3148c00d3ff732b83cf0812760be9d8e3",
+  "worklist_blob": "15993e08b684a74aa10304914f06c211e6abdb6d",
+  "start": 24,
+  "end": 27,
+  "records": [
+    {
+      "queue_id": "ROOT-033",
+      "event_id": "020405U4",
+      "review_pin": {
+        "path": "gemini/cases/2002/020405U4/v1/review.json",
+        "blob": "03f68b72dd0c4b87e95dca864a6934f61b6dc972",
+        "match": true
+      },
+      "csv_pin": {
+        "path": "gemini/cases/2002/020405U4/v1/excel_import.csv",
+        "blob": "da454486ed71f408c81d5c1b25b044327460834e",
+        "match": true
+      },
+      "key_match": true,
+      "hash_match": true,
+      "page_count_match": true,
+      "rows": 40,
+      "attributes": 40,
+      "unique_csv_keys": 40,
+      "unique_json_keys": 40,
+      "facts": 5,
+      "refs": 14,
+      "physical_refs": 14,
+      "issues": {
+        "key": [],
+        "rationale": [],
+        "factIds": [],
+        "missingFacts": [],
+        "role": [],
+        "pageOut": []
+      },
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-034",
+      "event_id": "001117K1",
+      "review_pin": {
+        "path": "gemini/cases/2000/001117K1/v1/review.json",
+        "blob": "cec925b181fb3ab490f40d41735444f4200014ed",
+        "match": true
+      },
+      "csv_pin": {
+        "path": "gemini/cases/2000/001117K1/v1/excel_import.csv",
+        "blob": "c88380ed7b62af181486fcbfc5476ce2f2661447",
+        "match": true
+      },
+      "key_match": true,
+      "hash_match": true,
+      "page_count_match": true,
+      "rows": 40,
+      "attributes": 40,
+      "unique_csv_keys": 40,
+      "unique_json_keys": 40,
+      "facts": 4,
+      "refs": 26,
+      "physical_refs": 26,
+      "issues": {
+        "key": [],
+        "rationale": [],
+        "factIds": [],
+        "missingFacts": [],
+        "role": [],
+        "pageOut": []
+      },
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    },
+    {
+      "queue_id": "ROOT-038",
+      "event_id": "250919W2",
+      "review_pin": {
+        "path": "gemini/cases/2025/250919W2/v1/review.json",
+        "blob": "9994d9f981954131000bb48fcc39a0161fdbc4ae",
+        "match": true
+      },
+      "csv_pin": {
+        "path": "gemini/cases/2025/250919W2/v1/excel_import.csv",
+        "blob": "3f931eb370d2e1876bc9bfad2e21c2863a615dd2",
+        "match": true
+      },
+      "key_match": true,
+      "hash_match": true,
+      "page_count_match": true,
+      "rows": 40,
+      "attributes": 40,
+      "unique_csv_keys": 40,
+      "unique_json_keys": 40,
+      "facts": 21,
+      "refs": 101,
+      "physical_refs": 101,
+      "issues": {
+        "key": [],
+        "rationale": [],
+        "factIds": [],
+        "missingFacts": [],
+        "role": [],
+        "pageOut": []
+      },
+      "decision": null,
+      "eligible": false,
+      "approved": false,
+      "can_ship": false
+    }
+  ],
+  "limitations": [
+    "No semantic review, no independent QA, no execution-time source attestation."
+  ],
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false
+}
