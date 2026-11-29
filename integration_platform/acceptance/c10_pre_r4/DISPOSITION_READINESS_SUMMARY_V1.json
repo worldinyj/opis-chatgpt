@@ -1,0 +1,105 @@
+{
+  "version": "1.0",
+  "phase": "C10-PRE-R4-B",
+  "status": "PROTOCOL_AND_114_ACTION_ROWS_PREPARED_NO_GO",
+  "date": "2026-11-29",
+  "ref": "efb223f88a819b372d9b5d5a79accad1d2f1671d",
+  "protocol": {
+    "path": "integration_platform/acceptance/c10_pre_r4/SUBMISSION_DISPOSITION_PROTOCOL_V1.json",
+    "blob": "81ad8e08afe7a8a614bf2c4693a53cee682bf53c"
+  },
+  "source_summary": {
+    "path": "integration_platform/acceptance/c10_pre_r4/SOURCE_BINDING_AUDIT_SUMMARY_V1.json",
+    "blob": "f089ac8267709002e85f123211e4764dbb25a4ed"
+  },
+  "worklists": [
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/CHATGPT_DISPOSITION_WORKLIST_V1.json",
+      "blob": "6507dd3861ee835e9bdca9effd33b8fd806b2dfe",
+      "model": "CHATGPT",
+      "count": 38
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/GEMINI_DISPOSITION_WORKLIST_V1.json",
+      "blob": "15993e08b684a74aa10304914f06c211e6abdb6d",
+      "model": "GEMINI",
+      "count": 38
+    },
+    {
+      "path": "integration_platform/acceptance/c10_pre_r4/CLAUDE_DISPOSITION_WORKLIST_V1.json",
+      "blob": "9421c281fc27dc2892cde0e4d529343ce0bbb7bf",
+      "model": "CLAUDE",
+      "count": 38
+    }
+  ],
+  "total": 114,
+  "priorities": {
+    "P3": 60,
+    "P1": 16,
+    "P2": 38
+  },
+  "tests": [
+    {
+      "name": "114 unique model queue keys",
+      "pass": true
+    },
+    {
+      "name": "38 per model",
+      "pass": true
+    },
+    {
+      "name": "same 38 event keys per model",
+      "pass": true
+    },
+    {
+      "name": "all protocol pins match",
+      "pass": true
+    },
+    {
+      "name": "all decisions unset",
+      "pass": true
+    },
+    {
+      "name": "all five gates pending",
+      "pass": true
+    },
+    {
+      "name": "no eligibility approval or shipping",
+      "pass": true
+    },
+    {
+      "name": "all 39 missing hash recovery tasks",
+      "pass": true
+    },
+    {
+      "name": "15 hard identity model rows",
+      "pass": true
+    },
+    {
+      "name": "Claude exposure routes",
+      "pass": true
+    },
+    {
+      "name": "Gemini seven hold routes",
+      "pass": true
+    },
+    {
+      "name": "source counts agree",
+      "pass": true
+    },
+    {
+      "name": "model isolated queues",
+      "pass": true
+    }
+  ],
+  "checks_passed": 13,
+  "checks_failed": 0,
+  "scope": "Readback structural assertions only; not runtime regression tests, independent reviews or source evidence adjudication.",
+  "authorized_decisions": 0,
+  "eligible": 0,
+  "approved": false,
+  "can_ship": false,
+  "actual_data_import": false,
+  "main_merge": false,
+  "next": "C10_PRE_R4_C_P1_IDENTITY_EVIDENCE_AND_DIRECT_EXPOSURE_REVIEW_PREPARATION"
+}
