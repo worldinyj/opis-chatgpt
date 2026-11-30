@@ -27,6 +27,14 @@ Claude와 다른 스키마가 생성되는 문제(C10-PRE-R5-E2F에서 발견한
 | `ANALYZER` | `CHATGPT` |
 | 산출물 저장 경로 | `chatgpt/cases/<연도>/<EVENT_ID>/v1/`(Gemini·Claude와 동일한 구조, 기존 `cases/<EVENT_ID>/review_package/`가 아님) |
 
+### ChatGPT 사실 ID 규칙
+
+공통 프롬프트의 사실 ID 예시는 Gemini·Claude 실행을 기준으로 작성되어 있다.
+이번 ChatGPT 실행에서는 동일한 모델별 접두어 규칙을 적용하여
+`facts[].id`를 `CHATGPT-F01`, `CHATGPT-F02` 형식으로 부여한다.
+각 속성의 `fact_ids`에는 해당 `facts[].id`를 그대로 참조한다.
+출력 스키마도 이 접두어를 허용하도록 보완되어 있다.
+
 산출물 경로를 기존 `cases/<EVENT_ID>/review_package/`가 아닌 **신규
 최상위 `chatgpt/` 디렉터리**로 지정하는 것은 Track D-7(버전 관리·추적성)
 요건이기도 하다 — 기존 레거시 분석(`ATTRIBUTE_ROLES_V1.json` 등)을 절대
