@@ -29,6 +29,22 @@ class SchemaCompatibilityCheckTests(unittest.TestCase):
         result = check(doc)
         self.assertNotIn('provider', ' '.join(result['errors']))
 
+    def test_chatgpt_fact_ids_accepted(self):
+        """ChatGPT facts must use CHATGPT-Fxx IDs and pass the shared schema."""
+        doc = copy.deepcopy(self.real_doc)
+        doc['model']['provider'] = 'CHATGPT'
+        id_map = {}
+        for index, fact in enumerate(doc['facts'], start=1):
+            old_id = fact['id']
+            new_id = f'CHATGPT-F{index:02d}'
+            id_map[old_id] = new_id
+            fact['id'] = new_id
+        self.assertTrue(doc['facts'], 'fixture must contain at least one fact')
+        for attribute in doc['attributes']:
+            attribute['fact_ids'] = [id_map.get(fid, fid) for fid in attribute['fact_ids']]
+        result = check(doc)
+        self.assertTrue(result['valid'], result['errors'])
+
     def test_approved_true_is_rejected(self):
         doc = copy.deepcopy(self.real_doc)
         doc['approved'] = True
