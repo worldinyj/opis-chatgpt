@@ -1,0 +1,18 @@
+{
+  "target": "claude/cases/2025/250112W2/v1/INTAKE_STATUS.json",
+  "note": "원본 review.json은 수정하지 말고 INTAKE에 사후 검증만 추가 (제안)",
+  "proposed_fields": {
+    "post_hoc_source_verification": {
+      "status": "BINARY_HASH_VERIFIED_POST_HOC",
+      "sha256": "9a8fa2e68c80b7e7d6faa86e9988e2121fe2b673e7a24398bedbc0523fb007f4",
+      "pdf_page_count": 35,
+      "verified_on": "2026-12-01",
+      "method": "Google Drive 사본 다운로드 후 sha256sum, 큐 기준값과 일치",
+      "verified_by": "통합 담당 세션 (모델 자체 계산 아님)"
+    },
+    "remaining_blockers": [
+      "다른 사건(ROOT-038) 교육영상 전사문 1건 노출 고지 — 전문가/통합 담당자 판단 필요",
+      "eligible_for_three_ai_consensus 변경은 통합 담당자 승인 후"
+    ]
+  }
+}

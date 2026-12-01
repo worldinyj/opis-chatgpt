@@ -1,0 +1,46 @@
+{
+ "queue_id": "ROOT-004",
+ "event_id": "240319W3",
+ "proposals": [
+  {
+   "target": "review.json facts[GEMINI-F14].source_refs[0].printed_pages",
+   "from": [
+    29,
+    30,
+    32,
+    65,
+    66
+   ],
+   "to": [
+    29,
+    30,
+    32,
+    65,
+    66,
+    68,
+    69
+   ],
+   "reason": "DM3 source_refs가 인용한 인쇄 68·69쪽(붙임 8 본문, PDF 72·73쪽)이 F14 쪽 목록에 없음. 원문 대조로 내용 확인.",
+   "content_change": false
+  },
+  {
+   "target": "INTAKE_STATUS.post_hoc_source_verification",
+   "value": {
+    "status": "BINARY_HASH_VERIFIED_POST_HOC",
+    "sha256": "fdb886161c5c51b07b2ac823068feb5d6b6a4a5216f303aeda7ffc1a14969ccf",
+    "pdf_pages": 88,
+    "size_bytes": 11276268,
+    "caveat": "제출자 입력본과의 동일성은 증명 불가(제출자는 해시 미보고, 텍스트 추출로 인쇄 1~76쪽만 판독)"
+   }
+  },
+  {
+   "target": "INTAKE_STATUS.limitations",
+   "add": "제출자 미열람 구간: 인쇄 77~83쪽(붙임 14~16). 제출 문서의 '77~88 추정'은 과대 추정(실제 마지막 본문 인쇄 83쪽)."
+  }
+ ],
+ "decisions_needed": [
+  "동일성 등급을 사후 확인으로 인정할지",
+  "미열람 인쇄 77~83쪽 의미 재검토 수행 여부"
+ ],
+ "frozen_originals_modified": false
+}
